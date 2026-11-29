@@ -1,0 +1,11 @@
+{
+  "request_sha256": "c97e0667e9ccaadb0d5e9dbe50aa9cdc97330d157ec3f070c373f8ebba2390bc",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"Dollars in thousands\",\n  \"observations\": [],\n  \"claims\": []\n}",
+    "prompt_tokens": 1735,
+    "completion_tokens": 24,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "0b2e09436f9b86870123420878d489541a2b01f5717ddd258a8faf4e2ad0f87b"
+}

@@ -1,0 +1,12 @@
+{
+  "discovered": "after qualification inference",
+  "document": "tgi_archive",
+  "field": "revenue_3",
+  "frozen_manifest_sha256": "f92ee7927976b2dab455166df5c4bf404de23b4ddc1b189071f91ccd0efa1ab9",
+  "audited_manifest_sha256": "0e55a4893e4b10e27d7349cc0e74ebf1b8ee1aa1ea28be95bcab2f0ca340a637",
+  "original_caption": "Elimination of intersegment revenues",
+  "alternate_issuer_caption": "Elimination of inter-segment sales",
+  "amount": "-24000",
+  "year": "2025",
+  "scope": "Same two operating segments, annual consolidated revenue and intersegment deduction in the MD&A and note. Both original captions are attributable to the issuer."
+}

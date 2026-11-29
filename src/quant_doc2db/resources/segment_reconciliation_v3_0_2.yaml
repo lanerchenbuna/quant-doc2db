@@ -1,0 +1,107 @@
+# Generalized v3 Rule DSL for Structured-Anchored Segment & Footnote Reconciliation.
+# Whitelist-compiled without eval/exec. Specifically guards against intersegment elimination
+# sign flips ("分部间抵销被读成正数、合计大于合并营收") and ungrounded footnote/MD&A claims.
+version: 3
+ruleset_id: global.segment_and_notes_reconciliation
+rule_version: 3.0.2
+meta:
+  supported_domains:
+    - segment_disclosure
+    - footnote_schedule
+    - mda_attribution
+    - accounting_policy_change
+  supported_currencies: [CNY, USD, HKD, EUR]
+  provenance: >-
+    Every numeric item binds CellRef or TextSpanRef; elimination sign conventions require
+    explicit deduction header/label evidence; sums reconcile against structured XBRL/statement anchors.
+
+normalization:
+  unit_scale:
+    元: "1"
+    人民币元: "1"
+    千元: "1000"
+    人民币千元: "1000"
+    万元: "10000"
+    人民币万元: "10000"
+    百万元: "1000000"
+    人民币百万元: "1000000"
+    亿元: "100000000"
+    人民币亿元: "100000000"
+    USD: "1"
+    "$": "1"
+    "USD thousands": "1000"
+    "$ in thousands": "1000"
+    "in thousands": "1000"
+    "USD millions": "1000000"
+    "$ in millions": "1000000"
+    "in millions": "1000000"
+    "dollars in millions": "1000000"
+    "Dollars in millions": "1000000"
+    "millions of dollars": "1000000"
+    "(in millions)": "1000000"
+    "In millions": "1000000"
+    "dollars in thousands": "1000"
+    "millions": "1000000"
+    "HKD thousands": "1000"
+    "HK$ thousands": "1000"
+    "HKD millions": "1000000"
+    "HK$ millions": "1000000"
+  negative_parentheses_pattern: '^\((.*)\)$'
+  numeric_pattern: '^[+-]?(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)(?:\.[0-9]+)?$'
+  null_markers: ["—", "--", "-", "N/A", "不适用", "/", ""]
+  minus_characters_to_ascii: ["－", "−"]
+  maximum_display_decimals: 12
+  maximum_precision: 38
+  arithmetic_context_precision: 68
+  documented_deduction_markers:
+    - "减："
+    - "减:"
+    - "分部间抵销"
+    - "内部抵销"
+    - "合并抵销"
+    - "抵销"
+    - "Less:"
+    - "Less :"
+    - "Intersegment eliminations"
+    - "Inter-segment eliminations"
+    - "Elimination of intersegment"
+    - "Eliminations"
+    - 'sign="-"'
+    - "sign='-'"
+
+rules:
+  - rid: seg_elimination_nonpositive
+    kind: role_nonpositive
+    metric_id: revenue
+    role: inter_segment_elimination
+    desc: Intersegment revenue eliminations must be <= 0 after documented sign-convention normalization.
+    fail_reason_code: INTER_SEGMENT_ELIMINATION_POSITIVE_SIGN_ERROR
+
+  - rid: seg_gross_ge_consolidated
+    kind: gross_ge_anchor
+    metric_id: revenue
+    gross_roles: [operating_segment, corporate_unallocated]
+    elimination_role: inter_segment_elimination
+    anchor_metric_id: consolidated_revenue
+    desc: When intersegment eliminations exist, pre-elimination gross segment revenue must be >= consolidated revenue.
+    fail_reason_code: GROSS_SEGMENT_BELOW_CONSOLIDATED_REVENUE
+
+  - rid: seg_revenue_reconciles_anchor
+    kind: sum_roles_eq_anchor
+    metric_id: revenue
+    roles: [operating_segment, inter_segment_elimination, corporate_unallocated]
+    anchor_metric_id: consolidated_revenue
+    tolerance: sum_rounding_error_bounds
+    desc: Net sum of operating segments, eliminations, and unallocated revenue must equal structured consolidated revenue.
+    exceeds_reason_code: SEGMENT_SUM_EXCEEDS_CONSOLIDATED_ANCHOR
+    below_reason_code: SEGMENT_SUM_BELOW_CONSOLIDATED_ANCHOR
+
+  - rid: seg_profit_reconciles_anchor
+    kind: sum_roles_eq_anchor_optional
+    metric_id: operating_profit
+    roles: [operating_segment, inter_segment_elimination, corporate_unallocated]
+    anchor_metric_id: consolidated_operating_income
+    tolerance: sum_rounding_error_bounds
+    desc: When full segment profit reconciliation items and anchor are present, net sum equals consolidated operating income.
+    exceeds_reason_code: SEGMENT_PROFIT_EXCEEDS_CONSOLIDATED_ANCHOR
+    below_reason_code: SEGMENT_PROFIT_BELOW_CONSOLIDATED_ANCHOR

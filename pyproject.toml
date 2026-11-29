@@ -1,0 +1,77 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "quant-doc2db"
+version = "0.2.5"
+description = "Structured-anchored auditable unstructured financial extraction and Point-in-Time (PIT) verification engine"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12,<3.13"
+keywords = [
+    "financial-data",
+    "unstructured-extraction",
+    "xbrl",
+    "ixbrl",
+    "point-in-time",
+    "source-grounding",
+    "vlm",
+    "quant",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Typing :: Typed",
+]
+dependencies = [
+    "pdfplumber>=0.11,<0.12",
+    "psycopg[binary]>=3.2,<4",
+    "pydantic>=2.11,<3",
+    "pypdf>=6,<7",
+    "PyYAML>=6.0.2,<7",
+]
+
+[project.scripts]
+quant-doc2db = "quant_doc2db.cli:main"
+
+[project.urls]
+Repository = "https://github.com/lanerchenbuna/quant-doc2db"
+Issues = "https://github.com/lanerchenbuna/quant-doc2db/issues"
+
+[dependency-groups]
+data = ["pdfplumber>=0.11,<0.12", "pypdf>=6,<7"]
+dev = [
+  "build>=1.2,<2", "hatchling==1.27.0", "pytest>=8.3,<9",
+  "ruff>=0.12,<1", "mypy>=1.16,<2", "types-PyYAML>=6,<7",
+  "jsonschema>=4.23,<5", "types-jsonschema>=4,<5",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/quant_doc2db"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/pyproject.toml", "/README.md", "/README.zh-CN.md", "/LICENSE"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src"]
+include = ["src/**/*.py", "tests/**/*.py", "scripts/**/*.py", "data/w0_2/tools/*.py", "pyproject.toml"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src", "tests", "scripts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"

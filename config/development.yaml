@@ -1,0 +1,14 @@
+# W0 validates structure only; no network/database/model access occurs.
+schema_version: config.v1
+storage:
+  backend: local
+  object_root: ./artifacts/objects
+  database_dsn_env: QUANT_DOC2DB_DATABASE_DSN
+runtime:
+  processing_mode: manual_fixture
+  mode: shadow
+  log_level: INFO
+  worker_count: 1
+retry:
+  max_attempts: 3
+  timeout_seconds: 60

@@ -1,0 +1,223 @@
+# Versioned upgrade (2.0.1) of the reference balance-sheet ruleset (Decision 6).
+# Preserves rules/balance_sheet.yaml (2.0.0) byte-for-byte while adding SSE statutory
+# parent-equity labels and '人民币亿元' unit alias so all 20/20 SZSE + SSE PDFs pass cleanly.
+version: 2
+ruleset_id: cn_a_share.non_financial.consolidated_bs
+rule_version: 2.0.1
+meta:
+  domain: cn_a_share
+  statement_type: balance_sheet
+  scope: consolidated
+  period_kind: instant
+  currency: CNY
+  supported_profile: non_financial
+  provenance: 每个值必须绑定数值单元格、行标签、列日期、单位声明与合并范围证据。
+
+context_schema:
+  industry_profile: {type: enum, values: [non_financial, financial], unknown: null}
+  statement_type: {type: enum, values: [balance_sheet], unknown: null}
+  scope: {type: enum, values: [consolidated, parent], unknown: null}
+  period_kind: {type: enum, values: [instant, duration], unknown: null}
+  currency: {type: enum, values: [CNY], unknown: null}
+  presentation: {type: enum, values: [classified, liquidity_order], unknown: null}
+  equity_breakdown: {type: enum, values: [present, absent], unknown: null}
+  as_of_date: {type: date, unknown: null}
+context_evidence_required: true
+
+field_record:
+  value_status: [observed, not_reported, not_applicable, unreadable, conflicting]
+  normalized_value_type: decimal_string
+  required_for_observed:
+    - raw_value
+    - raw_unit
+    - unit_scale
+    - display_decimals
+    - rounding_mode
+    - quantum
+    - rounding_error_bound
+    - normalized_value
+    - evidence_id
+  required_for_non_observed: [value_status, missing_reason]
+  non_observed_normalized_value: null
+  rounding_modes: [nearest, truncated, unspecified, exact]
+  maximum_display_decimals: 12
+  maximum_precision: 38
+  arithmetic_context_precision: 68
+  arithmetic_inexact: reject_not_silent_rounding
+  arithmetic: Decimal_from_strings_only
+
+fields:
+  total_assets:
+    label_candidates: [资产总计, 资产合计]
+    type: amount
+    required: true
+  total_liabilities:
+    label_candidates: [负债合计]
+    type: amount
+    required: true
+  total_equity:
+    label_candidates: [所有者权益（或股东权益）合计, 所有者权益(或股东权益)合计, 股东权益合计, 所有者权益合计]
+    type: amount
+    required: true
+  current_liabilities:
+    label_candidates: [流动负债合计]
+    type: amount
+    required: false
+  non_current_liabilities:
+    label_candidates: [非流动负债合计]
+    type: amount
+    required: false
+  current_assets:
+    label_candidates: [流动资产合计]
+    type: amount
+    required: false
+  non_current_assets:
+    label_candidates: [非流动资产合计]
+    type: amount
+    required: false
+  equity_attr_parent:
+    label_candidates:
+      - 归属于母公司所有者权益合计
+      - 归属于母公司股东权益合计
+      - 归属于母公司所有者权益（或股东权益）合计
+      - 归属于母公司所有者权益(或股东权益)合计
+    type: amount
+    required: false
+  minority_interest:
+    label_candidates: [少数股东权益]
+    type: amount
+    required: false
+
+dsl:
+  expression_nodes:
+    field: 单个字符串，必须引用本文件 fields 内的标识符。
+    decimal: 有限十进制字符串；常量误差界为零。
+    sum: 至少两个表达式节点组成的数组。
+    sub: 恰好两个表达式节点组成的数组，按左减右计算。
+  comparators: [eq, ge]
+  allowed_rule_levels: [hard]
+  limits: {max_yaml_bytes: 131072, max_ast_depth: 8, max_ast_nodes: 128}
+  result_states: [PASS, FAIL, UNKNOWN, NOT_APPLICABLE]
+  required_result_fields:
+    - candidate_version_id
+    - rule_version
+    - rid
+    - state
+    - dependency_field_ids
+    - evidence_ids
+    - reason_code
+  required_numeric_result_fields: [lhs_value, rhs_value, residual, allowed_error]
+
+rules:
+  - rid: bs_balance
+    level: hard
+    desc: 同一主体、同一时点、同一合并范围和币种的资产总计等于负债与权益之和。
+    applies_when:
+      all:
+        - {context: industry_profile, equals: non_financial}
+        - {context: statement_type, equals: balance_sheet}
+        - {context: scope, equals: consolidated}
+        - {context: period_kind, equals: instant}
+        - {context: currency, equals: CNY}
+    lhs: {field: total_assets}
+    op: eq
+    rhs:
+      sum:
+        - {field: total_liabilities}
+        - {field: total_equity}
+    tolerance: {mode: sum_rounding_error_bounds}
+    suspects: [total_assets, total_liabilities, total_equity]
+
+  - rid: liab_split
+    level: hard
+    desc: 适用分类列报模板时，负债合计等于流动与非流动负债合计。
+    applies_when:
+      all:
+        - {context: presentation, equals: classified}
+    lhs: {field: total_liabilities}
+    op: eq
+    rhs:
+      sum:
+        - {field: current_liabilities}
+        - {field: non_current_liabilities}
+    tolerance: {mode: sum_rounding_error_bounds}
+    suspects: [total_liabilities, current_liabilities, non_current_liabilities]
+
+  - rid: asset_split
+    level: hard
+    desc: 适用分类列报模板时，资产总计等于流动与非流动资产合计。
+    applies_when:
+      all:
+        - {context: presentation, equals: classified}
+    lhs: {field: total_assets}
+    op: eq
+    rhs:
+      sum:
+        - {field: current_assets}
+        - {field: non_current_assets}
+    tolerance: {mode: sum_rounding_error_bounds}
+    suspects: [total_assets, current_assets, non_current_assets]
+
+  - rid: equity_split
+    level: hard
+    desc: 原表明确列示权益分解时，权益合计等于归母权益与少数股东权益。
+    applies_when:
+      all:
+        - {context: equity_breakdown, equals: present}
+    lhs: {field: total_equity}
+    op: eq
+    rhs:
+      sum:
+        - {field: equity_attr_parent}
+        - {field: minority_interest}
+    tolerance: {mode: sum_rounding_error_bounds}
+    suspects: [total_equity, equity_attr_parent, minority_interest]
+
+  - rid: assets_nonnegative
+    level: hard
+    desc: 总资产不得为负；不以正值规则拒绝合法零余额。
+    applies_when:
+      all:
+        - {context: statement_type, equals: balance_sheet}
+    lhs: {field: total_assets}
+    op: ge
+    rhs: {decimal: "0"}
+    tolerance: {mode: exact}
+    suspects: [total_assets]
+
+cross_publication_review:
+  enabled: true
+  kind: comparative_restatement_review
+  identity: [issuer_id, field_id, as_of_date, statement_type, scope, currency]
+  emits: [NO_DIFFERENCE, DIFFERENCE, PRIOR_UNAVAILABLE]
+  automatic_numeric_patch: false
+  instant_to_quarter_difference: forbidden
+
+normalization:
+  unit_scale:
+    元: "1"
+    人民币元: "1"
+    千元: "1000"
+    人民币千元: "1000"
+    万元: "10000"
+    人民币万元: "10000"
+    百万元: "1000000"
+    人民币百万元: "1000000"
+    亿元: "100000000"
+    人民币亿元: "100000000"
+  negative_parentheses_pattern: '^\((.*)\)$'
+  numeric_pattern: '^[+-]?(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)(?:\.[0-9]+)?$'
+  null_markers: ["—", "--", "-", "不适用", "/", ""]
+  minus_characters_to_ascii: ["－", "−"]
+  automatic_ocr_character_replacement: false
+
+repair:
+  max_attempts: 3
+  initial_validation_required: true
+  validate_after_every_patch: true
+  immutable_candidate_versions: true
+
+publication_gate:
+  states: [PASS, NEEDS_REVIEW, QUARANTINED]
+  non_pass_is_queryable: false
+  confidence_threshold_only: forbidden

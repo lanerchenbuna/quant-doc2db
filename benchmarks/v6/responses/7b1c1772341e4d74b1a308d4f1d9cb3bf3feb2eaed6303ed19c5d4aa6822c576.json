@@ -1,0 +1,11 @@
+{
+  "request_sha256": "7b1c1772341e4d74b1a308d4f1d9cb3bf3feb2eaed6303ed19c5d4aa6822c576",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"In thousands\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Monster Energy® Drinks⁽¹⁾\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"2021 | 2020 | 2019\\nNet sales:\",\n      \"raw_value\": \"5,220,673\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Monster Energy® Drinks⁽¹⁾ | 5,220,673 | 4,305,246 | 3,904,029\",\n      \"physical_page\": 280,\n      \"section_id\": \"sec_segment_table_280\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Strategic Brands\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"2021 | 2020 | 2019\\nNet sales:\",\n      \"raw_value\": \"294,762\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Strategic Brands | 294,762 | 266,354 | 274,925\",\n      \"physical_page\": 280,\n      \"section_id\": \"sec_segment_table_280\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Other\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"2021 | 2020 | 2019\\nNet sales:\",\n      \"raw_value\": \"25,917\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Other | 25,917 | 27,038 | 21,865\",\n      \"physical_page\": 280,\n      \"section_id\": \"sec_segment_table_280\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"corporate_unallocated\",\n      \"member_label\": \"Corporate and unallocated\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"2021 | 2020 | 2019\\nNet sales:\",\n      \"raw_value\": \"—\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Corporate and unallocated | — | — | —\",\n      \"physical_page\": 280,\n      \"section_id\": \"sec_segment_table_280\"\n    }\n  ]\n}",
+    "prompt_tokens": 1284,
+    "completion_tokens": 622,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "9f4b34b9f8d658bf7aa4dd911c172a6c75310fd0e6f341c31bcf511def793136"
+}

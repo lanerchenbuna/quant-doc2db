@@ -1,0 +1,11 @@
+{
+  "request_sha256": "d6f2ec130b64a05aebc1918df3b5811f8372961eba26da3fcb90e42ebfe24aaf",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"in millions\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Hybrid Cloud\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Year Ended April 25, 2025\\nHybrid Cloud | Public Cloud | Total\",\n      \"raw_value\": \"5,907\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Net revenues | 5,907 | 665 | 6,572\",\n      \"physical_page\": 90,\n      \"section_id\": \"sec_segment_table_90\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Public Cloud\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Year Ended April 25, 2025\\nHybrid Cloud | Public Cloud | Total\",\n      \"raw_value\": \"665\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Net revenues | 5,907 | 665 | 6,572\",\n      \"physical_page\": 90,\n      \"section_id\": \"sec_segment_table_90\"\n    }\n  ],\n  \"claims\": []\n}",
+    "prompt_tokens": 1124,
+    "completion_tokens": 308,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "31d34f1cead49c7034b10ef13153f77dc44af66af87453c57a32765be7dd9b5e"
+}

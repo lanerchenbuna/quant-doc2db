@@ -1,0 +1,178 @@
+--- a/quant_doc2db/anchoring/ixbrl.py
++++ b/quant_doc2db/anchoring/ixbrl.py
+@@ -41,10 +41,6 @@
+         "segment_revenue",
+     ),
+     "Revenues": ("consolidated_revenue", "segment_revenue"),
+-    "RevenueFromContractWithCustomerIncludingAssessedTax": (
+-        "consolidated_revenue",
+-        "segment_revenue",
+-    ),
+     "SalesRevenueNet": ("consolidated_revenue", "segment_revenue"),
+     "OperatingRevenue": ("consolidated_revenue", "segment_revenue"),
+     "RevenueNotFromContractWithCustomer": (
+@@ -489,21 +485,6 @@
+         # Filter to target_currency and deduplicate identical repeated tags across HTML sections
+         dedup_by_concept: dict[tuple[object, ...], AnchorFact] = {}
+         entity_metric_check: dict[tuple[str, str, date | None, date], Decimal] = {}
+-        # An inclusive-tax revenue tag can anchor a filing which reports on
+-        # that basis. Keep scope, currency and period distinct across tax bases.
+-        inclusive = "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax"
+-        other_basis = {
+-            (f.period_start, f.period_end)
+-            for cur, _, f in raw_candidates
+-            if cur == target_currency
+-            and f.metric_id == "consolidated_revenue"
+-            and f.taxonomy_concept != inclusive
+-        }
+-        raw_candidates = [
+-            (cur, key, f)
+-            for cur, key, f in raw_candidates
+-            if f.taxonomy_concept != inclusive or (f.period_start, f.period_end) not in other_basis
+-        ]
+         groups: dict[tuple[object, ...], list[AnchorFact]] = defaultdict(list)
+         for fact_curr, dedup_key, fact in raw_candidates:
+             if fact_curr == target_currency:
+--- a/quant_doc2db/extraction/issuer_schedule.py
++++ b/quant_doc2db/extraction/issuer_schedule.py
+@@ -119,8 +119,6 @@
+         items: dict[str, tuple[DimensionalObservation, Decimal]] = {}
+         scales = set()
+         total_seen = ambiguous = False
+-        gross_members: set[str] = set()
+-        deduction_header: TextSpanRef | None = None
+         headers: list[TextSpanRef] = []
+         for row in _TR_RE.finditer(table[1]):
+             cells = list(_CELL.finditer(row[1]))
+@@ -129,15 +127,6 @@
+             )
+             label = _clean_cell_text(caption[1]) if caption else ""
+             row_start = table.start(1) + row.start(1)
+-            if (
+-                re.fullmatch(
+-                    r"less\s*:\s*inter.?segment (?:net )?(?:sales|revenues?):?", label, re.I
+-                )
+-                and caption
+-            ):
+-                deduction_header = proof(row_start + caption.start(1), row_start + caption.end(1))
+-            elif caption and not _FACT.search(row[1]) and label.endswith(":"):
+-                deduction_header = None
+             texts = [(c, _clean_cell_text(c[1])) for c in cells]
+             populated = [(c, v) for c, v in texts if v and v not in {"$", "(", ")"}]
+             if len(populated) >= 3 and not _FACT.search(row[1]):
+@@ -206,17 +195,6 @@
+                     ),
+                     "",
+                 )
+-                # Continuing operations is an explicit scope on both sides of
+-                # some statements. Accept only a printed same-table consolidated
+-                # total that also matches the undimensioned primary anchor.
+-                dims = {
+-                    k: v
+-                    for k, v in dims.items()
+-                    if not (
+-                        k.endswith(":StatementOperatingActivitiesSegmentAxis")
+-                        and v.endswith(":SegmentContinuingOperationsMember")
+-                    )
+-                }
+                 if any(
+                     not k.endswith((":ConsolidationItemsAxis", ":StatementBusinessSegmentsAxis"))
+                     for k in dims
+@@ -236,22 +214,13 @@
+                     ):
+                         total_seen = True
+                     if value == entity and (
+-                        "total" in label.lower()
+-                        or "consolidated" in label.lower()
+-                        or label.casefold() in {"net sales", "net revenues"}
+-                        or not label
++                        "total" in label.lower() or "consolidated" in label.lower() or not label
+                     ):
+                         total_seen = True
+                     continue
+                 role: SemanticRole
+-                if seg and not cons and seg in gross_members:
+-                    continue
+-                if seg and cons == "OperatingSegmentsMember":
+-                    gross_members.add(seg)
+                 if seg and cons in {"", "OperatingSegmentsMember"} and not _AGGREGATE.search(seg):
+                     role, member = "operating_segment", seg
+-                elif not seg and cons == "MaterialReconcilingItemsMember" and negative:
+-                    role, member = "inter_segment_elimination", cons
+                 elif not seg and "Elimination" in cons:
+                     role, member = "inter_segment_elimination", cons
+                 elif not seg and cons == "CorporateNonSegmentMember":
+@@ -281,10 +250,7 @@
+                 if (
+                     len(cell_label) > 100
+                     or _GENERIC.fullmatch(cell_label)
+-                    or (
+-                        role == "operating_segment"
+-                        and re.match(r"^(?:total|subtotal)\b", cell_label, re.I)
+-                    )
++                    or re.match(r"^(?:total|subtotal)\b", cell_label, re.I)
+                 ):
+                     continue
+                 if (
+@@ -293,19 +259,6 @@
+                     and re.search(r"eliminations?", cell_label, re.I)
+                 ):
+                     role = "inter_segment_elimination" if negative else "corporate_unallocated"
+-                if cons == "MaterialReconcilingItemsMember" and not re.search(
+-                    "eliminat", cell_label, re.I
+-                ):
+-                    continue
+-                deduction = (
+-                    role == "inter_segment_elimination"
+-                    and value > 0
+-                    and deduction_header is not None
+-                    and "intersegment" in cell_label.casefold()
+-                )
+-                if deduction:
+-                    negative = True
+-                    value = -value
+                 if role == "inter_segment_elimination" and value > 0:
+                     ambiguous = True
+                     continue
+@@ -348,17 +301,8 @@
+                     else "elimination_deduction_positive_printed"
+                     if negative
+                     else "as_printed",
+-                    span_evidence=(
+-                        label_ref,
+-                        *role_ref,
+-                        *((deduction_header,) if deduction and deduction_header else ()),
+-                        ref,
+-                    ),
+-                    sign_evidence=(
+-                        (deduction_header,) if deduction and deduction_header else (ref,)
+-                    )
+-                    if negative
+-                    else (),
++                    span_evidence=(label_ref, *role_ref, ref),
++                    sign_evidence=(ref,) if negative else (),
+                 )
+                 if member in items and (
+                     items[member][1] != value or items[member][0].member_label != cell_label
+--- a/quant_doc2db/extraction/single_segment.py
++++ b/quant_doc2db/extraction/single_segment.py
+@@ -14,8 +14,7 @@
+ from quant_doc2db.extraction.html_sections import _HIDDEN_DIV_RE, _clean_cell_text
+ 
+ DECLARATION = re.compile(
+-    r"\b(?:the (?:company|group)|we) (?:operates?|is (?:operated and )?managed|has|have|"
+-    r"view our operations and manage our business)"
++    r"\b(?:the (?:company|group)|we) (?:operates?|is (?:operated and )?managed|has|have)"
+     r" (?:as |in |under )?(?:a single|one) (?:(?:operating and reportable|operating|"
+     r"reportable|reporting|business) )?segment\b",
+     re.I,
+@@ -46,9 +45,6 @@
+             in {
+                 "us-gaap:SegmentReportingDisclosureTextBlock",
+                 "us-gaap:SignificantAccountingPoliciesTextBlock",
+-                "us-gaap:SegmentReportingPolicyPolicyTextBlock",
+-                "us-gaap:OrganizationConsolidationBasisOfPresentation"
+-                "BusinessDescriptionAndAccountingPoliciesTextBlock",
+             }
+             and attrs.get("contextRef") in current
+         ):

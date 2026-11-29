@@ -1,0 +1,11 @@
+{
+  "request_sha256": "9d0b0b6455725c3980469aa41b33695acb149b26dead104e75ebaf2d9d8a8126",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"amounts in millions\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Industrial\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Net Sales and Percent of Sales for the Fiscal Year Ended (amounts in millions)\",\n      \"raw_value\": \"1,043.5\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Industrial | 1,043.5 | 1,040.9 | 1,039.0 | ● Heavy machinery and other capital goods manufacturing\",\n      \"physical_page\": 6,\n      \"section_id\": \"sec_segment_table_6\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Aerospace/Defense\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Net Sales and Percent of Sales for the Fiscal Year Ended (amounts in millions)\",\n      \"raw_value\": \"592.8\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Aerospace/Defense | 592.8 36 | % | 519.4 33 | % | 430.3 29 | % | ● Airframe flight control and actuation\",\n      \"physical_page\": 6,\n      \"section_id\": \"sec_segment_table_6\"\n    }\n  ],\n  \"claims\": []\n}",
+    "prompt_tokens": 1642,
+    "completion_tokens": 346,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "0a3ac060f3c8dcb3d9013b9a72ea6f9c7fdff71d4b9ac02453f0b6ce80c788a9"
+}

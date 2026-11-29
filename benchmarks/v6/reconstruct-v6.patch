@@ -1,0 +1,500 @@
+--- a/quant_doc2db/evaluation/benchmark.py
++++ b/quant_doc2db/evaluation/benchmark.py
+@@ -49,7 +49,7 @@
+     attach_repair_footnotes,
+ )
+ from quant_doc2db.extraction.identities import expand_member_reference
+-from quant_doc2db.extraction.issuer_schedule import guard_revenue_basis, verify_issuer_schedule
++from quant_doc2db.extraction.issuer_schedule import verify_issuer_schedule
+ from quant_doc2db.extraction.member_guard import guard_segment_members
+ from quant_doc2db.extraction.segment_table import PdfSegmentNoteExtractor
+ from quant_doc2db.extraction.tagged_units import bind_tagged_units
+@@ -359,7 +359,6 @@
+                     else a1_bundle
+                 )
+                 initial = guard_segment_members(initial, member_reference)
+-                initial = guard_revenue_basis(initial, sections)
+             geometry_ir = None
+             if entry["market"] == "CN_A_SHARE_PDF":
+                 from quant_doc2db.extraction.pdf_columns import bind_pdf_columns
+--- a/quant_doc2db/evaluation/model_audit.py
++++ b/quant_doc2db/evaluation/model_audit.py
+@@ -90,7 +90,12 @@
+         )
+         path = self.cache_dir / f"{key}.json"
+         cached = path.is_file()
+-        if not cached:
++        if cached:
++            data = json.loads(path.read_text())
++            if data["request_sha256"] != key or digest(data["response"]) != data["response_sha256"]:
++                raise ValueError("MODEL_CACHE_INTEGRITY_FAILURE")
++            response = ModelResponsePayload(**data["response"])
++        else:
+             if self.replay_only:
+                 raise ValueError("MODEL_REPLAY_CACHE_MISSING")
+             response = self.backend.generate_json(prompt=prompt, pass_index=pass_index)
+@@ -100,11 +105,8 @@
+                 "response_sha256": digest(asdict(response)),
+             }
+             path.parent.mkdir(parents=True, exist_ok=True)
+-            _store_once(path, (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode())
+-        data = json.loads(path.read_text())
+-        if data["request_sha256"] != key or digest(data["response"]) != data["response_sha256"]:
+-            raise ValueError("MODEL_CACHE_INTEGRITY_FAILURE")
+-        response = ModelResponsePayload(**data["response"])
++            with path.open("x") as handle:
++                handle.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+         self.audits.append(
+             {
+                 "request_sha256": key,
+@@ -208,7 +210,13 @@
+         )
+         path = self.cache_dir / f"{key}.json"
+         cached = path.is_file()
+-        if not cached:
++        if cached:
++            data = json.loads(path.read_text())
++            if data["request_sha256"] != key or digest(data["verdict"]) != data["response_sha256"]:
++                raise ValueError("VISION_CACHE_INTEGRITY_FAILURE")
++            verdict = SignResolutionVerdict(**data["verdict"])
++            audit = VisionAuditRecord(**data["audit"])
++        else:
+             if self.replay_only:
+                 raise ValueError("VISION_REPLAY_CACHE_MISSING")
+             verdict = self.backend.inspect_sign_conflict(crop)
+@@ -220,12 +228,8 @@
+                 "audit": asdict(audit),
+             }
+             path.parent.mkdir(parents=True, exist_ok=True)
+-            _store_once(path, (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode())
+-        data = json.loads(path.read_text())
+-        if data["request_sha256"] != key or digest(data["verdict"]) != data["response_sha256"]:
+-            raise ValueError("VISION_CACHE_INTEGRITY_FAILURE")
+-        verdict = SignResolutionVerdict(**data["verdict"])
+-        audit = VisionAuditRecord(**data["audit"])
++            with path.open("x") as handle:
++                handle.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+         self.audits.append(
+             {
+                 "request_sha256": key,
+--- a/quant_doc2db/extraction/issuer_schedule.py
++++ b/quant_doc2db/extraction/issuer_schedule.py
+@@ -13,15 +13,12 @@
+ from quant_doc2db.contracts.generalized import (
+     DimensionalFactBundle,
+     DimensionalObservation,
+-    GeneralIssue,
+     GeneralizedVerificationReport,
+     SemanticRole,
+     StructuredAnchorSet,
+     TextSpanRef,
+ )
+ from quant_doc2db.extraction.html_sections import _TABLE_RE, _TR_RE, _clean_cell_text
+-from quant_doc2db.extraction.member_guard import member_identity
+-from quant_doc2db.extraction.single_segment import _note_ranges, note_exemption
+ from quant_doc2db.extraction.tagged_units import _ATTR, _FACT
+ from quant_doc2db.validation.compiler import ARITHMETIC_CONTEXT
+ from quant_doc2db.validation.generalized_verifier import GeneralizedVerifier
+@@ -113,7 +110,6 @@
+     coherent: dict[
+         tuple[tuple[str, str, Decimal], ...], tuple[str, tuple[DimensionalObservation, ...]]
+     ] = {}
+-    note_ranges = None
+     for index in sorted(_schedules(root)):
+         table = native[index]
+         items: dict[str, tuple[DimensionalObservation, Decimal]] = {}
+@@ -143,13 +139,6 @@
+                     headers = [
+                         proof(row_start + c.start(1), row_start + c.end(1)) for c, _ in possible
+                     ]
+-            # External and gross sales can describe different decompositions of
+-            # the same total. Only the gross row belongs in a gross bridge.
+-            if (
+-                re.search(r"external customers|third.party", label, re.I)
+-                and "intersegment" in _clean_cell_text(table[1]).casefold()
+-            ):
+-                continue
+             amount_cells = [
+                 c for c, v in populated if re.fullmatch(r"[(]?[-]?[0-9][0-9,.]*[)]?|[-—–]", v)
+             ]
+@@ -201,18 +190,6 @@
+                 ):
+                     continue
+                 if not seg and cons in {"", "OperatingSegmentsMember"}:
+-                    # A horizontal consolidated column is identified by its bound
+-                    # header, even when its row caption is simply "Sales".
+-                    if (
+-                        len(headers) == len(amount_cells)
+-                        and amount_cell in amount_cells
+-                        and _clean_cell_text(
+-                            headers[amount_cells.index(amount_cell)].verbatim_quote
+-                        ).casefold()
+-                        in {"total", "consolidated"}
+-                        and value == entity
+-                    ):
+-                        total_seen = True
+                     if value == entity and (
+                         "total" in label.lower() or "consolidated" in label.lower() or not label
+                     ):
+@@ -247,45 +224,8 @@
+                     cell_label = _clean_cell_text(label_ref.verbatim_quote)
+                 else:
+                     continue
+-                if (
+-                    len(cell_label) > 100
+-                    or _GENERIC.fullmatch(cell_label)
+-                    or re.match(r"^(?:total|subtotal)\b", cell_label, re.I)
+-                ):
+-                    continue
+-                if (
+-                    role == "operating_segment"
+-                    and "Elimination" in member
+-                    and re.search(r"eliminations?", cell_label, re.I)
+-                ):
+-                    role = "inter_segment_elimination" if negative else "corporate_unallocated"
+-                if role == "inter_segment_elimination" and value > 0:
+-                    ambiguous = True
+-                    continue
+-                printed_id = member_identity(cell_label)
+-                tagged_id = member_identity(member)
+-                if printed_id and printed_id != tagged_id and tagged_id.endswith(printed_id):
+-                    # A wrapped header can leave only the last word above a data cell.
+-                    ambiguous = True
+-                    continue
+-                role_ref: tuple[TextSpanRef, ...] = ()
+-                footnote = re.fullmatch(r"(.+?)\s*\(([0-9a-z]+)\)", cell_label, re.I)
+-                if role == "operating_segment" and footnote:
+-                    literal = re.escape(footnote[1].strip())
+-                    marker = re.escape(footnote[2])
+-                    pattern = re.compile(
+-                        rf"\({marker}\)(?:<[^>]+>|\s)*{literal} is not considered "
+-                        r"an operating segment\.",
+-                        re.I,
+-                    )
+-                    if note_ranges is None:
+-                        note_ranges = _note_ranges(xhtml, {k for k, v in contexts.items() if not v})
+-                    statement = next(
+-                        (m for a, b in note_ranges if (m := pattern.search(xhtml, a, b))), None
+-                    )
+-                    if statement:
+-                        role = "corporate_unallocated"
+-                        role_ref = (proof(statement.start(), statement.end()),)
++                if len(cell_label) > 100 or _GENERIC.fullmatch(cell_label):
++                    continue
+                 ref = proof(row_start + amount_cell.start(1), row_start + amount_cell.end(1))
+                 member_key = "member_" + hashlib.sha256(member.encode()).hexdigest()[:20]
+                 obs = DimensionalObservation(
+@@ -301,7 +241,7 @@
+                     else "elimination_deduction_positive_printed"
+                     if negative
+                     else "as_printed",
+-                    span_evidence=(label_ref, *role_ref, ref),
++                    span_evidence=(label_ref, ref),
+                     sign_evidence=(ref,) if negative else (),
+                 )
+                 if member in items and (
+@@ -352,43 +292,9 @@
+             "issues": tuple(
+                 i
+                 for i in bundle.issues
+-                if (i.item_id is None and i.code != "NO_GROUNDED_SEGMENT_OBSERVATIONS")
+-                or i.item_id in {o.item_id for o in other}
++                if i.item_id is None or i.item_id in {o.item_id for o in other}
+             ),
+         }
+-    )
+-
+-
+-def guard_revenue_basis(
+-    bundle: DimensionalFactBundle, sections: dict[tuple[int, str], str]
+-) -> DimensionalFactBundle:
+-    """A third-party row cannot stand for gross segment sales in the same bridge."""
+-    issues = list(bundle.issues)
+-    for obs in bundle.observations:
+-        if obs.metric_id != "revenue" or obs.value_status != "observed":
+-            continue
+-        for span in obs.span_evidence:
+-            text = sections.get((span.physical_page, span.section_id), "")
+-            if text[span.char_start : span.char_end] != span.verbatim_quote:
+-                continue
+-            caption = span.verbatim_quote.split("|", 1)[0]
+-            if (
+-                re.search(r"external (?:customers?|sales|revenues?)|third.party", caption, re.I)
+-                and re.search(r"(?im)^inter.?segment (?:net )?(?:sales|revenues?) *\|", text)
+-                and re.search(r"(?im)^(?:net sales|total (?:sales|revenues?)|revenues?) *\|", text)
+-            ):
+-                issues.append(
+-                    GeneralIssue(
+-                        code="SEGMENT_EXTERNAL_VERSUS_GROSS_BASIS",
+-                        item_id=obs.item_id,
+-                        reason="The schedule prints both external and gross segment sales.",
+-                    )
+-                )
+-                break
+-    return (
+-        bundle.model_copy(update={"issues": tuple(issues)})
+-        if len(issues) != len(bundle.issues)
+-        else bundle
+     )
+ 
+ 
+@@ -403,53 +309,20 @@
+     if report.overall_status == "PASS":
+         return bundle, report, None
+     child = issuer_schedule_candidate(bundle, xhtml, anchors)
+-    texts = {**sections, (1, "ixbrl_filing"): xhtml}
+-    method = "issuer_tagged_schedule"
+     if child is None:
+-        # Never replace other metric claims or ignore a current multi-member roster.
+-        if any(o.metric_id != "revenue" for o in bundle.observations) or any(
+-            f.period_start == bundle.period_start
+-            and f.period_end == bundle.period_end
+-            and any(k.endswith(":StatementBusinessSegmentsAxis") for k in f.dimensions)
+-            for f in anchors.facts
+-        ):
+-            return bundle, report, None
+-        exemption = note_exemption(bundle, xhtml)
+-        if exemption is None:
+-            return bundle, report, None
+-        child, evidence = exemption
+-        texts.update(evidence)
+-        method = "issuer_single_segment_declaration"
+-    enriched = []
+-    for obs in child.observations:
+-        if obs.item_id.startswith("schedule_") and obs.sign_convention == "parentheses_negative":
+-            cell = obs.span_evidence[-1]
+-            visible = _clean_cell_text(xhtml[cell.char_start : cell.char_end])
+-            if visible != obs.raw_value:
+-                return bundle, report, None
+-            section = f"sec_visible_cell_{cell.char_start}"
+-            texts[(1, section)] = visible
+-            span = TextSpanRef(
+-                document_version_id=child.document_version_id,
+-                physical_page=1,
+-                section_id=section,
+-                char_start=0,
+-                char_end=len(visible),
+-                verbatim_quote=visible,
+-            )
+-            obs = obs.model_copy(update={"span_evidence": (*obs.span_evidence, span)})
+-        enriched.append(obs)
+-    child = child.model_copy(update={"observations": tuple(enriched)})
+-    candidate_report = verifier.verify(child, anchors=anchors, section_texts=texts)
++        return bundle, report, None
++    candidate_report = verifier.verify(
++        child, anchors=anchors, section_texts={**sections, (1, "ixbrl_filing"): xhtml}
++    )
+     audit = {
+-        "method": method,
++        "method": "issuer_tagged_schedule",
+         "base_version": str(bundle.bundle_version_id),
+         "candidate_version": str(child.bundle_version_id),
+         "after_gate": candidate_report.overall_status,
+         "proof": {
+             o.item_id: [s.model_dump(mode="json") for s in o.span_evidence]
+             for o in child.observations
+-            if o.item_id.startswith("schedule_") or o.item_id == "issuer_single_segment"
++            if o.item_id.startswith("schedule_")
+         },
+     }
+     if candidate_report.overall_status != "PASS":
+--- a/quant_doc2db/extraction/single_segment.py
++++ /dev/null
+@@ -1,158 +0,0 @@
+-"""Read affirmative single-segment declarations inside the current issuer's tagged note."""
+-
+-from __future__ import annotations
+-
+-import re
+-import xml.etree.ElementTree as ET
+-from uuid import uuid4
+-
+-from quant_doc2db.contracts.generalized import (
+-    DimensionalFactBundle,
+-    DimensionalObservation,
+-    TextSpanRef,
+-)
+-from quant_doc2db.extraction.html_sections import _HIDDEN_DIV_RE, _clean_cell_text
+-
+-DECLARATION = re.compile(
+-    r"\b(?:the (?:company|group)|we) (?:operates?|is (?:operated and )?managed|has|have)"
+-    r" (?:as |in |under )?(?:a single|one) (?:(?:operating and reportable|operating|"
+-    r"reportable|reporting|business) )?segment\b",
+-    re.I,
+-)
+-_SECTION = (1, "sec_single_segment")
+-_SPACE = r"(?:\s|&#(?:160|xa0);|&nbsp;|</?(?:span|b|i|strong|ix:nonFraction)\b[^>]*>)*"
+-
+-
+-def _note_ranges(xhtml: str, current: set[str | None]) -> list[tuple[int, int]]:
+-    """Map issuer-designated note and continuation nodes to original character offsets."""
+-    from xml.parsers import expat
+-
+-    raw = xhtml.encode()
+-    parser = expat.ParserCreate()
+-    notes = []
+-    continuations: dict[str, tuple[int, int, str]] = {}
+-    stack: list[tuple[str, int, dict[str, str]]] = []
+-
+-    def opening(name: str, attrs: dict[str, str]) -> None:
+-        stack.append((name, parser.CurrentByteIndex, attrs))
+-
+-    def closing(name: str) -> None:
+-        _, begin, attrs = stack.pop()
+-        record = (begin, parser.CurrentByteIndex, attrs.get("continuedAt", ""))
+-        if (
+-            name == "ix:nonNumeric"
+-            and attrs.get("name")
+-            in {
+-                "us-gaap:SegmentReportingDisclosureTextBlock",
+-                "us-gaap:SignificantAccountingPoliciesTextBlock",
+-            }
+-            and attrs.get("contextRef") in current
+-        ):
+-            notes.append(record)
+-        elif name == "ix:continuation" and attrs.get("id"):
+-            continuations[attrs["id"]] = record
+-
+-    parser.StartElementHandler = opening
+-    parser.EndElementHandler = closing
+-    parser.Parse(raw, True)
+-    ranges = set()
+-    for record in notes:
+-        seen = set()
+-        while record not in seen:
+-            seen.add(record)
+-            ranges.add(record[:2])
+-            if record[2] not in continuations:
+-                break
+-            record = continuations[record[2]]
+-    boundaries = sorted({v for pair in ranges for v in pair})
+-    offsets = {}
+-    last = chars = 0
+-    for offset in boundaries:
+-        chars += len(raw[last:offset].decode())
+-        offsets[offset] = chars
+-        last = offset
+-    return [(offsets[a], offsets[b]) for a, b in sorted(ranges)]
+-
+-
+-def note_exemption(
+-    bundle: DimensionalFactBundle, xhtml: str
+-) -> tuple[DimensionalFactBundle, dict[tuple[int, str], str]] | None:
+-    try:
+-        root = ET.fromstring(xhtml)
+-    except ET.ParseError:
+-        return None
+-    current = {
+-        c.get("id")
+-        for c in root.iterfind(".//{*}context")
+-        if c.findtext(".//{*}startDate") == str(bundle.period_start)
+-        and c.findtext(".//{*}endDate") == str(bundle.period_end)
+-        and c.find(".//{*}explicitMember") is None
+-        and c.find(".//{*}typedMember") is None
+-    }
+-    visible = _HIDDEN_DIV_RE.sub(lambda m: " " * len(m[0]), xhtml)
+-    for begin, end in _note_ranges(xhtml, current):
+-        native = visible[begin:end]
+-        prose = _clean_cell_text(native)
+-        if re.search(
+-            r"\b(?:two|three|four|five|six|multiple|[2-9]) (?:operating|reportable) segments\b",
+-            prose,
+-            re.I,
+-        ):
+-            continue
+-        for sentence in DECLARATION.finditer(prose):
+-            if re.match(
+-                r"\s+(?:in|within|for|until|of|at|was|during)\b", prose[sentence.end() :], re.I
+-            ):
+-                continue
+-            pattern = _SPACE.join(re.escape(word) for word in sentence[0].split())
+-            match = re.search(pattern, native, re.I)
+-            if not match:
+-                continue
+-            start = begin + match.start()
+-            raw = xhtml[start : start + len(match[0])]
+-            if raw != match[0] or not DECLARATION.fullmatch(_clean_cell_text(raw)):
+-                continue
+-            printable = _clean_cell_text(raw)
+-            original = TextSpanRef(
+-                document_version_id=bundle.document_version_id,
+-                physical_page=1,
+-                section_id="ixbrl_filing",
+-                char_start=start,
+-                char_end=start + len(raw),
+-                verbatim_quote=raw,
+-            )
+-            span = TextSpanRef(
+-                document_version_id=bundle.document_version_id,
+-                physical_page=1,
+-                section_id=_SECTION[1],
+-                char_start=0,
+-                char_end=len(printable),
+-                verbatim_quote=printable,
+-            )
+-            obs = DimensionalObservation(
+-                item_id="issuer_single_segment",
+-                metric_id="revenue",
+-                semantic_role="operating_segment",
+-                member_key="single_segment",
+-                member_label="Single operating segment",
+-                value_status="not_applicable",
+-                raw_value=None,
+-                sign_convention="as_printed",
+-                missing_reason="SINGLE_OPERATING_SEGMENT_DISCLOSED",
+-                span_evidence=(span, original),
+-            )
+-            # No numerical component is supplied. The full release gate must replay both slices.
+-            child = bundle.model_copy(
+-                update={
+-                    "parent_bundle_version_id": bundle.bundle_version_id,
+-                    "bundle_version_id": uuid4(),
+-                    "observations": (obs,),
+-                    "issues": tuple(
+-                        i
+-                        for i in bundle.issues
+-                        if i.item_id is None and i.code != "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+-                    ),
+-                }
+-            )
+-            return child, {_SECTION: printable, (1, "ixbrl_filing"): xhtml}
+-    return None
+--- a/quant_doc2db/sdk.py
++++ b/quant_doc2db/sdk.py
+@@ -34,7 +34,7 @@
+     attach_repair_footnotes,
+ )
+ from quant_doc2db.extraction.identities import expand_member_reference
+-from quant_doc2db.extraction.issuer_schedule import guard_revenue_basis, verify_issuer_schedule
++from quant_doc2db.extraction.issuer_schedule import verify_issuer_schedule
+ from quant_doc2db.extraction.member_guard import guard_segment_members
+ from quant_doc2db.extraction.router import SectionRouter
+ from quant_doc2db.extraction.segment_table import PdfSegmentNoteExtractor
+@@ -473,7 +473,6 @@
+             bundle, section_texts = bind_html_conventions(bundle, clean_secs, xhtml_text)
+             det_bundle = expand_member_reference(det_bundle, xhtml_text)
+             bundle = guard_segment_members(bundle, det_bundle)
+-            bundle = guard_revenue_basis(bundle, section_texts)
+             audit_summary: dict[str, Any] | None = {
+                 "model_name": audit.model_name,
+                 "prompt_tokens": audit.prompt_tokens,
+--- a/quant_doc2db/validation/generalized_verifier.py
++++ b/quant_doc2db/validation/generalized_verifier.py
+@@ -357,17 +357,6 @@
+                 c.raw_text for c in obs.cell_evidence
+             ]
+             compact = _compact_lower(" ".join(texts))
+-            from quant_doc2db.extraction.single_segment import DECLARATION
+-
+-            if (
+-                obs.item_id == "issuer_single_segment"
+-                and any(
+-                    s.section_id == "sec_single_segment" and DECLARATION.fullmatch(s.verbatim_quote)
+-                    for s in obs.span_evidence
+-                )
+-                and any(s.section_id == "ixbrl_filing" for s in obs.span_evidence)
+-            ):
+-                continue
+             if not any(mk in compact for mk in exemption_markers):
+                 return False
+         return True

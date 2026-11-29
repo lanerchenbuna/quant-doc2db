@@ -1,0 +1,619 @@
+--- a/quant_doc2db/anchoring/ixbrl.py
++++ b/quant_doc2db/anchoring/ixbrl.py
+@@ -16,7 +16,7 @@
+ 
+ import re
+ import xml.etree.ElementTree as ET
+-from collections import Counter, defaultdict
++from collections import Counter
+ from datetime import date
+ from decimal import Decimal, InvalidOperation, localcontext
+ from pathlib import Path
+@@ -136,130 +136,6 @@
+         parts.append("".join(cont_el.itertext()))
+         next_id = cont_el.attrib.get("continuedAt", "").strip()
+     return "".join(parts)
+-
+-
+-def _consistent_duplicate(facts: list[AnchorFact]) -> AnchorFact:
+-    """Choose a printed fact only when all reported precision intervals intersect."""
+-    if len(facts) == 1:
+-        return facts[0]
+-    seen: dict[int | None, Decimal] = {}
+-    lower, upper = Decimal("-Infinity"), Decimal("Infinity")
+-    with localcontext(ARITHMETIC_CONTEXT):
+-        for fact in facts:
+-            decimals = fact.decimals_hint
+-            value = fact.normalized_value
+-            if seen.setdefault(decimals, value) != value:
+-                raise AnchorParseError("IXBRL_CONFLICTING_DUPLICATE_ANCHOR")
+-            radius = Decimal("0.5").scaleb(-decimals) if decimals is not None else Decimal(0)
+-            lower, upper = max(lower, value - radius), min(upper, value + radius)
+-    if lower > upper:
+-        raise AnchorParseError("IXBRL_CONFLICTING_DUPLICATE_ANCHOR")
+-    return max(facts, key=lambda f: (f.decimals_hint is None, f.decimals_hint or 0))
+-
+-
+-def _annual_statement_anchor(
+-    root: ET.Element,
+-    contexts: dict[str, tuple[str, date | None, date, dict[str, str]]],
+-    candidates: list[tuple[str, tuple[object, ...], AnchorFact]],
+-    currency: str,
+-) -> AnchorFact | None:
+-    """Corroborate a printed annual total when its inline context is subannual.
+-
+-    Require the fiscal-year column, independent annual product/service facts in
+-    the same statement column and a printed total with the same concept and unit.
+-    """
+-    years = {
+-        (el.get("contextRef", ""), (el.text or "").strip())
+-        for el in root.iter()
+-        if el.get("name") == "dei:DocumentFiscalYearFocus"
+-    }
+-    if len(years) != 1:
+-        return None
+-    ctx, year = years.pop()
+-    annual = contexts.get(ctx)
+-    if not annual or annual[1] is None or annual[3] or not year.isdigit():
+-        return None
+-    start, end = annual[1], annual[2]
+-    if not 350 <= (end - start).days <= 380:
+-        return None
+-    facts = {f.provenance_locator: f for c, _, f in candidates if c == currency}
+-    revenues = [
+-        f for f in facts.values() if f.metric_id == "consolidated_revenue" and f.period_end == end
+-    ]
+-    if not revenues or any(f.period_start == start for f in revenues):
+-        return None
+-    matches = []
+-    for number, table in enumerate(root.iterfind(".//{*}table"), 1):
+-        years_row: list[str] = []
+-        fiscal_header = False
+-        components: list[AnchorFact] = []
+-        for row in table.iterfind(".//{*}tr"):
+-            cells = [
+-                (" ".join("".join(c.itertext()).split()), c)
+-                for c in row
+-                if _local_name(c.tag) in {"td", "th"}
+-            ]
+-            cells = [(v, c) for v, c in cells if v and v != "$"]
+-            if not cells:
+-                continue
+-            label = cells[0][0].casefold()
+-            if label in {"fiscal year", "fiscal years", "years ended"}:
+-                fiscal_header = True
+-            header = [v for v, _ in cells if re.fullmatch(r"20[0-9]{2}", v)]
+-            if fiscal_header and len(header) >= 2 and len(set(header)) == len(header):
+-                years_row = header
+-                components.clear()
+-                continue
+-            if year not in years_row or len(cells) != len(years_row) + 1:
+-                components.clear()
+-                continue
+-            cell = cells[1 + years_row.index(year)][1]
+-            tagged = list(cell.iterfind(".//{*}nonFraction"))
+-            if len(tagged) != 1:
+-                components.clear()
+-                continue
+-            tag = tagged[0]
+-            fact = facts.get(f"ixbrl://{tag.get('contextRef')}#{tag.get('id')}")
+-            if fact is None:
+-                components.clear()
+-                continue
+-            if (
+-                fact.metric_id == "segment_revenue"
+-                and fact.period_start == start
+-                and fact.period_end == end
+-                and len(fact.dimensions) == 1
+-                and next(iter(fact.dimensions)).endswith(":ProductOrServiceAxis")
+-                and tag.get("id")
+-                and not tag.get("continuedAt")
+-            ):
+-                components.append(fact)
+-                continue
+-            if (
+-                label in {"total revenue", "total revenues", "total net sales"}
+-                and fact in revenues
+-                and fact.period_start is not None
+-                and fact.period_start > start
+-                and len(components) >= 2
+-                and len({tuple(f.dimensions.items()) for f in components}) == len(components)
+-                and all(
+-                    f.unit_scale == fact.unit_scale and f.taxonomy_concept == fact.taxonomy_concept
+-                    for f in components
+-                )
+-            ):
+-                with localcontext(ARITHMETIC_CONTEXT):
+-                    subtotal = sum((f.normalized_value for f in components), Decimal(0))
+-                if fact.normalized_value == subtotal:
+-                    locators = ",".join(f.provenance_locator for f in [*components, fact])
+-                    matches.append(
+-                        fact.model_copy(
+-                            update={
+-                                "period_start": start,
+-                                "provenance_locator": f"statement://table/{number}/fiscal-year/{year}?cells={locators}",
+-                            }
+-                        )
+-                    )
+-            components.clear()
+-    return matches[0] if len(matches) == 1 else None
+ 
+ 
+ class InlineXBRLAnchorAdapter:
+@@ -485,12 +361,14 @@
+         # Filter to target_currency and deduplicate identical repeated tags across HTML sections
+         dedup_by_concept: dict[tuple[object, ...], AnchorFact] = {}
+         entity_metric_check: dict[tuple[str, str, date | None, date], Decimal] = {}
+-        groups: dict[tuple[object, ...], list[AnchorFact]] = defaultdict(list)
+         for fact_curr, dedup_key, fact in raw_candidates:
+-            if fact_curr == target_currency:
+-                groups[dedup_key].append(fact)
+-        for dedup_key, facts in groups.items():
+-            fact = _consistent_duplicate(facts)
++            if fact_curr != target_currency:
++                continue
++            existing = dedup_by_concept.get(dedup_key)
++            if existing is not None:
++                if existing.normalized_value != fact.normalized_value:
++                    raise AnchorParseError("IXBRL_CONFLICTING_DUPLICATE_ANCHOR")
++                continue
+             # If two distinct US-GAAP revenue aliases (e.g. Revenues vs RevenueFromContract...)
+             # both appear entity-wide for the exact same period with identical values, collapse to
+             # a single authoritative entity-wide metric anchor so verifier lookup is unique.
+@@ -517,10 +395,6 @@
+                 else:
+                     entity_metric_check[em_key] = fact.normalized_value
+             dedup_by_concept[dedup_key] = fact
+-
+-        annual = _annual_statement_anchor(root, contexts, raw_candidates, target_currency)
+-        if annual is not None:
+-            dedup_by_concept[("verified_statement", annual.provenance_locator)] = annual
+ 
+         if not dedup_by_concept:
+             raise AnchorParseError("IXBRL_NO_FACTS_FOR_TARGET_CURRENCY")
+@@ -879,19 +753,7 @@
+                 )
+                 break
+             if not observations:
+-                observations.append(
+-                    DimensionalObservation(
+-                        item_id="unavailable_segment_axis",
+-                        metric_id="revenue",
+-                        semantic_role="operating_segment",
+-                        member_key="unavailable_segment_axis",
+-                        member_label="Segment axis unavailable",
+-                        value_status="not_reported",
+-                        raw_value=None,
+-                        sign_convention="as_printed",
+-                        missing_reason="IXBRL_NO_SEGMENT_OBSERVATIONS_FOUND",
+-                    )
+-                )
++                raise AnchorParseError("IXBRL_NO_SEGMENT_OBSERVATIONS_FOUND")
+ 
+         bundle_id = uuid5(
+             NAMESPACE_URL,
+--- a/quant_doc2db/evaluation/benchmark.py
++++ b/quant_doc2db/evaluation/benchmark.py
+@@ -49,7 +49,6 @@
+     attach_repair_footnotes,
+ )
+ from quant_doc2db.extraction.identities import expand_member_reference
+-from quant_doc2db.extraction.issuer_schedule import verify_issuer_schedule
+ from quant_doc2db.extraction.member_guard import guard_segment_members
+ from quant_doc2db.extraction.segment_table import PdfSegmentNoteExtractor
+ from quant_doc2db.extraction.tagged_units import bind_tagged_units
+@@ -451,12 +450,6 @@
+                 row["repair_attempts"] = repaired.attempts_used
+                 row["repair_trace"] = list(repaired.audit)
+                 row["repair_stop"] = repaired.stop_reason
+-            if entry["market"] == "US_SEC_10K" and provider == "openai":
+-                final, final_report, schedule = verify_issuer_schedule(
+-                    final, final_report, sections, text, full_anchors, verifier
+-                )
+-                if schedule:
+-                    row["schedule_repair"] = schedule
+             scores[2] = score_output(entry, final, final_report)
+             releases[2] = final_report.overall_status == "PASS"
+             row["final_gate"] = final_report.overall_status
+--- a/quant_doc2db/extraction/issuer_schedule.py
++++ /dev/null
+@@ -1,330 +0,0 @@
+-"""Read one complete issuer-designated revenue schedule as a bounded repair candidate."""
+-
+-from __future__ import annotations
+-
+-import hashlib
+-import re
+-import xml.etree.ElementTree as ET
+-from decimal import Decimal, localcontext
+-from typing import Any
+-from uuid import uuid4
+-
+-from quant_doc2db.anchoring.ixbrl import CONCEPT_METRIC_MAP
+-from quant_doc2db.contracts.generalized import (
+-    DimensionalFactBundle,
+-    DimensionalObservation,
+-    GeneralizedVerificationReport,
+-    SemanticRole,
+-    StructuredAnchorSet,
+-    TextSpanRef,
+-)
+-from quant_doc2db.extraction.html_sections import _TABLE_RE, _TR_RE, _clean_cell_text
+-from quant_doc2db.extraction.tagged_units import _ATTR, _FACT
+-from quant_doc2db.validation.compiler import ARITHMETIC_CONTEXT
+-from quant_doc2db.validation.generalized_verifier import GeneralizedVerifier
+-
+-_BLOCKS = {
+-    "SegmentReportingDisclosureTextBlock",
+-    "ScheduleOfSegmentReportingInformationBySegmentTextBlock",
+-}
+-_CELL = re.compile(r"<t[dh]\b[^>]*(?<!/)>(.*?)</t[dh]>", re.I | re.S)
+-_REVENUE = {k for k, v in CONCEPT_METRIC_MAP.items() if v[0] == "consolidated_revenue"}
+-_AGGREGATE = re.compile(
+-    r"Total|Subtotal|Aggregation|MaterialReconcilingItems|ReportableSegmentsMember", re.I
+-)
+-_GENERIC = re.compile(
+-    r"(?:net |total |external |segment )?(?:sales|revenues?)|total|consolidated", re.I
+-)
+-_SCALES = {"6": "USD millions", "3": "USD thousands", "0": "USD"}
+-
+-
+-def _schedules(root: ET.Element) -> set[int]:
+-    tables = {table: i for i, table in enumerate(root.iterfind(".//{*}table"))}
+-    continuations = {e.get("id"): e for e in root.iterfind(".//{*}continuation")}
+-    indices: set[int] = set()
+-    for block in root.iterfind(".//{*}nonNumeric"):
+-        if block.get("name", "").removeprefix("us-gaap:") not in _BLOCKS:
+-            continue
+-        node: ET.Element | None = block
+-        seen = set()
+-        while node is not None and node not in seen:
+-            seen.add(node)
+-            indices.update(tables[t] for t in node.iterfind(".//{*}table"))
+-            node = continuations.get(node.get("continuedAt", ""))
+-    return indices
+-
+-
+-def issuer_schedule_candidate(
+-    bundle: DimensionalFactBundle, xhtml: str, anchors: StructuredAnchorSet
+-) -> DimensionalFactBundle | None:
+-    """Require one unambiguous printed reconciliation in the actual segment disclosure.
+-
+-    Only leaf operating members and explicitly tagged consolidation adjustments
+-    are admitted. Alternative schedules with different members or values cause abstention.
+-    """
+-    if bundle.currency != "USD" or anchors.document_version_id != bundle.document_version_id:
+-        return None
+-    anchor_values = {
+-        f.normalized_value
+-        for f in anchors.facts
+-        if f.metric_id == "consolidated_revenue"
+-        and not f.dimensions
+-        and f.period_start == bundle.period_start
+-        and f.period_end == bundle.period_end
+-    }
+-    if len(anchor_values) != 1:
+-        return None
+-    entity = next(iter(anchor_values))
+-    try:
+-        root = ET.fromstring(xhtml)
+-    except ET.ParseError:
+-        return None
+-    native = list(_TABLE_RE.finditer(xhtml))
+-    if len(native) != len(root.findall(".//{*}table")):
+-        return None
+-    units = {
+-        u.get("id")
+-        for u in root.iterfind(".//{*}unit")
+-        if len(u) == 1 and u[0].tag.endswith("}measure") and u[0].text == "iso4217:USD"
+-    }
+-    contexts = {
+-        c.get("id"): {
+-            m.get("dimension", ""): m.text or "" for m in c.iterfind(".//{*}explicitMember")
+-        }
+-        for c in root.iterfind(".//{*}context")
+-        if c.findtext(".//{*}startDate") == str(bundle.period_start)
+-        and c.findtext(".//{*}endDate") == str(bundle.period_end)
+-        and c.find(".//{*}typedMember") is None
+-    }
+-
+-    def proof(start: int, end: int) -> TextSpanRef:
+-        return TextSpanRef(
+-            document_version_id=bundle.document_version_id,
+-            physical_page=1,
+-            section_id="ixbrl_filing",
+-            char_start=start,
+-            char_end=end,
+-            verbatim_quote=xhtml[start:end],
+-        )
+-
+-    coherent: dict[
+-        tuple[tuple[str, str, Decimal], ...], tuple[str, tuple[DimensionalObservation, ...]]
+-    ] = {}
+-    for index in sorted(_schedules(root)):
+-        table = native[index]
+-        items: dict[str, tuple[DimensionalObservation, Decimal]] = {}
+-        scales = set()
+-        total_seen = ambiguous = False
+-        headers: list[TextSpanRef] = []
+-        for row in _TR_RE.finditer(table[1]):
+-            cells = list(_CELL.finditer(row[1]))
+-            caption = next(
+-                (c for c in cells if re.search(r"[a-z]", _clean_cell_text(c[1]), re.I)), None
+-            )
+-            label = _clean_cell_text(caption[1]) if caption else ""
+-            row_start = table.start(1) + row.start(1)
+-            texts = [(c, _clean_cell_text(c[1])) for c in cells]
+-            populated = [(c, v) for c, v in texts if v and v not in {"$", "(", ")"}]
+-            if len(populated) >= 3 and not _FACT.search(row[1]):
+-                possible = [
+-                    (c, v)
+-                    for c, v in populated
+-                    if not re.search(
+-                        r"\b(?:millions?|thousands?|year ended|years ended)\b", v, re.I
+-                    )
+-                ]
+-                if len(possible) >= 3 and all(
+-                    re.search(r"[a-z]", v, re.I) and not re.search(r"\d", v) for _, v in possible
+-                ):
+-                    headers = [
+-                        proof(row_start + c.start(1), row_start + c.end(1)) for c, _ in possible
+-                    ]
+-            amount_cells = [
+-                c for c, v in populated if re.fullmatch(r"[(]?[-]?[0-9][0-9,.]*[)]?|[-—–]", v)
+-            ]
+-            for fact in _FACT.finditer(row[1]):
+-                attrs = dict(_ATTR.findall(fact[1]))
+-                dims = contexts.get(attrs.get("contextRef"))
+-                scale = attrs.get("scale", "0")
+-                if (
+-                    dims is None
+-                    or attrs.get("unitRef") not in units
+-                    or scale not in _SCALES
+-                    or attrs.get("name", "").removeprefix("us-gaap:") not in _REVENUE
+-                ):
+-                    continue
+-                raw = _clean_cell_text(fact[2])
+-                if not re.fullmatch(r"[0-9]+(?:,[0-9]{3})*(?:\.[0-9]+)?", raw):
+-                    continue
+-                amount_cell = next(
+-                    (c for c in cells if c.start(1) <= fact.start() < c.end(1)), None
+-                )
+-                if amount_cell is None:
+-                    continue
+-                printed = _clean_cell_text(amount_cell[1])
+-                parentheses = printed == f"({raw})"
+-                negative = parentheses or attrs.get("sign") == "-"
+-                with localcontext(ARITHMETIC_CONTEXT):
+-                    value = Decimal(raw.replace(",", "")).scaleb(int(scale)) * (
+-                        -1 if negative else 1
+-                    )
+-                cons = next(
+-                    (
+-                        v.split(":")[-1]
+-                        for k, v in dims.items()
+-                        if k.endswith(":ConsolidationItemsAxis")
+-                    ),
+-                    "",
+-                )
+-                seg = next(
+-                    (
+-                        v.split(":")[-1]
+-                        for k, v in dims.items()
+-                        if k.endswith(":StatementBusinessSegmentsAxis")
+-                    ),
+-                    "",
+-                )
+-                if any(
+-                    not k.endswith((":ConsolidationItemsAxis", ":StatementBusinessSegmentsAxis"))
+-                    for k in dims
+-                ):
+-                    continue
+-                if not seg and cons in {"", "OperatingSegmentsMember"}:
+-                    if value == entity and (
+-                        "total" in label.lower() or "consolidated" in label.lower() or not label
+-                    ):
+-                        total_seen = True
+-                    continue
+-                role: SemanticRole
+-                if seg and cons in {"", "OperatingSegmentsMember"} and not _AGGREGATE.search(seg):
+-                    role, member = "operating_segment", seg
+-                elif not seg and "Elimination" in cons:
+-                    role, member = "inter_segment_elimination", cons
+-                elif not seg and cons == "CorporateNonSegmentMember":
+-                    role, member = "corporate_unallocated", cons
+-                else:
+-                    continue
+-                if (
+-                    label
+-                    and not _GENERIC.fullmatch(label)
+-                    and caption
+-                    and caption.end() <= fact.start()
+-                ):
+-                    if (
+-                        len(amount_cells) >= 2
+-                        and headers
+-                        and label.casefold()
+-                        in {"revenues from external customers", "intersegment revenues"}
+-                    ):
+-                        continue
+-                    cell_label = label
+-                    label_ref = proof(row_start + caption.start(1), row_start + caption.end(1))
+-                elif len(headers) == len(amount_cells) and amount_cell in amount_cells:
+-                    label_ref = headers[amount_cells.index(amount_cell)]
+-                    cell_label = _clean_cell_text(label_ref.verbatim_quote)
+-                else:
+-                    continue
+-                if len(cell_label) > 100 or _GENERIC.fullmatch(cell_label):
+-                    continue
+-                ref = proof(row_start + amount_cell.start(1), row_start + amount_cell.end(1))
+-                member_key = "member_" + hashlib.sha256(member.encode()).hexdigest()[:20]
+-                obs = DimensionalObservation(
+-                    item_id=f"schedule_{member_key}",
+-                    metric_id="revenue",
+-                    semantic_role=role,
+-                    member_key=member_key,
+-                    member_label=cell_label,
+-                    value_status="observed",
+-                    raw_value=printed if parentheses else raw,
+-                    sign_convention="parentheses_negative"
+-                    if parentheses
+-                    else "elimination_deduction_positive_printed"
+-                    if negative
+-                    else "as_printed",
+-                    span_evidence=(label_ref, ref),
+-                    sign_evidence=(ref,) if negative else (),
+-                )
+-                if member in items and (
+-                    items[member][1] != value or items[member][0].member_label != cell_label
+-                ):
+-                    ambiguous = True
+-                items[member] = (obs, value)
+-                scales.add(scale)
+-        if (
+-            not total_seen
+-            or ambiguous
+-            or len(scales) != 1
+-            or sum(o.semantic_role == "operating_segment" for o, _ in items.values()) < 2
+-        ):
+-            continue
+-        scale = scales.pop()
+-        with localcontext(ARITHMETIC_CONTEXT):
+-            residual = abs(sum((v for _, v in items.values()), Decimal(0)) - entity)
+-            if residual > Decimal("0.5").scaleb(int(scale)) * (len(items) + 1):
+-                continue
+-        key = tuple(
+-            sorted((member, o.semantic_role, value) for member, (o, value) in items.items())
+-        )
+-        if len({o.member_label.casefold() for o, _ in items.values()}) != len(items):
+-            continue
+-        coherent.setdefault(key, (scale, tuple(o for o, _ in items.values())))
+-    if len(coherent) != 1:
+-        return None
+-    scale, observations = next(iter(coherent.values()))
+-    # Preserve all other claims only when their display unit is already identical.
+-    other = tuple(o for o in bundle.observations if o.metric_id != "revenue")
+-    equivalent_units = {
+-        scale_name.casefold()
+-        for scale_name in (
+-            _SCALES[scale],
+-            {"6": "$ in millions", "3": "$ in thousands", "0": "USD"}[scale],
+-            {"6": "in millions", "3": "in thousands", "0": "dollars"}[scale],
+-        )
+-    }
+-    if other and (bundle.raw_unit or "").casefold() not in equivalent_units:
+-        return None
+-    return bundle.model_copy(
+-        update={
+-            "parent_bundle_version_id": bundle.bundle_version_id,
+-            "bundle_version_id": uuid4(),
+-            "raw_unit": _SCALES[scale],
+-            "observations": (*observations, *other),
+-            "issues": tuple(
+-                i
+-                for i in bundle.issues
+-                if i.item_id is None or i.item_id in {o.item_id for o in other}
+-            ),
+-        }
+-    )
+-
+-
+-def verify_issuer_schedule(
+-    bundle: DimensionalFactBundle,
+-    report: GeneralizedVerificationReport,
+-    sections: dict[tuple[int, str], str],
+-    xhtml: str,
+-    anchors: StructuredAnchorSet,
+-    verifier: GeneralizedVerifier,
+-) -> tuple[DimensionalFactBundle, GeneralizedVerificationReport, dict[str, Any] | None]:
+-    if report.overall_status == "PASS":
+-        return bundle, report, None
+-    child = issuer_schedule_candidate(bundle, xhtml, anchors)
+-    if child is None:
+-        return bundle, report, None
+-    candidate_report = verifier.verify(
+-        child, anchors=anchors, section_texts={**sections, (1, "ixbrl_filing"): xhtml}
+-    )
+-    audit = {
+-        "method": "issuer_tagged_schedule",
+-        "base_version": str(bundle.bundle_version_id),
+-        "candidate_version": str(child.bundle_version_id),
+-        "after_gate": candidate_report.overall_status,
+-        "proof": {
+-            o.item_id: [s.model_dump(mode="json") for s in o.span_evidence]
+-            for o in child.observations
+-            if o.item_id.startswith("schedule_")
+-        },
+-    }
+-    if candidate_report.overall_status != "PASS":
+-        return bundle, report, audit
+-    return child, candidate_report, audit
+--- a/quant_doc2db/extraction/member_guard.py
++++ b/quant_doc2db/extraction/member_guard.py
+@@ -42,9 +42,6 @@
+     ]
+     # An observed member/role identifies a single component of this SEC revenue schedule.
+     # Different disaggregated amounts with the same caption can still sum to the entity anchor.
+-    unavailable = any(
+-        o.missing_reason == "IXBRL_NO_SEGMENT_OBSERVATIONS_FOUND" for o in reference.observations
+-    )
+     printed: dict[tuple[str, str, str], set[str]] = {}
+     for obs in bundle.observations:
+         if obs.value_status == "observed" and obs.raw_value:
+@@ -60,15 +57,6 @@
+                     reason=f"Distinct amounts share the same member and role: {obs.member_label}",
+                 )
+             )
+-        if unavailable and obs.value_status in {"observed", "not_applicable"}:
+-            issues.append(
+-                GeneralIssue(
+-                    code="SEGMENT_MEMBER_IDENTITY_UNVERIFIED",
+-                    item_id=obs.item_id,
+-                    reason="The structured reference contains no current segment schedule.",
+-                )
+-            )
+-            continue
+         expected = identities.get(obs.metric_id)
+         # If the exact printed reconciliation caption is tied to a structured
+         # member, require agreement on its role as well as on its amount.
+--- a/quant_doc2db/sdk.py
++++ b/quant_doc2db/sdk.py
+@@ -34,7 +34,6 @@
+     attach_repair_footnotes,
+ )
+ from quant_doc2db.extraction.identities import expand_member_reference
+-from quant_doc2db.extraction.issuer_schedule import verify_issuer_schedule
+ from quant_doc2db.extraction.member_guard import guard_segment_members
+ from quant_doc2db.extraction.router import SectionRouter
+ from quant_doc2db.extraction.segment_table import PdfSegmentNoteExtractor
+@@ -602,14 +601,6 @@
+         repair_attempts = rep_outcome.attempts_used
+         stop_reason = rep_outcome.stop_reason
+ 
+-    schedule_repair = None
+-    if use_api and suffix != ".pdf":
+-        final_bundle, final_report, schedule_repair = verify_issuer_schedule(
+-            final_bundle, final_report, section_texts, xhtml_text, anchors, verifier
+-        )
+-        if schedule_repair and final_report.overall_status == "PASS":
+-            stop_reason = "issuer_schedule_verified"
+-
+     # 3. Optional Persistence & Dual-Hash Release in SQLite or PostgreSQL 17 Ledger
+     ledger_info: dict[str, Any] | None = None
+     if ledger is not None:
+@@ -646,7 +637,6 @@
+             for f in anchors.facts
+             if f.metric_id == "consolidated_revenue"
+             and not f.dimensions
+-            and f.period_start == final_bundle.period_start
+             and f.period_end == final_bundle.period_end
+         ),
+         None,
+@@ -688,7 +678,6 @@
+             "reason_codes": list(final_report.reason_codes),
+         },
+         "display_unit_binding": unit_binding,
+-        "schedule_repair": schedule_repair,
+         "model_audit": audit_summary,
+         "ledger": ledger_info,
+     }

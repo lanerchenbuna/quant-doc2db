@@ -1,0 +1,11 @@
+{
+  "request_sha256": "613f26d5e2014011e40b699b242495a9b91c740a5a1259f54571f517582e5d0d",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"In thousands\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Communication services\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Fiscal Years Ended\\nMarch 31, 2025 | March 31, 2024 | March 31, 2023\\n(In thousands)\\nRevenues:\",\n      \"raw_value\": \"3,298,485\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Total communication services revenues | 3,298,485 | 3,141,540 | 1,704,775\",\n      \"physical_page\": 72,\n      \"section_id\": \"sec_segment_table_72\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Defense and advanced technologies\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Fiscal Years Ended\\nMarch 31, 2025 | March 31, 2024 | March 31, 2023\\n(In thousands)\\nRevenues:\",\n      \"raw_value\": \"1,221,086\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Total defense and advanced technologies revenues | 1,221,086 | 1,142,218 | 851,383\",\n      \"physical_page\": 72,\n      \"section_id\": \"sec_segment_table_72\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"inter_segment_elimination\",\n      \"member_label\": \"Elimination of intersegment revenues\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Fiscal Years Ended\\nMarch 31, 2025 | March 31, 2024 | March 31, 2023\\n(In thousands)\\nRevenues:\",\n      \"raw_value\": \"—\",\n      \"sign_convention\": \"elimination_deduction_positive_printed\",\n      \"quote_hint\": \"Elimination of intersegment revenues | — | — | —\",\n      \"physical_page\": 72,\n      \"section_id\": \"sec_segment_table_72\"\n    }\n  ]\n}",
+    "prompt_tokens": 2190,
+    "completion_tokens": 555,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "292273e2e287a78c5b7661e9d12519128efa4a58251cfdda5db9b2ec9126e7ae"
+}

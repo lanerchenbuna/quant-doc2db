@@ -1,0 +1,11 @@
+{
+  "document": "emn_archive",
+  "discovery": "After inference",
+  "prior_manifest_sha256": "d72dbae34b7f3246eeab60a4c4d84730fb79d6cc22558f6ee4f90f931de908a0",
+  "amended_manifest_sha256": "7271c1522430d14dfcc90731b725169dca6ea7c274b1568690d6d3973f34b404",
+  "prior_table": 140,
+  "prior_scope": "Operating segment subtotal, 9,364 million",
+  "corrected_table": 146,
+  "corrected_scope": "Consolidated sales, 9,382 million, including the issuer-reported Other (2) of 18 million",
+  "remaining_nine_issuers": "unchanged"
+}

@@ -1,0 +1,11 @@
+{
+  "request_sha256": "255032ffaccc2716699fd79b05a2d466a92e46ddaa5e6c3900e6dbc7144a3f36",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"(In thousands)\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Product development and licensing agreements\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Year Ended | Increase/ | Increase/\\nDecember 31, | (Decrease) | (Decrease)\\n2021 | 2020 | %\",\n      \"raw_value\": \"31\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Product development and licensing agreements | 31 | 2,301 | (2,270) | (99) | %\",\n      \"physical_page\": 229,\n      \"section_id\": \"sec_segment_table_229\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Contracts and grants\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Year Ended | Increase/ | Increase/\\nDecember 31, | (Decrease) | (Decrease)\\n2021 | 2020 | %\",\n      \"raw_value\": \"4,620\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Contracts and grants | 4,620 | 5,117 | (497) | (10) | %\",\n      \"physical_page\": 229,\n      \"section_id\": \"sec_segment_table_229\"\n    }\n  ],\n  \"claims\": []\n}",
+    "prompt_tokens": 2059,
+    "completion_tokens": 365,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "74437c5411c868ebb365f3992c732d146dfb66fda6a2550f49da55b9c8083df2"
+}

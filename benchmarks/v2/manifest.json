@@ -1,0 +1,2806 @@
+{
+  "schema_version": "benchmark_corpus.v2",
+  "selection": "22 previously selected SEC filings with supported reconciling axes; selection-biased development corpus, not a held-out representative test set",
+  "cn_labels": "Frozen parser-derived silver labels; excluded from independent accuracy claims",
+  "documents": [
+    {
+      "document_id": "aapl_2026fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000320193",
+      "period_start": "2025-09-28",
+      "period_end": "2026-09-26",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "source_path": "data/sec_10k/raw/aapl-20260926.htm",
+      "source_sha256": "fd93f24fcd8cbcde1bc6cb76edeb47af15e68dbee0731b671057fc15ff205756",
+      "gold": [
+        {
+          "field_id": "revenue_americassegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Americas",
+            "AmericasSegmentMember",
+            "Net sales",
+            "americassegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "198083000000",
+          "source_span": {
+            "document_version_id": "ac318f8c-f90a-5784-8418-069e3f06e205",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1353079,
+            "char_end": 1353284,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-150\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1084\">198,083</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_europesegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Europe",
+            "EuropeSegmentMember",
+            "Net sales",
+            "europesegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "127604000000",
+          "source_span": {
+            "document_version_id": "ac318f8c-f90a-5784-8418-069e3f06e205",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1353893,
+            "char_end": 1354098,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-151\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1085\">127,604</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_greaterchinasegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Greater China",
+            "GreaterChinaSegmentMember",
+            "Net sales",
+            "greaterchinasegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "82378000000",
+          "source_span": {
+            "document_version_id": "ac318f8c-f90a-5784-8418-069e3f06e205",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1354707,
+            "char_end": 1354911,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-152\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1086\">82,378</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_japansegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Japan",
+            "JapanSegmentMember",
+            "Net sales",
+            "japansegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "30908000000",
+          "source_span": {
+            "document_version_id": "ac318f8c-f90a-5784-8418-069e3f06e205",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1355520,
+            "char_end": 1355724,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-153\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1087\">30,908</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_restofasiapacificsegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Net sales",
+            "Rest Of Asia Pacific",
+            "RestOfAsiaPacificSegmentMember",
+            "restofasiapacificsegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "39861000000",
+          "source_span": {
+            "document_version_id": "ac318f8c-f90a-5784-8418-069e3f06e205",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1356333,
+            "char_end": 1356537,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-154\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1088\">39,861</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "msft_2026fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000789019",
+      "period_start": "2025-07-01",
+      "period_end": "2026-06-30",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "source_path": "data/sec_10k/raw/msft-20260630.htm",
+      "source_sha256": "5b1af08a0786a5867cc0a03556d9aa4e310f3bca5f2423069f1289d2237fdc28",
+      "gold": [
+        {
+          "field_id": "revenue_productivityandbusinessprocessesmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Productivity And Business Processes",
+            "Productivity and Business Processes",
+            "ProductivityAndBusinessProcessesMember",
+            "productivityandbusinessprocessesmember"
+          ],
+          "value_status": "observed",
+          "value": "139996000000",
+          "source_span": {
+            "document_version_id": "4af295ec-82a5-5f6e-9313-0e7aa64a9e1f",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 7427035,
+            "char_end": 7427307,
+            "verbatim_quote": "<ix:nonFraction id=\"F_ac0ce5dd-e6a4-4ea0-b444-c8be614d09dc\" contextRef=\"C_007d085b-16be-487c-b22c-4e0afdd5cc58\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" unitRef=\"U_USD\" scale=\"6\" decimals=\"-6\" format=\"ixt:num-dot-decimal\">139,996</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_intelligentcloudmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Intelligent Cloud",
+            "IntelligentCloudMember",
+            "intelligentcloudmember"
+          ],
+          "value_status": "observed",
+          "value": "137791000000",
+          "source_span": {
+            "document_version_id": "4af295ec-82a5-5f6e-9313-0e7aa64a9e1f",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 7476320,
+            "char_end": 7476592,
+            "verbatim_quote": "<ix:nonFraction id=\"F_a06acec4-abed-4c4a-8bc2-57409c2d1093\" contextRef=\"C_c4b4c258-8b46-4318-86c1-218c3d731d53\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" unitRef=\"U_USD\" scale=\"6\" decimals=\"-6\" format=\"ixt:num-dot-decimal\">137,791</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_morepersonalcomputingmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "More Personal Computing",
+            "MorePersonalComputingMember",
+            "morepersonalcomputingmember"
+          ],
+          "value_status": "observed",
+          "value": "54052000000",
+          "source_span": {
+            "document_version_id": "4af295ec-82a5-5f6e-9313-0e7aa64a9e1f",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 7524986,
+            "char_end": 7525257,
+            "verbatim_quote": "<ix:nonFraction id=\"F_b172b8cc-466d-4448-803b-ec73bcc8673d\" contextRef=\"C_2a3f7495-56da-49b0-8095-4459ec5fae64\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" unitRef=\"U_USD\" scale=\"6\" decimals=\"-6\" format=\"ixt:num-dot-decimal\">54,052</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "goog_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0001652044",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "source_path": "data/sec_10k/raw/goog-20251231.htm",
+      "source_sha256": "e7c827c29f740b0c623a87975616e0a2801d61dff12d6903a3bc059617425e35",
+      "gold": [
+        {
+          "field_id": "revenue_googleservicesmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Google Services",
+            "Google Services total",
+            "GoogleServicesMember",
+            "googleservicesmember"
+          ],
+          "value_status": "observed",
+          "value": "342721000000",
+          "source_span": {
+            "document_version_id": "6f7bad0b-8266-56d1-ab4a-15e6f0bffd4c",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1217682,
+            "char_end": 1217885,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-74\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-499\">342,721</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_googlecloudmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Google Cloud",
+            "GoogleCloudMember",
+            "googlecloudmember"
+          ],
+          "value_status": "observed",
+          "value": "58705000000",
+          "source_span": {
+            "document_version_id": "6f7bad0b-8266-56d1-ab4a-15e6f0bffd4c",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1219691,
+            "char_end": 1219893,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-77\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-502\">58,705</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_allothersegmentsmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "All Other Segments",
+            "AllOtherSegmentsMember",
+            "Other Bets",
+            "allothersegmentsmember"
+          ],
+          "value_status": "observed",
+          "value": "1537000000",
+          "source_span": {
+            "document_version_id": "6f7bad0b-8266-56d1-ab4a-15e6f0bffd4c",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1221666,
+            "char_end": 1221867,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-80\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-505\">1,537</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_hedgingandotherreconcilingrevenue",
+          "metric_id": "revenue",
+          "semantic_role": "corporate_unallocated",
+          "aliases": [
+            "Hedging And Other Reconciling Revenue",
+            "Hedging gains (losses)",
+            "HedgingAndOtherReconcilingRevenue",
+            "hedgingandotherreconcilingrevenue"
+          ],
+          "value_status": "observed",
+          "value": "-127000000",
+          "source_span": {
+            "document_version_id": "6f7bad0b-8266-56d1-ab4a-15e6f0bffd4c",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1223557,
+            "char_end": 1223718,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-1\" decimals=\"-6\" sign=\"-\" name=\"us-gaap:RevenueNotFromContractWithCustomer\" scale=\"6\" id=\"f-508\">127</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "amzn_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0001018724",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "source_path": "data/sec_10k/raw/amzn-20251231.htm",
+      "source_sha256": "0f36cba9b7c60a2945941921e97814c04ccdba57a995eb712bbd10dbe57207d6",
+      "gold": [
+        {
+          "field_id": "revenue_northamericasegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "North America",
+            "NorthAmericaSegmentMember",
+            "northamericasegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "426305000000",
+          "source_span": {
+            "document_version_id": "ab13ee3d-5718-5247-be54-586a2e383269",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1720832,
+            "char_end": 1721037,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-139\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1413\">426,305</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_internationalsegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "International",
+            "InternationalSegmentMember",
+            "internationalsegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "161894000000",
+          "source_span": {
+            "document_version_id": "ab13ee3d-5718-5247-be54-586a2e383269",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1729219,
+            "char_end": 1729424,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-140\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1422\">161,894</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_amazonwebservicessegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "AWS",
+            "Amazon Web Services",
+            "AmazonWebServicesSegmentMember",
+            "amazonwebservicessegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "128725000000",
+          "source_span": {
+            "document_version_id": "ab13ee3d-5718-5247-be54-586a2e383269",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1737604,
+            "char_end": 1737809,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-141\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1431\">128,725</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "meta_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0001326801",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+      "source_path": "data/sec_10k/raw/meta-20251231.htm",
+      "source_sha256": "dbf814d17bfb41398132dac0403ebb141d6804d690a3e8ef3b77bff56cee3f5b",
+      "gold": [
+        {
+          "field_id": "revenue_familyofappsmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Family Of Apps",
+            "Family of Apps",
+            "FamilyOfAppsMember",
+            "familyofappsmember"
+          ],
+          "value_status": "observed",
+          "value": "198759000000",
+          "source_span": {
+            "document_version_id": "0b632407-581e-5186-83a2-9fa3ef13aa9f",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1416974,
+            "char_end": 1417177,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-63\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-446\">198,759</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_realitylabsmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Reality Labs",
+            "RealityLabsMember",
+            "realitylabsmember"
+          ],
+          "value_status": "observed",
+          "value": "2207000000",
+          "source_span": {
+            "document_version_id": "0b632407-581e-5186-83a2-9fa3ef13aa9f",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1419096,
+            "char_end": 1419297,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-66\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-449\">2,207</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "nvda_2026fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0001045810",
+      "period_start": "2025-01-27",
+      "period_end": "2026-01-25",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "source_path": "data/sec_10k/raw/nvda-20260125.htm",
+      "source_sha256": "252f0bfc0fbd456d4f018d96d940d6792e423cd5f73f8ef3be5917d4bc7bd79a",
+      "gold": [
+        {
+          "field_id": "revenue_computeandnetworkingsegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "(In millions)",
+            "Compute And Networking",
+            "ComputeAndNetworkingSegmentMember",
+            "computeandnetworkingsegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "193479000000",
+          "source_span": {
+            "document_version_id": "db21ac99-7677-51a7-a605-c6d3ab5b3d2c",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1697676,
+            "char_end": 1697838,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-193\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1119\">193,479</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_graphicssegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "(In millions)",
+            "Graphics",
+            "GraphicsSegmentMember",
+            "graphicssegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "22459000000",
+          "source_span": {
+            "document_version_id": "db21ac99-7677-51a7-a605-c6d3ab5b3d2c",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1698443,
+            "char_end": 1698604,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-194\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1120\">22,459</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "tsla_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0001318605",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      "source_path": "data/sec_10k/raw/tsla-20251231.htm",
+      "source_sha256": "b085fd1b8a417675f9a884454239989c815df4ea93356dd2ce04ef55c9617623",
+      "gold": [
+        {
+          "field_id": "revenue_automotivesegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Automotive",
+            "Automotive segment",
+            "AutomotiveSegmentMember",
+            "automotivesegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "82056000000",
+          "source_span": {
+            "document_version_id": "624f64be-1a15-5039-99d4-5251074a5c4c",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2147933,
+            "char_end": 2148094,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-391\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1657\">82,056</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_energygenerationandstoragesegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Energy Generation And Storage",
+            "Energy generation and storage segment",
+            "EnergyGenerationAndStorageSegmentMember",
+            "energygenerationandstoragesegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "12771000000",
+          "source_span": {
+            "document_version_id": "624f64be-1a15-5039-99d4-5251074a5c4c",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2156623,
+            "char_end": 2156784,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-394\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1666\">12,771</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "orcl_2026fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0001341439",
+      "period_start": "2025-06-01",
+      "period_end": "2026-05-31",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+      "source_path": "data/sec_10k/raw/orcl-20260531.htm",
+      "source_sha256": "5c4a0ecb485c2dfeb47e88487bedd84cc839d53f77217d1e7ad0f5aff4780595",
+      "gold": [
+        {
+          "field_id": "revenue_cloudandsoftwarebusinessmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Cloud And Software Business",
+            "Cloud and software:",
+            "CloudAndSoftwareBusinessMember",
+            "cloudandsoftwarebusinessmember"
+          ],
+          "value_status": "observed",
+          "value": "58530000000",
+          "source_span": {
+            "document_version_id": "250f6fa0-fa3e-5a03-bc27-4d0bc6f5cabb",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 5745209,
+            "char_end": 5745480,
+            "verbatim_quote": "<ix:nonFraction id=\"F_3a81ddbd-243f-4bda-8ceb-0f8b6f9481f9\" contextRef=\"C_02c37303-6a37-42c0-8b2a-8f6b7bd2cf3a\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" unitRef=\"U_USD\" scale=\"6\" decimals=\"-6\" format=\"ixt:num-dot-decimal\">58,530</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_hardwarebusinessmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Hardware Business",
+            "Hardware:",
+            "HardwareBusinessMember",
+            "hardwarebusinessmember"
+          ],
+          "value_status": "observed",
+          "value": "3084000000",
+          "source_span": {
+            "document_version_id": "250f6fa0-fa3e-5a03-bc27-4d0bc6f5cabb",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 5773408,
+            "char_end": 5773678,
+            "verbatim_quote": "<ix:nonFraction id=\"F_466e24b7-910e-4db7-ab24-f7f1d9fd1c4b\" contextRef=\"C_be5700b3-fa6e-42e6-88a9-6c21bd1cd126\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" unitRef=\"U_USD\" scale=\"6\" decimals=\"-6\" format=\"ixt:num-dot-decimal\">3,084</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_servicesbusinessmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Services Business",
+            "Services:",
+            "ServicesBusinessMember",
+            "servicesbusinessmember"
+          ],
+          "value_status": "observed",
+          "value": "5743000000",
+          "source_span": {
+            "document_version_id": "250f6fa0-fa3e-5a03-bc27-4d0bc6f5cabb",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 5801607,
+            "char_end": 5801877,
+            "verbatim_quote": "<ix:nonFraction id=\"F_9371ae9b-6284-4e1a-af4b-6a9cceca22d9\" contextRef=\"C_07791ae8-439c-4847-a1ab-dd9baab45706\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" unitRef=\"U_USD\" scale=\"6\" decimals=\"-6\" format=\"ixt:num-dot-decimal\">5,743</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "amd_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000002488",
+      "period_start": "2024-12-29",
+      "period_end": "2025-12-27",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+      "source_path": "data/sec_10k/raw/amd-20251227.htm",
+      "source_sha256": "7547f3d4ed876a376cb48a633ac42a710a81d61ee9a0017fb27b5a33f47fc50f",
+      "gold": [
+        {
+          "field_id": "revenue_datacentermember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Data Center",
+            "Datacenter",
+            "DatacenterMember",
+            "datacentermember"
+          ],
+          "value_status": "observed",
+          "value": "16635000000",
+          "source_span": {
+            "document_version_id": "00c8474a-1e44-5408-9516-415a175a272e",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1126993,
+            "char_end": 1127195,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-54\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-497\">16,635</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_clientandgamingmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Client And Gaming",
+            "ClientAndGamingMember",
+            "Total Client and Gaming",
+            "clientandgamingmember"
+          ],
+          "value_status": "observed",
+          "value": "14550000000",
+          "source_span": {
+            "document_version_id": "00c8474a-1e44-5408-9516-415a175a272e",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1133947,
+            "char_end": 1134149,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-63\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-506\">14,550</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_embeddedmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Embedded",
+            "EmbeddedMember",
+            "embeddedmember"
+          ],
+          "value_status": "observed",
+          "value": "3454000000",
+          "source_span": {
+            "document_version_id": "00c8474a-1e44-5408-9516-415a175a272e",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1136060,
+            "char_end": 1136261,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-66\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-509\">3,454</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "csco_2026fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000858877",
+      "period_start": "2025-07-27",
+      "period_end": "2026-07-25",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm",
+      "source_path": "data/sec_10k/raw/csco-20260725.htm",
+      "source_sha256": "df5712dda81567a422aefba3fa2781ba793ae19d63bd217a416f85c06d0b2fd0",
+      "gold": [
+        {
+          "field_id": "revenue_americassegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Americas",
+            "AmericasSegmentMember",
+            "americassegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "37799000000",
+          "source_span": {
+            "document_version_id": "5c334b92-25cb-51a7-a301-3318744f47d1",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3126887,
+            "char_end": 3127091,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-490\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-2115\">37,799</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_europemiddleeastandafricasegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "EMEA",
+            "Europe Middle East And Africa",
+            "EuropeMiddleEastAndAfricaSegmentMember",
+            "europemiddleeastandafricasegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "16613000000",
+          "source_span": {
+            "document_version_id": "5c334b92-25cb-51a7-a301-3318744f47d1",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3129465,
+            "char_end": 3129669,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-493\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-2118\">16,613</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_asiapacificjapanandchinasegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "APJC",
+            "Asia Pacific Japan And China",
+            "AsiaPacificJapanAndChinaSegmentMember",
+            "asiapacificjapanandchinasegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "8914000000",
+          "source_span": {
+            "document_version_id": "5c334b92-25cb-51a7-a301-3318744f47d1",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3131635,
+            "char_end": 3131838,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-496\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-2121\">8,914</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "cost_2026fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000909832",
+      "period_start": "2025-09-01",
+      "period_end": "2026-08-30",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+      "source_path": "data/sec_10k/raw/cost-20260830.htm",
+      "source_sha256": "372d053eb8055c8fbf10b1f2b3977e487344526828355b70ccf89ea9241a9a42",
+      "gold": [
+        {
+          "field_id": "revenue_unitedstatesmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Total revenue",
+            "United States",
+            "UnitedStatesMember",
+            "unitedstatesmember"
+          ],
+          "value_status": "observed",
+          "value": "219823000000",
+          "source_span": {
+            "document_version_id": "e5a6a636-c6b9-529e-8950-fc032f494db7",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1227888,
+            "char_end": 1228092,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-127\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-858\">219,823</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_canadamember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Canada",
+            "CanadaMember",
+            "Total revenue",
+            "canadamember"
+          ],
+          "value_status": "observed",
+          "value": "40561000000",
+          "source_span": {
+            "document_version_id": "e5a6a636-c6b9-529e-8950-fc032f494db7",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1237882,
+            "char_end": 1238085,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-130\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-870\">40,561</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_otherinternationalmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Other International",
+            "OtherInternationalMember",
+            "Total revenue",
+            "otherinternationalmember"
+          ],
+          "value_status": "observed",
+          "value": "42770000000",
+          "source_span": {
+            "document_version_id": "e5a6a636-c6b9-529e-8950-fc032f494db7",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1247880,
+            "char_end": 1248083,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-133\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-882\">42,770</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "pep_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000077476",
+      "period_start": "2024-12-29",
+      "period_end": "2025-12-27",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+      "source_path": "data/sec_10k/raw/pep-20251227.htm",
+      "source_sha256": "1f5dde06fe70228f52c90d8b2868850c90958deda5cde96a0892534408e0cc8b",
+      "gold": [
+        {
+          "field_id": "revenue_pepsicofoodsnorthamericamember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Net revenue",
+            "Pepsi Co Foods North America",
+            "PepsiCoFoodsNorthAmericaMember",
+            "pepsicofoodsnorthamericamember"
+          ],
+          "value_status": "observed",
+          "value": "27528000000",
+          "source_span": {
+            "document_version_id": "d56f7a93-68a5-5ed0-8a03-98e716975deb",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1552701,
+            "char_end": 1552860,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-74\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-509\">27,528</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_pepsicobeveragesnorthamericamember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Net revenue",
+            "Pepsi Co Beverages North America",
+            "PepsiCoBeveragesNorthAmericaMember",
+            "pepsicobeveragesnorthamericamember"
+          ],
+          "value_status": "observed",
+          "value": "28197000000",
+          "source_span": {
+            "document_version_id": "d56f7a93-68a5-5ed0-8a03-98e716975deb",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1553552,
+            "char_end": 1553711,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-75\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-510\">28,197</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_internationalbeveragefranchisemember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "International Beverage Franchise",
+            "InternationalBeverageFranchiseMember",
+            "Net revenue",
+            "internationalbeveragefranchisemember"
+          ],
+          "value_status": "observed",
+          "value": "4997000000",
+          "source_span": {
+            "document_version_id": "d56f7a93-68a5-5ed0-8a03-98e716975deb",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1554403,
+            "char_end": 1554561,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-76\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-511\">4,997</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_europemiddleeastafricasegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Europe Middle East Africa",
+            "EuropeMiddleEastAfricaSegmentMember",
+            "Net revenue",
+            "europemiddleeastafricasegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "18025000000",
+          "source_span": {
+            "document_version_id": "d56f7a93-68a5-5ed0-8a03-98e716975deb",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1555253,
+            "char_end": 1555412,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-77\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-512\">18,025</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_latinamericafoodssegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Latin America Foods",
+            "LatinAmericaFoodsSegmentMember",
+            "Net revenue",
+            "latinamericafoodssegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "10549000000",
+          "source_span": {
+            "document_version_id": "d56f7a93-68a5-5ed0-8a03-98e716975deb",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1556104,
+            "char_end": 1556263,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-78\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-513\">10,549</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_asiapacificfoodssegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Asia Pacific Foods",
+            "AsiaPacificFoodsSegmentMember",
+            "Net revenue",
+            "asiapacificfoodssegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "4629000000",
+          "source_span": {
+            "document_version_id": "d56f7a93-68a5-5ed0-8a03-98e716975deb",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1556955,
+            "char_end": 1557113,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-79\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-514\">4,629</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "dis_2026fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0001744489",
+      "period_start": "2025-09-28",
+      "period_end": "2026-10-03",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+      "source_path": "data/sec_10k/raw/dis-20261003.htm",
+      "source_sha256": "dae252f2fecdb3c082c3c30b0677d69002d6e7c35f64f24394cafecc324942d1",
+      "gold": [
+        {
+          "field_id": "revenue_entertainmentsegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "46,562",
+            "Entertainment",
+            "EntertainmentSegmentMember",
+            "entertainmentsegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "46562000000",
+          "source_span": {
+            "document_version_id": "0ffa2c36-63c2-5c38-a893-73fcf6c6d15a",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1961360,
+            "char_end": 1961519,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-11\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-533\">46,562</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_sportssegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "18,632",
+            "Sports",
+            "SportsSegmentMember",
+            "sportssegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "18632000000",
+          "source_span": {
+            "document_version_id": "0ffa2c36-63c2-5c38-a893-73fcf6c6d15a",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1968215,
+            "char_end": 1968374,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-13\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-542\">18,632</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_experiencessegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Experiences",
+            "ExperiencesSegmentMember",
+            "experiencessegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "39566000000",
+          "source_span": {
+            "document_version_id": "0ffa2c36-63c2-5c38-a893-73fcf6c6d15a",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1970439,
+            "char_end": 1970598,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-21\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-545\">39,566</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_segmenteliminationsmember",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "aliases": [
+            "Eliminations",
+            "Segment Eliminations",
+            "SegmentEliminationsMember",
+            "segmenteliminationsmember"
+          ],
+          "value_status": "observed",
+          "value": "-2416000000",
+          "source_span": {
+            "document_version_id": "0ffa2c36-63c2-5c38-a893-73fcf6c6d15a",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1972639,
+            "char_end": 1972807,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-111\" decimals=\"-6\" sign=\"-\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-548\">2,416</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "hon_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000773840",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/hon-20251231.htm",
+      "source_path": "data/sec_10k/raw/hon-20251231.htm",
+      "source_sha256": "4d0f518f723daac678a4d8f1a7d2855823bd81a7aea6464512b0e3db287a73f3",
+      "gold": [
+        {
+          "field_id": "revenue_aerospacetechnologiesmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Aerospace Technologies",
+            "AerospaceTechnologiesMember",
+            "Net Aerospace Technologies sales",
+            "aerospacetechnologiesmember"
+          ],
+          "value_status": "observed",
+          "value": "17510000000",
+          "source_span": {
+            "document_version_id": "c8b0046e-f95b-5578-bd8a-9014754cb2ee",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2126912,
+            "char_end": 2127115,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-137\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-780\">17,510</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_industrialautomationmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Industrial Automation",
+            "IndustrialAutomationMember",
+            "Net Industrial Automation sales",
+            "industrialautomationmember"
+          ],
+          "value_status": "observed",
+          "value": "9401000000",
+          "source_span": {
+            "document_version_id": "c8b0046e-f95b-5578-bd8a-9014754cb2ee",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2139382,
+            "char_end": 2139584,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-152\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-795\">9,401</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_buildingautomationmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Building Automation",
+            "BuildingAutomationMember",
+            "Net Building Automation sales",
+            "buildingautomationmember"
+          ],
+          "value_status": "observed",
+          "value": "7367000000",
+          "source_span": {
+            "document_version_id": "c8b0046e-f95b-5578-bd8a-9014754cb2ee",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2147776,
+            "char_end": 2147978,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-161\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-804\">7,367</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_energyandsustainabilitysolutionsmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Energy And Sustainability Solutions",
+            "EnergyAndSustainabilitySolutionsMember",
+            "Net Energy and Sustainability Solutions sales",
+            "energyandsustainabilitysolutionsmember"
+          ],
+          "value_status": "observed",
+          "value": "3134000000",
+          "source_span": {
+            "document_version_id": "c8b0046e-f95b-5578-bd8a-9014754cb2ee",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2153444,
+            "char_end": 2153646,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-167\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-810\">3,134</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_corporateandreconcilingitemsmember",
+          "metric_id": "revenue",
+          "semantic_role": "corporate_unallocated",
+          "aliases": [
+            "Corporate And Reconciling Items",
+            "Corporate and All Other",
+            "CorporateAndReconcilingItemsMember",
+            "corporateandreconcilingitemsmember"
+          ],
+          "value_status": "observed",
+          "value": "30000000",
+          "source_span": {
+            "document_version_id": "c8b0046e-f95b-5578-bd8a-9014754cb2ee",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2156048,
+            "char_end": 2156218,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-170\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"6\" id=\"f-813\">30</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "jnj_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000200406",
+      "period_start": "2024-12-30",
+      "period_end": "2025-12-28",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
+      "source_path": "data/sec_10k/raw/jnj-20251228.htm",
+      "source_sha256": "8cc8f0503da2e295831bff940f86ad6d305958bb99d645a69b3b6b862bce42ba",
+      "gold": [
+        {
+          "field_id": "revenue_innovativemedicinemember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Innovative Medicine",
+            "InnovativeMedicineMember",
+            "Worldwide",
+            "innovativemedicinemember"
+          ],
+          "value_status": "observed",
+          "value": "60401000000",
+          "source_span": {
+            "document_version_id": "b3845b42-32e3-521a-ba81-7cdd5be9a5d8",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3013496,
+            "char_end": 3013700,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-115\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-2560\">60,401</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_medtechmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Med Tech",
+            "MedTechMember",
+            "Worldwide",
+            "medtechmember"
+          ],
+          "value_status": "observed",
+          "value": "33792000000",
+          "source_span": {
+            "document_version_id": "b3845b42-32e3-521a-ba81-7cdd5be9a5d8",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3185480,
+            "char_end": 3185684,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-116\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-2809\">33,792</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "pg_2026fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000080424",
+      "period_start": "2025-07-01",
+      "period_end": "2026-06-30",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm",
+      "source_path": "data/sec_10k/raw/pg-20260630.htm",
+      "source_sha256": "2185e1d49b3fb89c6b15c6bb626d62163e611292ff24539a23f636bbfd01e783",
+      "gold": [
+        {
+          "field_id": "revenue_beautysegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Beauty",
+            "BeautySegmentMember",
+            "Net sales",
+            "beautysegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "16023000000",
+          "source_span": {
+            "document_version_id": "d1da1ff9-4460-5603-b136-d1d5c2711ed4",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1251184,
+            "char_end": 1251344,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-148\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-569\">16,023</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_groomingsegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Grooming",
+            "GroomingSegmentMember",
+            "Net sales",
+            "groomingsegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "6918000000",
+          "source_span": {
+            "document_version_id": "d1da1ff9-4460-5603-b136-d1d5c2711ed4",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1252167,
+            "char_end": 1252326,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-149\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-570\">6,918</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_healthcaresegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Health Care",
+            "HealthCareSegmentMember",
+            "Net sales",
+            "healthcaresegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "12456000000",
+          "source_span": {
+            "document_version_id": "d1da1ff9-4460-5603-b136-d1d5c2711ed4",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1253149,
+            "char_end": 1253309,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-150\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-571\">12,456</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_fabrichomecaresegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Fabric Home Care",
+            "FabricHomeCareSegmentMember",
+            "Net sales",
+            "fabrichomecaresegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "30314000000",
+          "source_span": {
+            "document_version_id": "d1da1ff9-4460-5603-b136-d1d5c2711ed4",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1254132,
+            "char_end": 1254292,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-151\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-572\">30,314</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_babyfemininefamilycaresegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Baby Feminine Family Care",
+            "BabyFeminineFamilyCareSegmentMember",
+            "Net sales",
+            "babyfemininefamilycaresegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "20401000000",
+          "source_span": {
+            "document_version_id": "d1da1ff9-4460-5603-b136-d1d5c2711ed4",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1255115,
+            "char_end": 1255275,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-152\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-573\">20,401</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_corporatenonsegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "corporate_unallocated",
+          "aliases": [
+            "Corporate Non",
+            "CorporateNonSegmentMember",
+            "Net sales",
+            "corporatenonsegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "919000000",
+          "source_span": {
+            "document_version_id": "d1da1ff9-4460-5603-b136-d1d5c2711ed4",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1256098,
+            "char_end": 1256226,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-153\" decimals=\"-6\" name=\"us-gaap:Revenues\" scale=\"6\" id=\"f-574\">919</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "ba_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000012927",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+      "source_path": "data/sec_10k/raw/ba-20251231.htm",
+      "source_sha256": "918c31262a2ac730fb6b3700a5108562f174cb75fda4c8c5f4ab3d4b80802468",
+      "gold": [
+        {
+          "field_id": "revenue_commercialairplanessegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Commercial Airplanes",
+            "CommercialAirplanesSegmentMember",
+            "commercialairplanessegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "41494000000",
+          "source_span": {
+            "document_version_id": "f81fcc72-a042-5209-a89f-c55c4cf2a1b6",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1510288,
+            "char_end": 1510447,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-65\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-533\">41,494</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_defensespaceandsecuritysegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Defense Space And Security",
+            "Defense, Space & Security",
+            "DefenseSpaceAndSecuritySegmentMember",
+            "defensespaceandsecuritysegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "27234000000",
+          "source_span": {
+            "document_version_id": "f81fcc72-a042-5209-a89f-c55c4cf2a1b6",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1512274,
+            "char_end": 1512433,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-68\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-536\">27,234</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_globalservicessegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Global Services",
+            "GlobalServicesSegmentMember",
+            "globalservicessegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "20923000000",
+          "source_span": {
+            "document_version_id": "f81fcc72-a042-5209-a89f-c55c4cf2a1b6",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1514247,
+            "char_end": 1514406,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-71\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-539\">20,923</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_corporatereconcilingitemsandeliminationsmember",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "aliases": [
+            "Corporate Reconciling Items And Eliminations",
+            "CorporateReconcilingItemsAndEliminationsMember",
+            "Unallocated items, eliminations and other",
+            "corporatereconcilingitemsandeliminationsmember"
+          ],
+          "value_status": "observed",
+          "value": "-188000000",
+          "source_span": {
+            "document_version_id": "f81fcc72-a042-5209-a89f-c55c4cf2a1b6",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1516484,
+            "char_end": 1516620,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-74\" decimals=\"-6\" sign=\"-\" name=\"us-gaap:Revenues\" scale=\"6\" id=\"f-542\">188</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "dhr_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000313616",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm",
+      "source_path": "data/sec_10k/raw/dhr-20251231.htm",
+      "source_sha256": "e986ff2f17de4d3ce989dc6728e36c33810964b9b600507eaee4658cfc8cf09c",
+      "gold": [
+        {
+          "field_id": "revenue_biotechnologysegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Biotechnology",
+            "BiotechnologySegmentMember",
+            "Total",
+            "biotechnologysegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "7293000000",
+          "source_span": {
+            "document_version_id": "7bbe0c2d-d788-585b-b543-f93b5aeb304a",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1461777,
+            "char_end": 1461979,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-130\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-647\">7,293</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_lifesciencessegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Life Sciences",
+            "LifeSciencesSegmentMember",
+            "Total",
+            "lifesciencessegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "7334000000",
+          "source_span": {
+            "document_version_id": "7bbe0c2d-d788-585b-b543-f93b5aeb304a",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1462663,
+            "char_end": 1462865,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-131\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-648\">7,334</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_diagnosticssegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Diagnostics",
+            "DiagnosticsSegmentMember",
+            "Total",
+            "diagnosticssegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "9941000000",
+          "source_span": {
+            "document_version_id": "7bbe0c2d-d788-585b-b543-f93b5aeb304a",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1463549,
+            "char_end": 1463751,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-132\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-649\">9,941</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "abt_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000001800",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/abt-20251231.htm",
+      "source_path": "data/sec_10k/raw/abt-20251231.htm",
+      "source_sha256": "fcaf7dc48c656ff3e79c95c5f76192a74f03f832777025c2e449a12c2fd4619a",
+      "gold": [
+        {
+          "field_id": "revenue_establishedpharmaceuticalproductsmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Established Pharmaceutical Products",
+            "EstablishedPharmaceuticalProductsMember",
+            "Total",
+            "establishedpharmaceuticalproductsmember"
+          ],
+          "value_status": "observed",
+          "value": "5536000000",
+          "source_span": {
+            "document_version_id": "69650d5f-7e59-5b01-bb65-65fc45b2c034",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1278805,
+            "char_end": 1279006,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-71\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-486\">5,536</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_nutritionalproductsmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Nutritional Products",
+            "NutritionalProductsMember",
+            "Total",
+            "nutritionalproductsmember"
+          ],
+          "value_status": "observed",
+          "value": "8451000000",
+          "source_span": {
+            "document_version_id": "69650d5f-7e59-5b01-bb65-65fc45b2c034",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1299045,
+            "char_end": 1299246,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-98\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-513\">8,451</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_diagnosticproductsmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Diagnostic Products",
+            "DiagnosticProductsMember",
+            "Total",
+            "diagnosticproductsmember"
+          ],
+          "value_status": "observed",
+          "value": "8937000000",
+          "source_span": {
+            "document_version_id": "69650d5f-7e59-5b01-bb65-65fc45b2c034",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1330105,
+            "char_end": 1330307,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-143\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-558\">8,937</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_medicaldevicesmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Medical Devices",
+            "MedicalDevicesMember",
+            "Total",
+            "medicaldevicesmember"
+          ],
+          "value_status": "observed",
+          "value": "21387000000",
+          "source_span": {
+            "document_version_id": "69650d5f-7e59-5b01-bb65-65fc45b2c034",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1378424,
+            "char_end": 1378627,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-215\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-630\">21,387</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_corporatenonsegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "corporate_unallocated",
+          "aliases": [
+            "Corporate Non",
+            "CorporateNonSegmentMember",
+            "Other",
+            "corporatenonsegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "17000000",
+          "source_span": {
+            "document_version_id": "69650d5f-7e59-5b01-bb65-65fc45b2c034",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1385662,
+            "char_end": 1385832,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-224\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"6\" id=\"f-639\">17</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "avgo_2025fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0001730168",
+      "period_start": "2024-11-04",
+      "period_end": "2025-11-02",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+      "source_path": "data/sec_10k/raw/avgo-20251102.htm",
+      "source_sha256": "cd6f78ab6d8781879941007d79f4f0cf7bc85f3bdb969b6c1a74073173e3707c",
+      "gold": [
+        {
+          "field_id": "revenue_semiconductorsolutionsmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Net revenue",
+            "Semiconductor Solutions",
+            "SemiconductorSolutionsMember",
+            "semiconductorsolutionsmember"
+          ],
+          "value_status": "observed",
+          "value": "36858000000",
+          "source_span": {
+            "document_version_id": "5f5130a8-dde3-515a-beed-86ada8723015",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2208214,
+            "char_end": 2208418,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-113\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1655\">36,858</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_infrastructuresoftwaremember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Infrastructure Software",
+            "InfrastructureSoftwareMember",
+            "Net revenue",
+            "infrastructuresoftwaremember"
+          ],
+          "value_status": "observed",
+          "value": "27029000000",
+          "source_span": {
+            "document_version_id": "5f5130a8-dde3-515a-beed-86ada8723015",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2220927,
+            "char_end": 2221131,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-114\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1670\">27,029</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "low_2026fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000060667",
+      "period_start": "2025-02-01",
+      "period_end": "2026-01-30",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm",
+      "source_path": "data/sec_10k/raw/low-20260130.htm",
+      "source_sha256": "6f12b49a572beb30b1e51bd52a64dddf726eb31d399f124f80429f934ffa2961",
+      "gold": [
+        {
+          "field_id": "revenue_materialreconcilingitemsmember",
+          "metric_id": "revenue",
+          "semantic_role": "corporate_unallocated",
+          "aliases": [
+            "Material Reconciling Items",
+            "MaterialReconcilingItemsMember",
+            "Other segment net sales",
+            "materialreconcilingitemsmember"
+          ],
+          "value_status": "observed",
+          "value": "2208000000",
+          "source_span": {
+            "document_version_id": "3f272958-08c5-5d98-985b-e1d8762f31d8",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1283995,
+            "char_end": 1284196,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-83\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-642\">2,208</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_reportablesegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Reportable",
+            "ReportableSegmentMember",
+            "Years Ended",
+            "reportablesegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "84078000000",
+          "source_span": {
+            "document_version_id": "3f272958-08c5-5d98-985b-e1d8762f31d8",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2061862,
+            "char_end": 2062066,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-282\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1522\">84,078</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "nke_2026fy",
+      "market": "US_SEC_10K",
+      "label_quality": "ixbrl_automatic",
+      "issuer_id": "CIK:0000320187",
+      "period_start": "2025-06-01",
+      "period_end": "2026-05-31",
+      "currency": "USD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "source_path": "data/sec_10k/raw/nke-20260531.htm",
+      "source_sha256": "4a9a758ff8000549fc00e4688bf93adf7f64df98ad62232258671d19293f4e58",
+      "gold": [
+        {
+          "field_id": "revenue_nikebrandmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "NIKEBrand",
+            "NIKEBrandMember",
+            "TOTAL REVENUES",
+            "nikebrandmember"
+          ],
+          "value_status": "observed",
+          "value": "45222000000",
+          "source_span": {
+            "document_version_id": "780191b4-845c-58f6-a886-f7690f22a80b",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2296548,
+            "char_end": 2296752,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-296\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1159\">45,222</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_conversesegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Converse",
+            "ConverseSegmentMember",
+            "TOTAL REVENUES",
+            "conversesegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "1174000000",
+          "source_span": {
+            "document_version_id": "780191b4-845c-58f6-a886-f7690f22a80b",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2297497,
+            "char_end": 2297700,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-297\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1160\">1,174</ix:nonFraction>",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "revenue_corporatenonsegmentmember",
+          "metric_id": "revenue",
+          "semantic_role": "corporate_unallocated",
+          "aliases": [
+            "Corporate Non",
+            "CorporateNonSegmentMember",
+            "TOTAL REVENUES",
+            "corporatenonsegmentmember"
+          ],
+          "value_status": "observed",
+          "value": "2000000",
+          "source_span": {
+            "document_version_id": "780191b4-845c-58f6-a886-f7690f22a80b",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2298445,
+            "char_end": 2298615,
+            "verbatim_quote": "<ix:nonFraction unitRef=\"usd\" contextRef=\"c-298\" decimals=\"-6\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"6\" id=\"f-1161\">2</ix:nonFraction>",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "byd_2025fy",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "parser_silver_not_independent",
+      "issuer_id": "issuer:byd",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045351.PDF",
+      "source_path": "data/w0_2/v1/raw/byd_2025fy.pdf",
+      "source_sha256": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+      "gold": [
+        {
+          "field_id": "seg_rev_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "手机部件、组装汽车、汽车相关产品及其他产品及其他产品",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "181578533000",
+          "source_span": {
+            "document_version_id": "c9d8e37b-0110-5bf7-b26a-25eacb3cda64",
+            "physical_page": 251,
+            "section_id": "note_segments_p251",
+            "char_start": 223,
+            "char_end": 275,
+            "verbatim_quote": "合计 181,578,533 652,481,997 (30,095,572 ) 803,964,958",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "经营分部_2",
+            "seg_2"
+          ],
+          "value_status": "observed",
+          "value": "652481997000",
+          "source_span": {
+            "document_version_id": "c9d8e37b-0110-5bf7-b26a-25eacb3cda64",
+            "physical_page": 251,
+            "section_id": "note_segments_p251",
+            "char_start": 223,
+            "char_end": 275,
+            "verbatim_quote": "合计 181,578,533 652,481,997 (30,095,572 ) 803,964,958",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_3",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "aliases": [
+            "调整和抵销",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "-30095572000",
+          "source_span": {
+            "document_version_id": "c9d8e37b-0110-5bf7-b26a-25eacb3cda64",
+            "physical_page": 251,
+            "section_id": "note_segments_p251",
+            "char_start": 223,
+            "char_end": 275,
+            "verbatim_quote": "合计 181,578,533 652,481,997 (30,095,572 ) 803,964,958",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "byd_2026h1",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "parser_silver_not_independent",
+      "issuer_id": "issuer:byd",
+      "period_start": "2026-01-01",
+      "period_end": "2026-06-30",
+      "currency": "CNY",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225532750.PDF",
+      "source_path": "data/w0_2/v1/raw/byd_2026h1.pdf",
+      "source_sha256": "5963ae29ba984295268ccf6c3fa2346a9895cffe6fc84ddf702a851eadbe5c0a",
+      "gold": [
+        {
+          "field_id": "seg_rev_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "汽车、汽车相关电子及其他产品产品及其他产品",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "83215735000",
+          "source_span": {
+            "document_version_id": "db7edc24-991f-52e1-a7e3-4f3ce850389c",
+            "physical_page": 194,
+            "section_id": "note_segments_p194",
+            "char_start": 235,
+            "char_end": 286,
+            "verbatim_quote": "合计 83,215,735 276,245,631 (14,645,945 ) 344,815,421",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "经营分部_2",
+            "seg_2"
+          ],
+          "value_status": "observed",
+          "value": "276245631000",
+          "source_span": {
+            "document_version_id": "db7edc24-991f-52e1-a7e3-4f3ce850389c",
+            "physical_page": 194,
+            "section_id": "note_segments_p194",
+            "char_start": 235,
+            "char_end": 286,
+            "verbatim_quote": "合计 83,215,735 276,245,631 (14,645,945 ) 344,815,421",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_3",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "aliases": [
+            "调整和抵销",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "-14645945000",
+          "source_span": {
+            "document_version_id": "db7edc24-991f-52e1-a7e3-4f3ce850389c",
+            "physical_page": 194,
+            "section_id": "note_segments_p194",
+            "char_start": 235,
+            "char_end": 286,
+            "verbatim_quote": "合计 83,215,735 276,245,631 (14,645,945 ) 344,815,421",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "midea_2025fy",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "parser_silver_not_independent",
+      "issuer_id": "issuer:midea",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225065145.PDF",
+      "source_path": "data/w0_2/v1/raw/midea_2025fy.pdf",
+      "source_sha256": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+      "gold": [
+        {
+          "field_id": "ext_rev_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "及（对外交易收入）",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "326084667000",
+          "source_span": {
+            "document_version_id": "2e2a14ce-f50c-5317-adc7-53adc1a44b76",
+            "physical_page": 250,
+            "section_id": "note_segments_p250",
+            "char_start": 148,
+            "char_end": 213,
+            "verbatim_quote": "对外交易收入 326,084,667 36,755,772 33,420,450 62,241,518 - 458,502,407",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "inter_rev_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "及（分部间交易收入）",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "2744257000",
+          "source_span": {
+            "document_version_id": "2e2a14ce-f50c-5317-adc7-53adc1a44b76",
+            "physical_page": 250,
+            "section_id": "note_segments_p250",
+            "char_start": 214,
+            "char_end": 276,
+            "verbatim_quote": "分部间交易收入 2,744,257 786,522 23,206,144 10,691,684 (37,428,607) -",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "ext_rev_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "12（对外交易收入）",
+            "seg_12"
+          ],
+          "value_status": "observed",
+          "value": "36755772000",
+          "source_span": {
+            "document_version_id": "2e2a14ce-f50c-5317-adc7-53adc1a44b76",
+            "physical_page": 250,
+            "section_id": "note_segments_p250",
+            "char_start": 148,
+            "char_end": 213,
+            "verbatim_quote": "对外交易收入 326,084,667 36,755,772 33,420,450 62,241,518 - 458,502,407",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "inter_rev_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "12（分部间交易收入）",
+            "seg_12"
+          ],
+          "value_status": "observed",
+          "value": "786522000",
+          "source_span": {
+            "document_version_id": "2e2a14ce-f50c-5317-adc7-53adc1a44b76",
+            "physical_page": 250,
+            "section_id": "note_segments_p250",
+            "char_start": 214,
+            "char_end": 276,
+            "verbatim_quote": "分部间交易收入 2,744,257 786,522 23,206,144 10,691,684 (37,428,607) -",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "ext_rev_3",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "月（对外交易收入）",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "33420450000",
+          "source_span": {
+            "document_version_id": "2e2a14ce-f50c-5317-adc7-53adc1a44b76",
+            "physical_page": 250,
+            "section_id": "note_segments_p250",
+            "char_start": 148,
+            "char_end": 213,
+            "verbatim_quote": "对外交易收入 326,084,667 36,755,772 33,420,450 62,241,518 - 458,502,407",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "inter_rev_3",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "月（分部间交易收入）",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "23206144000",
+          "source_span": {
+            "document_version_id": "2e2a14ce-f50c-5317-adc7-53adc1a44b76",
+            "physical_page": 250,
+            "section_id": "note_segments_p250",
+            "char_start": 214,
+            "char_end": 276,
+            "verbatim_quote": "分部间交易收入 2,744,257 786,522 23,206,144 10,691,684 (37,428,607) -",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "ext_rev_4",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "31（对外交易收入）",
+            "seg_31"
+          ],
+          "value_status": "observed",
+          "value": "62241518000",
+          "source_span": {
+            "document_version_id": "2e2a14ce-f50c-5317-adc7-53adc1a44b76",
+            "physical_page": 250,
+            "section_id": "note_segments_p250",
+            "char_start": 148,
+            "char_end": 213,
+            "verbatim_quote": "对外交易收入 326,084,667 36,755,772 33,420,450 62,241,518 - 458,502,407",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "inter_rev_4",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "31（分部间交易收入）",
+            "seg_31"
+          ],
+          "value_status": "observed",
+          "value": "10691684000",
+          "source_span": {
+            "document_version_id": "2e2a14ce-f50c-5317-adc7-53adc1a44b76",
+            "physical_page": 250,
+            "section_id": "note_segments_p250",
+            "char_start": 214,
+            "char_end": 276,
+            "verbatim_quote": "分部间交易收入 2,744,257 786,522 23,206,144 10,691,684 (37,428,607) -",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "inter_rev_5",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "aliases": [
+            "分部间抵销（分部间交易收入）",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "-37428607000",
+          "source_span": {
+            "document_version_id": "2e2a14ce-f50c-5317-adc7-53adc1a44b76",
+            "physical_page": 250,
+            "section_id": "note_segments_p250",
+            "char_start": 214,
+            "char_end": 276,
+            "verbatim_quote": "分部间交易收入 2,744,257 786,522 23,206,144 10,691,684 (37,428,607) -",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "midea_2026h1",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "parser_silver_not_independent",
+      "issuer_id": "issuer:midea",
+      "period_start": "2026-01-01",
+      "period_end": "2026-06-30",
+      "currency": "CNY",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225533135.PDF",
+      "source_path": "data/w0_2/v1/raw/midea_2026h1.pdf",
+      "source_sha256": "e0238eba2ab4912d4d2fb829b4f06afeaa4a5019272eb8e007f708be555cfbb5",
+      "gold": [
+        {
+          "field_id": "ext_rev_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "上半年度及（对外交易收入）",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "190858087000",
+          "source_span": {
+            "document_version_id": "ed0d5c8b-ada2-5200-bd0f-4a02253a775b",
+            "physical_page": 189,
+            "section_id": "note_segments_p189",
+            "char_start": 157,
+            "char_end": 222,
+            "verbatim_quote": "对外交易收入 190,858,087 20,827,899 16,266,386 33,100,007 - 261,052,379",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "inter_rev_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "上半年度及（分部间交易收入）",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "2297696000",
+          "source_span": {
+            "document_version_id": "ed0d5c8b-ada2-5200-bd0f-4a02253a775b",
+            "physical_page": 189,
+            "section_id": "note_segments_p189",
+            "char_start": 223,
+            "char_end": 286,
+            "verbatim_quote": "分部间交易收入 2,297,696 1,372,058 10,877,737 5,016,457 (19,563,948) -",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "ext_rev_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "6（对外交易收入）",
+            "seg_6"
+          ],
+          "value_status": "observed",
+          "value": "20827899000",
+          "source_span": {
+            "document_version_id": "ed0d5c8b-ada2-5200-bd0f-4a02253a775b",
+            "physical_page": 189,
+            "section_id": "note_segments_p189",
+            "char_start": 157,
+            "char_end": 222,
+            "verbatim_quote": "对外交易收入 190,858,087 20,827,899 16,266,386 33,100,007 - 261,052,379",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "inter_rev_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "6（分部间交易收入）",
+            "seg_6"
+          ],
+          "value_status": "observed",
+          "value": "1372058000",
+          "source_span": {
+            "document_version_id": "ed0d5c8b-ada2-5200-bd0f-4a02253a775b",
+            "physical_page": 189,
+            "section_id": "note_segments_p189",
+            "char_start": 223,
+            "char_end": 286,
+            "verbatim_quote": "分部间交易收入 2,297,696 1,372,058 10,877,737 5,016,457 (19,563,948) -",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "ext_rev_3",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "月30日（对外交易收入）",
+            "seg_30"
+          ],
+          "value_status": "observed",
+          "value": "16266386000",
+          "source_span": {
+            "document_version_id": "ed0d5c8b-ada2-5200-bd0f-4a02253a775b",
+            "physical_page": 189,
+            "section_id": "note_segments_p189",
+            "char_start": 157,
+            "char_end": 222,
+            "verbatim_quote": "对外交易收入 190,858,087 20,827,899 16,266,386 33,100,007 - 261,052,379",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "inter_rev_3",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "月30日（分部间交易收入）",
+            "seg_30"
+          ],
+          "value_status": "observed",
+          "value": "10877737000",
+          "source_span": {
+            "document_version_id": "ed0d5c8b-ada2-5200-bd0f-4a02253a775b",
+            "physical_page": 189,
+            "section_id": "note_segments_p189",
+            "char_start": 223,
+            "char_end": 286,
+            "verbatim_quote": "分部间交易收入 2,297,696 1,372,058 10,877,737 5,016,457 (19,563,948) -",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "ext_rev_4",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "列示如下：（对外交易收入）",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "33100007000",
+          "source_span": {
+            "document_version_id": "ed0d5c8b-ada2-5200-bd0f-4a02253a775b",
+            "physical_page": 189,
+            "section_id": "note_segments_p189",
+            "char_start": 157,
+            "char_end": 222,
+            "verbatim_quote": "对外交易收入 190,858,087 20,827,899 16,266,386 33,100,007 - 261,052,379",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "inter_rev_4",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "列示如下：（分部间交易收入）",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "5016457000",
+          "source_span": {
+            "document_version_id": "ed0d5c8b-ada2-5200-bd0f-4a02253a775b",
+            "physical_page": 189,
+            "section_id": "note_segments_p189",
+            "char_start": 223,
+            "char_end": 286,
+            "verbatim_quote": "分部间交易收入 2,297,696 1,372,058 10,877,737 5,016,457 (19,563,948) -",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "inter_rev_5",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "aliases": [
+            "分部间抵销（分部间交易收入）",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "-19563948000",
+          "source_span": {
+            "document_version_id": "ed0d5c8b-ada2-5200-bd0f-4a02253a775b",
+            "physical_page": 189,
+            "section_id": "note_segments_p189",
+            "char_start": 223,
+            "char_end": 286,
+            "verbatim_quote": "分部间交易收入 2,297,696 1,372,058 10,877,737 5,016,457 (19,563,948) -",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "catl_2025fy",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "parser_silver_not_independent",
+      "issuer_id": "issuer:catl",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225002214.PDF",
+      "source_path": "data/w0_2/v1/raw/catl_2025fy.pdf",
+      "source_sha256": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+      "gold": [
+        {
+          "field_id": "seg_rev_single_exempt",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "单一经营分部",
+            "single_operating_segment"
+          ],
+          "value_status": "not_applicable",
+          "value": null,
+          "source_span": {
+            "document_version_id": "f55b07a9-230f-502a-b646-474f712e670d",
+            "physical_page": 223,
+            "section_id": "note_segments_p223",
+            "char_start": 149,
+            "char_end": 177,
+            "verbatim_quote": "经营分部，无需按经营分部对报告披露分类业绩作出个别分析。",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "catl_2026h1",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "parser_silver_not_independent",
+      "issuer_id": "issuer:catl",
+      "period_start": "2026-01-01",
+      "period_end": "2026-06-30",
+      "currency": "CNY",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-07-25/1225441586.PDF",
+      "source_path": "data/w0_2/v1/raw/catl_2026h1.pdf",
+      "source_sha256": "d96b5d49ae75bec5913d032de781873565f5405bf99fd8b011eab152549862b9",
+      "gold": [
+        {
+          "field_id": "seg_rev_single_exempt",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "单一经营分部",
+            "single_operating_segment"
+          ],
+          "value_status": "not_applicable",
+          "value": null,
+          "source_span": {
+            "document_version_id": "f6adb1c9-b6ac-574c-aea3-219c348b3bba",
+            "physical_page": 174,
+            "section_id": "note_segments_p174",
+            "char_start": 246,
+            "char_end": 274,
+            "verbatim_quote": "经营分部，无需按经营分部对报告披露分类业绩作出个别分析。",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "haier_2025fy",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "parser_silver_not_independent",
+      "issuer_id": "issuer:haier",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225038336.PDF",
+      "source_path": "data/w0_2/v1/raw/haier_2025fy.pdf",
+      "source_sha256": "14186f9f9b47f687c527ba14825664f3b09e51759d581636cddcc248f26e3660",
+      "gold": [
+        {
+          "field_id": "seg_rev_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "经营分部_1",
+            "seg_1"
+          ],
+          "value_status": "observed",
+          "value": "84762337299.27",
+          "source_span": {
+            "document_version_id": "3c32cbc6-1295-5186-8a94-8b2d461514eb",
+            "physical_page": 223,
+            "section_id": "note_segments_p223",
+            "char_start": 660,
+            "char_end": 736,
+            "verbatim_quote": "分部收入 84,762,337,299.27 41,538,427,334.59 54,391,654,687.48 65,564,834,526.00",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "经营分部_2",
+            "seg_2"
+          ],
+          "value_status": "observed",
+          "value": "41538427334.59",
+          "source_span": {
+            "document_version_id": "3c32cbc6-1295-5186-8a94-8b2d461514eb",
+            "physical_page": 223,
+            "section_id": "note_segments_p223",
+            "char_start": 660,
+            "char_end": 736,
+            "verbatim_quote": "分部收入 84,762,337,299.27 41,538,427,334.59 54,391,654,687.48 65,564,834,526.00",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_3",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "经营分部_3",
+            "seg_3"
+          ],
+          "value_status": "observed",
+          "value": "54391654687.48",
+          "source_span": {
+            "document_version_id": "3c32cbc6-1295-5186-8a94-8b2d461514eb",
+            "physical_page": 223,
+            "section_id": "note_segments_p223",
+            "char_start": 660,
+            "char_end": 736,
+            "verbatim_quote": "分部收入 84,762,337,299.27 41,538,427,334.59 54,391,654,687.48 65,564,834,526.00",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_4",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "经营分部_4",
+            "seg_4"
+          ],
+          "value_status": "observed",
+          "value": "65564834526.00",
+          "source_span": {
+            "document_version_id": "3c32cbc6-1295-5186-8a94-8b2d461514eb",
+            "physical_page": 223,
+            "section_id": "note_segments_p223",
+            "char_start": 660,
+            "char_end": 736,
+            "verbatim_quote": "分部收入 84,762,337,299.27 41,538,427,334.59 54,391,654,687.48 65,564,834,526.00",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_5",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "其他业务",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "17964162434.30",
+          "source_span": {
+            "document_version_id": "3c32cbc6-1295-5186-8a94-8b2d461514eb",
+            "physical_page": 224,
+            "section_id": "note_segments_p224",
+            "char_start": 49,
+            "char_end": 128,
+            "verbatim_quote": "分部收入 17,964,162,434.30 136,385,286,216.31 -98,259,918,579.65 302,346,783,918.30",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_6",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "经营分部_2",
+            "seg_2"
+          ],
+          "value_status": "observed",
+          "value": "136385286216.31",
+          "source_span": {
+            "document_version_id": "3c32cbc6-1295-5186-8a94-8b2d461514eb",
+            "physical_page": 224,
+            "section_id": "note_segments_p224",
+            "char_start": 49,
+            "char_end": 128,
+            "verbatim_quote": "分部收入 17,964,162,434.30 136,385,286,216.31 -98,259,918,579.65 302,346,783,918.30",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_7",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "aliases": [
+            "分部间抵销",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "-98259918579.65",
+          "source_span": {
+            "document_version_id": "3c32cbc6-1295-5186-8a94-8b2d461514eb",
+            "physical_page": 224,
+            "section_id": "note_segments_p224",
+            "char_start": 49,
+            "char_end": 128,
+            "verbatim_quote": "分部收入 17,964,162,434.30 136,385,286,216.31 -98,259,918,579.65 302,346,783,918.30",
+            "bbox": null
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "haier_2026h1",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "parser_silver_not_independent",
+      "issuer_id": "issuer:haier",
+      "period_start": "2026-01-01",
+      "period_end": "2026-06-30",
+      "currency": "CNY",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225522691.PDF",
+      "source_path": "data/w0_2/v1/raw/haier_2026h1.pdf",
+      "source_sha256": "fe5814830fac441f9f71b77472c1090ee451d2cf411ad3ce0da469ffb898ed97",
+      "gold": [
+        {
+          "field_id": "seg_rev_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "本期",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "89649834178.86",
+          "source_span": {
+            "document_version_id": "e3345e67-8526-5c02-acb5-860f2ad431df",
+            "physical_page": 172,
+            "section_id": "note_segments_p172",
+            "char_start": 129,
+            "char_end": 225,
+            "verbatim_quote": "分部收入 89,649,834,178.86 45,362,450,419.85 42,346,446,219.04 -25,243,680,580.12 152,115,050,237.63",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "智慧生活电器",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "45362450419.85",
+          "source_span": {
+            "document_version_id": "e3345e67-8526-5c02-acb5-860f2ad431df",
+            "physical_page": 172,
+            "section_id": "note_segments_p172",
+            "char_start": 129,
+            "char_end": 225,
+            "verbatim_quote": "分部收入 89,649,834,178.86 45,362,450,419.85 42,346,446,219.04 -25,243,680,580.12 152,115,050,237.63",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_3",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "智慧暖通方案",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "42346446219.04",
+          "source_span": {
+            "document_version_id": "e3345e67-8526-5c02-acb5-860f2ad431df",
+            "physical_page": 172,
+            "section_id": "note_segments_p172",
+            "char_start": 129,
+            "char_end": 225,
+            "verbatim_quote": "分部收入 89,649,834,178.86 45,362,450,419.85 42,346,446,219.04 -25,243,680,580.12 152,115,050,237.63",
+            "bbox": null
+          }
+        },
+        {
+          "field_id": "seg_rev_4",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "aliases": [
+            "分部间抵销",
+            "seg_item"
+          ],
+          "value_status": "observed",
+          "value": "-25243680580.12",
+          "source_span": {
+            "document_version_id": "e3345e67-8526-5c02-acb5-860f2ad431df",
+            "physical_page": 172,
+            "section_id": "note_segments_p172",
+            "char_start": 129,
+            "char_end": 225,
+            "verbatim_quote": "分部收入 89,649,834,178.86 45,362,450,419.85 42,346,446,219.04 -25,243,680,580.12 152,115,050,237.63",
+            "bbox": null
+          }
+        }
+      ]
+    }
+  ]
+}

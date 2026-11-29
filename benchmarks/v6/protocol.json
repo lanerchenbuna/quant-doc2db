@@ -1,0 +1,16 @@
+{
+  "code_sha256": "7556c3e0344ec5f2f4ad8adda23d82a345d36309ccb77e870eb0618b549a4c0f",
+  "previous_code_sha256": "5523a18041d505ba03c27ee9efb3ac037c98e06c1106610be51382b78bf20e96",
+  "label_sha256": "d72dbae34b7f3246eeab60a4c4d84730fb79d6cc22558f6ee4f90f931de908a0",
+  "selection_sha256": "f649ad9cabeb6f1ece957a0c98ae928f02406af9ba38772c318b758b2d800d78",
+  "selection_files": {
+    "continuation.json": "7ab814d231d0d45fe61288f796d837af85166b6c2c605d3a1ac3ccfba5601a25",
+    "selection-receipt-2.json": "e93ef06b0c085027144e56f0aa2dd1812a19c3efb1ffc92a733307f3f3894662",
+    "selection-receipt-3.json": "ecc36a264dbc646d04aa3a3d76418e49cfa348ca624daa0d5ceab45953272b0c",
+    "selection-receipt.json": "7c98f9d3ced8f72a4d686e239ba5800432e51960273fc7f90cc2885088528dd9"
+  },
+  "primary": "qwen-plus",
+  "control": "qwen3.5-27b",
+  "judge": "qwen3-vl-plus",
+  "label_method": "Issuer reference, read without extraction output by implementing agent. Independent human coverage 0. Candidate frozen after transcription and before any inference on this cohort. All ten selected issuers and all status targets retained."
+}

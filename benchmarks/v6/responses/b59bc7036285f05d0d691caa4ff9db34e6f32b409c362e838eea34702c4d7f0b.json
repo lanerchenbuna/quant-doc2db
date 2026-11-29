@@ -1,0 +1,11 @@
+{
+  "request_sha256": "b59bc7036285f05d0d691caa4ff9db34e6f32b409c362e838eea34702c4d7f0b",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"in thousands, except %\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Spinal hardware\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Year Ended December 31, | 2021 to 2022\\n(in thousands, except %) | 2022 | 2021 | Change | % Change\",\n      \"raw_value\": \"909,778\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Spinal hardware | 909,778 | 856,556 | 53,222 | 6 | %\",\n      \"physical_page\": 10,\n      \"section_id\": \"sec_segment_table_10\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Surgical support\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Year Ended December 31, | 2021 to 2022\\n(in thousands, except %) | 2022 | 2021 | Change | % Change\",\n      \"raw_value\": \"292,164\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Surgical support | 292,164 | 282,432 | 9,732 | 3 | %\",\n      \"physical_page\": 10,\n      \"section_id\": \"sec_segment_table_10\"\n    }\n  ]\n}",
+    "prompt_tokens": 1395,
+    "completion_tokens": 382,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "0e392cfeab7bb7992664248483dd9e4513443770504f9871ef5a9ed7d5f4a2fc"
+}

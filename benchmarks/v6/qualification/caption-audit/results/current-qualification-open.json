@@ -1,0 +1,1736 @@
+{
+  "schema_version": "benchmark_ablation_report.v2",
+  "started_at": "2026-11-29T09:30:11.821639+00:00",
+  "elapsed_seconds": "4.709",
+  "corpus_sha256": "0e55a4893e4b10e27d7349cc0e74ebf1b8ee1aa1ea28be95bcab2f0ca340a637",
+  "code_sha256": "8a1e7ad780e6b7e3a2c990fee2a73ef37bbc28f6f1a499da216a0701f31ce8b0",
+  "prompt_sha256": "b0ec72e88323bae947c5db6ddab61fd7e954bf882e39b26c309fafa24e92a320",
+  "rules_sha256": "81739340ded1f70dd08971cb2ba2a6824a3cc24305960add8091444cd5d470cc",
+  "provider": "openai",
+  "replay_only": true,
+  "model": "qwen3.5-27b",
+  "vision_model": "qwen3-vl-plus",
+  "pricing": {
+    "currency": "USD",
+    "basis": "reported tokens times supplied list prices; not invoice",
+    "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "per_million": [
+      "0.086",
+      "0.688",
+      "0.143",
+      "1.434"
+    ]
+  },
+  "corpus": {
+    "filings": 10,
+    "selected_filings": 10,
+    "requested_document_ids": null,
+    "selection": "Ten subsequent distinct issuers from sequential pinned shards selected after freezing the implementation.",
+    "cn_labels": "not included"
+  },
+  "completed_without_errors": true,
+  "live_calls": 0,
+  "cached_calls": 10,
+  "image_crop_calls": 0,
+  "arms": {
+    "anchor_only": {
+      "documents": 10,
+      "gold_fields": 28,
+      "correct_fields": 16,
+      "predictions": 19,
+      "incorrect_predictions": 3,
+      "abstained_or_missing_fields": 10,
+      "auto_released_facts": 16,
+      "auto_released_documents": 6,
+      "auto_released_bad_facts": 0,
+      "verified_auditable_released_facts": 16,
+      "routed_document_fraction": "1.000000",
+      "field_recall": "0.571429",
+      "output_precision": "0.842105",
+      "source_readback_rate": "1.000000",
+      "evidence_accuracy": "0.842105",
+      "silent_bad_release_rate": "0.000000",
+      "human_review_rate": "0.428571",
+      "total_api_cost_usd": "0",
+      "cost_per_filing_usd": "0.000000",
+      "cost_per_verified_fact_usd": "0.000000",
+      "verified_auditable_facts_per_dollar": null
+    },
+    "extraction_without_gate_or_repair": {
+      "documents": 10,
+      "gold_fields": 28,
+      "correct_fields": 0,
+      "predictions": 2,
+      "incorrect_predictions": 2,
+      "abstained_or_missing_fields": 28,
+      "auto_released_facts": 2,
+      "auto_released_documents": 1,
+      "auto_released_bad_facts": 2,
+      "verified_auditable_released_facts": 0,
+      "routed_document_fraction": "1.000000",
+      "field_recall": "0.000000",
+      "output_precision": "0.000000",
+      "source_readback_rate": "0.000000",
+      "evidence_accuracy": "0.000000",
+      "silent_bad_release_rate": "1.000000",
+      "human_review_rate": "1.000000",
+      "total_api_cost_usd": "0.004117680",
+      "cost_per_filing_usd": "0.000412",
+      "cost_per_verified_fact_usd": null,
+      "verified_auditable_facts_per_dollar": null
+    },
+    "anchored_verified_repaired": {
+      "documents": 10,
+      "gold_fields": 28,
+      "correct_fields": 11,
+      "predictions": 13,
+      "incorrect_predictions": 2,
+      "abstained_or_missing_fields": 17,
+      "auto_released_facts": 11,
+      "auto_released_documents": 4,
+      "auto_released_bad_facts": 0,
+      "verified_auditable_released_facts": 11,
+      "routed_document_fraction": "1.000000",
+      "field_recall": "0.392857",
+      "output_precision": "0.846154",
+      "source_readback_rate": "0.846154",
+      "evidence_accuracy": "0.846154",
+      "silent_bad_release_rate": "0.000000",
+      "human_review_rate": "0.607143",
+      "total_api_cost_usd": "0.004117680",
+      "cost_per_filing_usd": "0.000412",
+      "cost_per_verified_fact_usd": "0.000374",
+      "verified_auditable_facts_per_dollar": "2671.407200"
+    }
+  },
+  "by_market": {
+    "US_SEC_10K": {
+      "anchor_only": {
+        "documents": 10,
+        "gold_fields": 28,
+        "correct_fields": 16,
+        "predictions": 19,
+        "incorrect_predictions": 3,
+        "abstained_or_missing_fields": 10,
+        "auto_released_facts": 16,
+        "auto_released_documents": 6,
+        "auto_released_bad_facts": 0,
+        "verified_auditable_released_facts": 16,
+        "routed_document_fraction": "1.000000",
+        "field_recall": "0.571429",
+        "output_precision": "0.842105",
+        "source_readback_rate": "1.000000",
+        "evidence_accuracy": "0.842105",
+        "silent_bad_release_rate": "0.000000",
+        "human_review_rate": "0.428571",
+        "total_api_cost_usd": "0",
+        "cost_per_filing_usd": "0.000000",
+        "cost_per_verified_fact_usd": "0.000000",
+        "verified_auditable_facts_per_dollar": null
+      },
+      "extraction_without_gate_or_repair": {
+        "documents": 10,
+        "gold_fields": 28,
+        "correct_fields": 0,
+        "predictions": 2,
+        "incorrect_predictions": 2,
+        "abstained_or_missing_fields": 28,
+        "auto_released_facts": 2,
+        "auto_released_documents": 1,
+        "auto_released_bad_facts": 2,
+        "verified_auditable_released_facts": 0,
+        "routed_document_fraction": "1.000000",
+        "field_recall": "0.000000",
+        "output_precision": "0.000000",
+        "source_readback_rate": "0.000000",
+        "evidence_accuracy": "0.000000",
+        "silent_bad_release_rate": "1.000000",
+        "human_review_rate": "1.000000",
+        "total_api_cost_usd": "0.004117680",
+        "cost_per_filing_usd": "0.000412",
+        "cost_per_verified_fact_usd": null,
+        "verified_auditable_facts_per_dollar": null
+      },
+      "anchored_verified_repaired": {
+        "documents": 10,
+        "gold_fields": 28,
+        "correct_fields": 11,
+        "predictions": 13,
+        "incorrect_predictions": 2,
+        "abstained_or_missing_fields": 17,
+        "auto_released_facts": 11,
+        "auto_released_documents": 4,
+        "auto_released_bad_facts": 0,
+        "verified_auditable_released_facts": 11,
+        "routed_document_fraction": "1.000000",
+        "field_recall": "0.392857",
+        "output_precision": "0.846154",
+        "source_readback_rate": "0.846154",
+        "evidence_accuracy": "0.846154",
+        "silent_bad_release_rate": "0.000000",
+        "human_review_rate": "0.607143",
+        "total_api_cost_usd": "0.004117680",
+        "cost_per_filing_usd": "0.000412",
+        "cost_per_verified_fact_usd": "0.000374",
+        "verified_auditable_facts_per_dollar": "2671.407200"
+      }
+    }
+  },
+  "repair_ablation": {
+    "fields_corrected": 11,
+    "correct_fields_lost": 0,
+    "net_gain": 11
+  },
+  "acceptance": {
+    "all_selected_documents_evaluated": true,
+    "no_execution_errors": true,
+    "at_least_20_sec_filings": false,
+    "nonempty_zero_bad_release": true,
+    "positive_repair_net_gain": true,
+    "live_model_responses_available": true,
+    "image_repair_exercised": false,
+    "known_api_cost": true,
+    "independent_cn_labels": false,
+    "heldout_corpus": false
+  },
+  "w53b_acceptance": {
+    "all_30_originals_without_errors": false,
+    "net_gain_at_least_6": true,
+    "zero_correct_fields_lost": true,
+    "at_least_3_repaired_passes": true,
+    "zero_bad_release": true,
+    "applied_pdf_image_repair": false
+  },
+  "w53b_achieved": false,
+  "repaired_pass_documents": 4,
+  "w53a_acceptance": {
+    "all_30_originals_without_errors": false,
+    "sec_recall_at_least_82_percent": false,
+    "sec_at_least_14_documents_released": false,
+    "zero_bad_release": true,
+    "cn_silver_recall_at_least_75_percent": false
+  },
+  "w53a_achieved": false,
+  "m3_achieved": false,
+  "filings": [
+    {
+      "document_id": "dan_archive",
+      "market": "US_SEC_10K",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_sha256": "af060dba6340c8ff8fbd1e3059833013e8a1a373bc914ccb4b1c70655be0906a",
+      "required_fields": 4,
+      "error": null,
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "PASS",
+      "repair_attempts": 0,
+      "sections_sha256": "239829d6ee759aba8b906331ff9618c34e40b81ef9039a08693541dbc659fb4a",
+      "initial_reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "initial_failed_rules": [],
+      "repair_trace": [],
+      "repair_stop": "abstention",
+      "schedule_repair": {
+        "method": "issuer_tagged_schedule",
+        "base_version": "06a5ac97-5f18-46e8-a12d-b7c7cff2f4b9",
+        "candidate_version": "e761c57f-f646-46da-888d-1949d643a402",
+        "after_gate": "PASS",
+        "proof": {
+          "schedule_member_fae45a29d511cfe4ba23": [
+            {
+              "document_version_id": "cf8d19ca-9333-5a9c-82af-490801c1677c",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3904934,
+              "char_end": 3905050,
+              "verbatim_quote": " <p style=\"font-family: &quot;Times New Roman&quot;, Times, serif; font-size: 10pt; margin: 0pt;\">Light Vehicle</p> ",
+              "bbox": null
+            },
+            {
+              "document_version_id": "cf8d19ca-9333-5a9c-82af-490801c1677c",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3905415,
+              "char_end": 3905740,
+              "verbatim_quote": "<ix:nonFraction id=\"c93148335\" contextRef=\"d_2022-01-01_2022-12-31_ConsolidationItemsAxis-OperatingSegmentsMember_StatementBusinessSegmentsAxis-LightVehicleSegmentMember\" unitRef=\"USD\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"6\" format=\"ixt:numdotdecimal\" decimals=\"-7\">4,090</ix:nonFraction>",
+              "bbox": null
+            }
+          ],
+          "schedule_member_253d5ad9ce1affb16e02": [
+            {
+              "document_version_id": "cf8d19ca-9333-5a9c-82af-490801c1677c",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3909956,
+              "char_end": 3910077,
+              "verbatim_quote": " <p style=\"font-family: &quot;Times New Roman&quot;, Times, serif; font-size: 10pt; margin: 0pt;\">Commercial Vehicle</p> ",
+              "bbox": null
+            },
+            {
+              "document_version_id": "cf8d19ca-9333-5a9c-82af-490801c1677c",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3910429,
+              "char_end": 3910759,
+              "verbatim_quote": "<ix:nonFraction id=\"c93148341\" contextRef=\"d_2022-01-01_2022-12-31_ConsolidationItemsAxis-OperatingSegmentsMember_StatementBusinessSegmentsAxis-CommercialVehicleSegmentMember\" unitRef=\"USD\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"6\" format=\"ixt:numdotdecimal\" decimals=\"-6\">1,979</ix:nonFraction>",
+              "bbox": null
+            }
+          ],
+          "schedule_member_3049845ceac741565791": [
+            {
+              "document_version_id": "cf8d19ca-9333-5a9c-82af-490801c1677c",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3914930,
+              "char_end": 3915044,
+              "verbatim_quote": " <p style=\"font-family: &quot;Times New Roman&quot;, Times, serif; font-size: 10pt; margin: 0pt;\">Off-Highway</p> ",
+              "bbox": null
+            },
+            {
+              "document_version_id": "cf8d19ca-9333-5a9c-82af-490801c1677c",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3915396,
+              "char_end": 3915719,
+              "verbatim_quote": "<ix:nonFraction id=\"c93148347\" contextRef=\"d_2022-01-01_2022-12-31_ConsolidationItemsAxis-OperatingSegmentsMember_StatementBusinessSegmentsAxis-OffHighwaySegmentMember\" unitRef=\"USD\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"6\" format=\"ixt:numdotdecimal\" decimals=\"-6\">2,946</ix:nonFraction>",
+              "bbox": null
+            }
+          ],
+          "schedule_member_5debc2123f81040bd8e3": [
+            {
+              "document_version_id": "cf8d19ca-9333-5a9c-82af-490801c1677c",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3919858,
+              "char_end": 3919979,
+              "verbatim_quote": " <p style=\"font-family: &quot;Times New Roman&quot;, Times, serif; font-size: 10pt; margin: 0pt;\">Power Technologies</p> ",
+              "bbox": null
+            },
+            {
+              "document_version_id": "cf8d19ca-9333-5a9c-82af-490801c1677c",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3920331,
+              "char_end": 3920661,
+              "verbatim_quote": "<ix:nonFraction id=\"c93148353\" contextRef=\"d_2022-01-01_2022-12-31_ConsolidationItemsAxis-OperatingSegmentsMember_StatementBusinessSegmentsAxis-PowerTechnologiesSegmentMember\" unitRef=\"USD\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"6\" format=\"ixt:numdotdecimal\" decimals=\"-6\">1,141</ix:nonFraction>",
+              "bbox": null
+            }
+          ]
+        }
+      },
+      "reason_codes": [
+        "VERIFICATION_PASSED"
+      ],
+      "final_observations": [
+        {
+          "item_id": "schedule_member_fae45a29d511cfe4ba23",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "member_fae45a29d511cfe4ba23",
+          "value_status": "observed",
+          "raw_value": "4,090",
+          "sign_convention": "as_printed",
+          "sign_multiplier": 1,
+          "normalized_value": "4090000000",
+          "unit_scale": "1000000",
+          "display_decimals": 0,
+          "quantum": "1000000",
+          "rounding_error_bound": "1000000",
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_scaled_decimal",
+            "tolerance:unspecified"
+          ],
+          "missing_reason": null
+        },
+        {
+          "item_id": "schedule_member_253d5ad9ce1affb16e02",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "member_253d5ad9ce1affb16e02",
+          "value_status": "observed",
+          "raw_value": "1,979",
+          "sign_convention": "as_printed",
+          "sign_multiplier": 1,
+          "normalized_value": "1979000000",
+          "unit_scale": "1000000",
+          "display_decimals": 0,
+          "quantum": "1000000",
+          "rounding_error_bound": "1000000",
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_scaled_decimal",
+            "tolerance:unspecified"
+          ],
+          "missing_reason": null
+        },
+        {
+          "item_id": "schedule_member_3049845ceac741565791",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "member_3049845ceac741565791",
+          "value_status": "observed",
+          "raw_value": "2,946",
+          "sign_convention": "as_printed",
+          "sign_multiplier": 1,
+          "normalized_value": "2946000000",
+          "unit_scale": "1000000",
+          "display_decimals": 0,
+          "quantum": "1000000",
+          "rounding_error_bound": "1000000",
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_scaled_decimal",
+            "tolerance:unspecified"
+          ],
+          "missing_reason": null
+        },
+        {
+          "item_id": "schedule_member_5debc2123f81040bd8e3",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "member_5debc2123f81040bd8e3",
+          "value_status": "observed",
+          "raw_value": "1,141",
+          "sign_convention": "as_printed",
+          "sign_multiplier": 1,
+          "normalized_value": "1141000000",
+          "unit_scale": "1000000",
+          "display_decimals": 0,
+          "quantum": "1000000",
+          "rounding_error_bound": "1000000",
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_scaled_decimal",
+            "tolerance:unspecified"
+          ],
+          "missing_reason": null
+        }
+      ],
+      "repaired_field_ids": [
+        "revenue_1",
+        "revenue_2",
+        "revenue_3",
+        "revenue_4"
+      ],
+      "regressed_field_ids": [],
+      "scores": {
+        "anchor_only": {
+          "correct": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3",
+            "revenue_4"
+          ],
+          "wrong": [],
+          "missing": [],
+          "predicted": 4,
+          "bad": 0,
+          "grounded": 4,
+          "auditable_correct": 4,
+          "released": true,
+          "api_cost_usd": "0"
+        },
+        "extraction_without_gate_or_repair": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3",
+            "revenue_4"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000410564"
+        },
+        "anchored_verified_repaired": {
+          "correct": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3",
+            "revenue_4"
+          ],
+          "wrong": [],
+          "missing": [],
+          "predicted": 4,
+          "bad": 0,
+          "grounded": 4,
+          "auditable_correct": 4,
+          "released": true,
+          "api_cost_usd": "0.000410564"
+        }
+      },
+      "extraction_calls": [
+        {
+          "request_sha256": "370e2b1472e54c739c28ef74169810d3a870fdcfcbd5a8905284cac22bb6b7e5",
+          "response_sha256": "5e611fe310dda6dcce75917828088ae082d0f7471989f5ab420c4f67291550e7",
+          "prompt_sha256": "8001d7f491e2fa6d93fe062c3389c83b62633ca6d1653f004d2457e545588658",
+          "model": "qwen3.5-27b",
+          "prompt_tokens": 2310,
+          "completion_tokens": 308,
+          "usage_reported": true,
+          "cached": true,
+          "used_image_crop": false
+        }
+      ],
+      "repair_calls": []
+    },
+    {
+      "document_id": "plow_archive",
+      "market": "US_SEC_10K",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_sha256": "24ed64102e66c2ef93b7494f2b0aeef16656a3aa57f029789fe34515ca6655cd",
+      "required_fields": 2,
+      "error": null,
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "PASS",
+      "repair_attempts": 0,
+      "sections_sha256": "a9b5052985e70084a34a6d755450443e55b0f37e6084be37ca10f9e1e463ce10",
+      "initial_reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "initial_failed_rules": [],
+      "repair_trace": [],
+      "repair_stop": "abstention",
+      "schedule_repair": {
+        "method": "issuer_tagged_schedule",
+        "base_version": "9a59254f-194b-4472-b143-35cdb8668496",
+        "candidate_version": "2404a206-8c64-4afa-8b44-a8d7fb0ea775",
+        "after_gate": "PASS",
+        "proof": {
+          "schedule_member_8a33356b30ef46921653": [
+            {
+              "document_version_id": "d649711a-6eb8-5888-b278-5df0df2a005f",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 2232578,
+              "char_end": 2232699,
+              "verbatim_quote": " <p style=\"font-family: Times New Roman; font-size: 10pt; font-variant: normal; margin: 0pt;\">Work Truck Attachments</p> ",
+              "bbox": null
+            },
+            {
+              "document_version_id": "d649711a-6eb8-5888-b278-5df0df2a005f",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 2232987,
+              "char_end": 2233268,
+              "verbatim_quote": "<ix:nonFraction id=\"c93179789\" contextRef=\"d_2022-01-01_2022-12-31_StatementBusinessSegmentsAxis-WorkTruckAttachmentsMember\" unitRef=\"USD\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"3\" format=\"ixt:numdotdecimal\" decimals=\"-3\">382,296</ix:nonFraction>",
+              "bbox": null
+            }
+          ],
+          "schedule_member_0440c89d6f012c8c0e58": [
+            {
+              "document_version_id": "d649711a-6eb8-5888-b278-5df0df2a005f",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 2234846,
+              "char_end": 2234965,
+              "verbatim_quote": " <p style=\"font-family: Times New Roman; font-size: 10pt; font-variant: normal; margin: 0pt;\">Work Truck Solutions</p> ",
+              "bbox": null
+            },
+            {
+              "document_version_id": "d649711a-6eb8-5888-b278-5df0df2a005f",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 2235318,
+              "char_end": 2235597,
+              "verbatim_quote": "<ix:nonFraction id=\"c93179792\" contextRef=\"d_2022-01-01_2022-12-31_StatementBusinessSegmentsAxis-WorkTruckSolutionsMember\" unitRef=\"USD\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"3\" format=\"ixt:numdotdecimal\" decimals=\"-3\">233,772</ix:nonFraction>",
+              "bbox": null
+            }
+          ]
+        }
+      },
+      "reason_codes": [
+        "VERIFICATION_PASSED"
+      ],
+      "final_observations": [
+        {
+          "item_id": "schedule_member_8a33356b30ef46921653",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "member_8a33356b30ef46921653",
+          "value_status": "observed",
+          "raw_value": "382,296",
+          "sign_convention": "as_printed",
+          "sign_multiplier": 1,
+          "normalized_value": "382296000",
+          "unit_scale": "1000",
+          "display_decimals": 0,
+          "quantum": "1000",
+          "rounding_error_bound": "1000",
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_scaled_decimal",
+            "tolerance:unspecified"
+          ],
+          "missing_reason": null
+        },
+        {
+          "item_id": "schedule_member_0440c89d6f012c8c0e58",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "member_0440c89d6f012c8c0e58",
+          "value_status": "observed",
+          "raw_value": "233,772",
+          "sign_convention": "as_printed",
+          "sign_multiplier": 1,
+          "normalized_value": "233772000",
+          "unit_scale": "1000",
+          "display_decimals": 0,
+          "quantum": "1000",
+          "rounding_error_bound": "1000",
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_scaled_decimal",
+            "tolerance:unspecified"
+          ],
+          "missing_reason": null
+        }
+      ],
+      "repaired_field_ids": [
+        "revenue_1",
+        "revenue_2"
+      ],
+      "regressed_field_ids": [],
+      "scores": {
+        "anchor_only": {
+          "correct": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "wrong": [],
+          "missing": [],
+          "predicted": 2,
+          "bad": 0,
+          "grounded": 2,
+          "auditable_correct": 2,
+          "released": true,
+          "api_cost_usd": "0"
+        },
+        "extraction_without_gate_or_repair": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000348472"
+        },
+        "anchored_verified_repaired": {
+          "correct": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "wrong": [],
+          "missing": [],
+          "predicted": 2,
+          "bad": 0,
+          "grounded": 2,
+          "auditable_correct": 2,
+          "released": true,
+          "api_cost_usd": "0.000348472"
+        }
+      },
+      "extraction_calls": [
+        {
+          "request_sha256": "3cad6eb7f32b15950e37f298152a40262d9e4bc7346141b3bf4696185662ef63",
+          "response_sha256": "4c6e7dcf52c7c1c3cfe5c3121b3c8224ff24c161c157218458cc7a104fe45826",
+          "prompt_sha256": "b60b48af84580e93fe5480904f7bfae294d0cc7e01e85f9ea86c3843e148bb9d",
+          "model": "qwen3.5-27b",
+          "prompt_tokens": 1772,
+          "completion_tokens": 285,
+          "usage_reported": true,
+          "cached": true,
+          "used_image_crop": false
+        }
+      ],
+      "repair_calls": []
+    },
+    {
+      "document_id": "lscc_archive",
+      "market": "US_SEC_10K",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_sha256": "6be824a1c20c601a49d196d7fe5836d578bfab8f0c85438fbaf24a6e1349f8a1",
+      "required_fields": 1,
+      "error": null,
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "NEEDS_REVIEW",
+      "repair_attempts": 0,
+      "sections_sha256": "a6653b98544452019af84247cb2a79d0007c6fadf021350dedfb31625b2e7989",
+      "initial_reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "initial_failed_rules": [],
+      "repair_trace": [],
+      "repair_stop": "abstention",
+      "reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "final_observations": [
+        {
+          "item_id": "segment_not_reported",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "segment_not_reported",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "sign_convention": "as_printed",
+          "sign_multiplier": null,
+          "normalized_value": null,
+          "unit_scale": null,
+          "display_decimals": null,
+          "quantum": null,
+          "rounding_error_bound": null,
+          "steps": [
+            "non_observed"
+          ],
+          "missing_reason": "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+        }
+      ],
+      "repaired_field_ids": [],
+      "regressed_field_ids": [],
+      "scores": {
+        "anchor_only": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "single_segment"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0"
+        },
+        "extraction_without_gate_or_repair": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "single_segment"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.00022102"
+        },
+        "anchored_verified_repaired": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "single_segment"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.00022102"
+        }
+      },
+      "extraction_calls": [
+        {
+          "request_sha256": "22d62cdb727b425c19c532815883891302d00a10b1c270ef19ce2bb2474872ed",
+          "response_sha256": "669d8307b684596b69b137bba1356f792ed292002e55dca483415580669c7147",
+          "prompt_sha256": "b789ae5174c95c655f5ded4fd5d9d7b276a3f804d419e5e3b85e9104e1253574",
+          "model": "qwen3.5-27b",
+          "prompt_tokens": 2362,
+          "completion_tokens": 26,
+          "usage_reported": true,
+          "cached": true,
+          "used_image_crop": false
+        }
+      ],
+      "repair_calls": []
+    },
+    {
+      "document_id": "cohu_archive",
+      "market": "US_SEC_10K",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_sha256": "90e619b436abb0f510da3a888151655da26cc225c2e901504ceb88eff438e284",
+      "required_fields": 1,
+      "error": null,
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "NEEDS_REVIEW",
+      "repair_attempts": 0,
+      "sections_sha256": "dbcf3fc02c2e22154d9c6657aadc7b076871a5225df4c2ba610c600376362e9f",
+      "initial_reason_codes": [
+        "UNIT_UNKNOWN",
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "SEGMENT_MEMBER_IDENTITY_UNVERIFIED"
+      ],
+      "initial_failed_rules": [],
+      "repair_trace": [],
+      "repair_stop": "abstention",
+      "reason_codes": [
+        "UNIT_UNKNOWN",
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "SEGMENT_MEMBER_IDENTITY_UNVERIFIED"
+      ],
+      "final_observations": [
+        {
+          "item_id": "revenue_semiconductor_test_inspection_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "semiconductor_test_inspection",
+          "value_status": "conflicting",
+          "raw_value": null,
+          "sign_convention": "as_printed",
+          "sign_multiplier": null,
+          "normalized_value": null,
+          "unit_scale": null,
+          "display_decimals": null,
+          "quantum": null,
+          "rounding_error_bound": null,
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_unknown"
+          ],
+          "missing_reason": "UNIT_UNKNOWN"
+        },
+        {
+          "item_id": "revenue_pcb_test_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "pcb_test",
+          "value_status": "conflicting",
+          "raw_value": null,
+          "sign_convention": "as_printed",
+          "sign_multiplier": null,
+          "normalized_value": null,
+          "unit_scale": null,
+          "display_decimals": null,
+          "quantum": null,
+          "rounding_error_bound": null,
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_unknown"
+          ],
+          "missing_reason": "UNIT_UNKNOWN"
+        }
+      ],
+      "repaired_field_ids": [],
+      "regressed_field_ids": [],
+      "scores": {
+        "anchor_only": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "single_segment"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0"
+        },
+        "extraction_without_gate_or_repair": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "single_segment"
+          ],
+          "predicted": 2,
+          "bad": 2,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": true,
+          "api_cost_usd": "0.000331272"
+        },
+        "anchored_verified_repaired": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "single_segment"
+          ],
+          "predicted": 2,
+          "bad": 2,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000331272"
+        }
+      },
+      "extraction_calls": [
+        {
+          "request_sha256": "c09a3047666a5f877fa8d2eacf5eda250fcabb0252866012bb6ef049472490e1",
+          "response_sha256": "735f2b37665100e340a86b15808a6daeb976c12d87bada090fbf45bd78ef54c0",
+          "prompt_sha256": "7620e687fed825be44d6f9580f5e2248b6c1c87138fd1b4d9a79dee6cc9a5962",
+          "model": "qwen3.5-27b",
+          "prompt_tokens": 1164,
+          "completion_tokens": 336,
+          "usage_reported": true,
+          "cached": true,
+          "used_image_crop": false
+        }
+      ],
+      "repair_calls": []
+    },
+    {
+      "document_id": "glw_archive",
+      "market": "US_SEC_10K",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_sha256": "882a736c9f6cf9b4e6c902bd06ab17edcdd0de478914ec79be3e457b3d04b515",
+      "required_fields": 7,
+      "error": null,
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "NEEDS_REVIEW",
+      "repair_attempts": 0,
+      "sections_sha256": "3f0813db261ad138d5ea21823a161be56c7536d065ac50fe6c266e8868c3eb6a",
+      "initial_reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "initial_failed_rules": [],
+      "repair_trace": [],
+      "repair_stop": "abstention",
+      "reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "final_observations": [
+        {
+          "item_id": "segment_not_reported",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "segment_not_reported",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "sign_convention": "as_printed",
+          "sign_multiplier": null,
+          "normalized_value": null,
+          "unit_scale": null,
+          "display_decimals": null,
+          "quantum": null,
+          "rounding_error_bound": null,
+          "steps": [
+            "non_observed"
+          ],
+          "missing_reason": "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+        }
+      ],
+      "repaired_field_ids": [],
+      "regressed_field_ids": [],
+      "scores": {
+        "anchor_only": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3",
+            "revenue_4",
+            "revenue_5",
+            "revenue_6",
+            "revenue_7"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0"
+        },
+        "extraction_without_gate_or_repair": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3",
+            "revenue_4",
+            "revenue_5",
+            "revenue_6",
+            "revenue_7"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000692386"
+        },
+        "anchored_verified_repaired": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3",
+            "revenue_4",
+            "revenue_5",
+            "revenue_6",
+            "revenue_7"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000692386"
+        }
+      },
+      "extraction_calls": [
+        {
+          "request_sha256": "477e964df8954740bacf8c541c05edb871bff1d1e5616faf37fb2070b6b6c324",
+          "response_sha256": "b3a836784f78cfe7fe9f2bee623345ce06eed14412483d4e36d28aebe91450f1",
+          "prompt_sha256": "bf2c480d949da86d49385fbb626b51cc57d45bbb1cd9c1eaa25fa6f3adaf9f01",
+          "model": "qwen3.5-27b",
+          "prompt_tokens": 2171,
+          "completion_tokens": 735,
+          "usage_reported": true,
+          "cached": true,
+          "used_image_crop": false
+        }
+      ],
+      "repair_calls": []
+    },
+    {
+      "document_id": "ful_archive",
+      "market": "US_SEC_10K",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_sha256": "6ea9ca6f37048b9f8d0176a8f4f7559b759cdfe89a2ded962de88ddb802d1133",
+      "required_fields": 3,
+      "error": null,
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "PASS",
+      "repair_attempts": 0,
+      "sections_sha256": "6a109fe60f7d366538a6fbee9a7b682f2d6b45f692dbb9cf76a8718e7a7a2718",
+      "initial_reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "initial_failed_rules": [],
+      "repair_trace": [],
+      "repair_stop": "abstention",
+      "schedule_repair": {
+        "method": "issuer_tagged_schedule",
+        "base_version": "f1a5789b-9390-4830-b5e1-00e61a6fc5fc",
+        "candidate_version": "08291cda-30a4-42cb-9b88-7b5277678630",
+        "after_gate": "PASS",
+        "proof": {
+          "schedule_member_0c47f82605a9890066c8": [
+            {
+              "document_version_id": "be32f33e-19b4-5ca5-ab22-60c9ec55f5d9",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3123823,
+              "char_end": 3123987,
+              "verbatim_quote": " <p style=\"font-family: &quot;Times New Roman&quot;; font-size: 10pt; font-variant: normal; margin: 0pt 0pt 0pt 27pt;\">Hygiene, Health and Consumable Adhesives</p> ",
+              "bbox": null
+            },
+            {
+              "document_version_id": "be32f33e-19b4-5ca5-ab22-60c9ec55f5d9",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3124311,
+              "char_end": 3124663,
+              "verbatim_quote": "<b><ix:nonFraction id=\"c92482064\" contextRef=\"d_2021-11-28_2022-12-03_ConsolidationItemsAxis-OperatingSegmentsMember_StatementBusinessSegmentsAxis-HygieneHealthAndConsumableAdhesivesMember\" unitRef=\"USD\" name=\"us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax\" scale=\"3\" format=\"ixt:numdotdecimal\" decimals=\"-3\">1,695,934</ix:nonFraction></b>",
+              "bbox": null
+            }
+          ],
+          "schedule_member_054b0bf29a774fbf7b4c": [
+            {
+              "document_version_id": "be32f33e-19b4-5ca5-ab22-60c9ec55f5d9",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3126508,
+              "char_end": 3126653,
+              "verbatim_quote": " <p style=\"font-family: &quot;Times New Roman&quot;; font-size: 10pt; font-variant: normal; margin: 0pt 0pt 0pt 27pt;\">Engineering Adhesives</p> ",
+              "bbox": null
+            },
+            {
+              "document_version_id": "be32f33e-19b4-5ca5-ab22-60c9ec55f5d9",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3126964,
+              "char_end": 3127301,
+              "verbatim_quote": "<b><ix:nonFraction id=\"c92482067\" contextRef=\"d_2021-11-28_2022-12-03_ConsolidationItemsAxis-OperatingSegmentsMember_StatementBusinessSegmentsAxis-EngineeringAdhesivesMember\" unitRef=\"USD\" name=\"us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax\" scale=\"3\" format=\"ixt:numdotdecimal\" decimals=\"-3\">1,532,639</ix:nonFraction></b>",
+              "bbox": null
+            }
+          ],
+          "schedule_member_b83d755e26956bcbad17": [
+            {
+              "document_version_id": "be32f33e-19b4-5ca5-ab22-60c9ec55f5d9",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3129090,
+              "char_end": 3129236,
+              "verbatim_quote": " <p style=\"font-family: &quot;Times New Roman&quot;; font-size: 10pt; font-variant: normal; margin: 0pt 0pt 0pt 27pt;\">Construction Adhesives</p> ",
+              "bbox": null
+            },
+            {
+              "document_version_id": "be32f33e-19b4-5ca5-ab22-60c9ec55f5d9",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 3129547,
+              "char_end": 3129883,
+              "verbatim_quote": "<b><ix:nonFraction id=\"c92482070\" contextRef=\"d_2021-11-28_2022-12-03_ConsolidationItemsAxis-OperatingSegmentsMember_StatementBusinessSegmentsAxis-ConstructionAdhesivesMember\" unitRef=\"USD\" name=\"us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax\" scale=\"3\" format=\"ixt:numdotdecimal\" decimals=\"-4\">520,610</ix:nonFraction></b>",
+              "bbox": null
+            }
+          ]
+        }
+      },
+      "reason_codes": [
+        "VERIFICATION_PASSED"
+      ],
+      "final_observations": [
+        {
+          "item_id": "schedule_member_0c47f82605a9890066c8",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "member_0c47f82605a9890066c8",
+          "value_status": "observed",
+          "raw_value": "1,695,934",
+          "sign_convention": "as_printed",
+          "sign_multiplier": 1,
+          "normalized_value": "1695934000",
+          "unit_scale": "1000",
+          "display_decimals": 0,
+          "quantum": "1000",
+          "rounding_error_bound": "1000",
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_scaled_decimal",
+            "tolerance:unspecified"
+          ],
+          "missing_reason": null
+        },
+        {
+          "item_id": "schedule_member_054b0bf29a774fbf7b4c",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "member_054b0bf29a774fbf7b4c",
+          "value_status": "observed",
+          "raw_value": "1,532,639",
+          "sign_convention": "as_printed",
+          "sign_multiplier": 1,
+          "normalized_value": "1532639000",
+          "unit_scale": "1000",
+          "display_decimals": 0,
+          "quantum": "1000",
+          "rounding_error_bound": "1000",
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_scaled_decimal",
+            "tolerance:unspecified"
+          ],
+          "missing_reason": null
+        },
+        {
+          "item_id": "schedule_member_b83d755e26956bcbad17",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "member_b83d755e26956bcbad17",
+          "value_status": "observed",
+          "raw_value": "520,610",
+          "sign_convention": "as_printed",
+          "sign_multiplier": 1,
+          "normalized_value": "520610000",
+          "unit_scale": "1000",
+          "display_decimals": 0,
+          "quantum": "1000",
+          "rounding_error_bound": "1000",
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_scaled_decimal",
+            "tolerance:unspecified"
+          ],
+          "missing_reason": null
+        }
+      ],
+      "repaired_field_ids": [
+        "revenue_1",
+        "revenue_2",
+        "revenue_3"
+      ],
+      "regressed_field_ids": [],
+      "scores": {
+        "anchor_only": {
+          "correct": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3"
+          ],
+          "wrong": [],
+          "missing": [],
+          "predicted": 3,
+          "bad": 0,
+          "grounded": 3,
+          "auditable_correct": 3,
+          "released": true,
+          "api_cost_usd": "0"
+        },
+        "extraction_without_gate_or_repair": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000413574"
+        },
+        "anchored_verified_repaired": {
+          "correct": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3"
+          ],
+          "wrong": [],
+          "missing": [],
+          "predicted": 3,
+          "bad": 0,
+          "grounded": 3,
+          "auditable_correct": 3,
+          "released": true,
+          "api_cost_usd": "0.000413574"
+        }
+      },
+      "extraction_calls": [
+        {
+          "request_sha256": "21751ae18cd103c1b1cee50c6ddeb28135cd156e53094519def42fa302aa8b43",
+          "response_sha256": "5ebfc294c957a1c40ecbe95e241491d86321773b0dc5078de4d7521ad9bf73c6",
+          "prompt_sha256": "3c7add33fb7fe8869a202d634122b8e4f8d90cd82d6853489bc8691d1dd3d6fe",
+          "model": "qwen3.5-27b",
+          "prompt_tokens": 1849,
+          "completion_tokens": 370,
+          "usage_reported": true,
+          "cached": true,
+          "used_image_crop": false
+        }
+      ],
+      "repair_calls": []
+    },
+    {
+      "document_id": "jjsf_archive",
+      "market": "US_SEC_10K",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_sha256": "116792e8f154fbbf067508e2f2c2255ad9a0b48cb6424d4ef2690a492dfbf52d",
+      "required_fields": 3,
+      "error": null,
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "NEEDS_REVIEW",
+      "repair_attempts": 0,
+      "sections_sha256": "bd33e06e5e492a9244479d6c047213ea66bae094f4023b1ff9475e877585d6b6",
+      "initial_reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "initial_failed_rules": [],
+      "repair_trace": [],
+      "repair_stop": "abstention",
+      "reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "final_observations": [
+        {
+          "item_id": "segment_not_reported",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "segment_not_reported",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "sign_convention": "as_printed",
+          "sign_multiplier": null,
+          "normalized_value": null,
+          "unit_scale": null,
+          "display_decimals": null,
+          "quantum": null,
+          "rounding_error_bound": null,
+          "steps": [
+            "non_observed"
+          ],
+          "missing_reason": "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+        }
+      ],
+      "repaired_field_ids": [],
+      "regressed_field_ids": [],
+      "scores": {
+        "anchor_only": {
+          "correct": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3"
+          ],
+          "wrong": [],
+          "missing": [],
+          "predicted": 3,
+          "bad": 0,
+          "grounded": 3,
+          "auditable_correct": 3,
+          "released": true,
+          "api_cost_usd": "0"
+        },
+        "extraction_without_gate_or_repair": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000174838"
+        },
+        "anchored_verified_repaired": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000174838"
+        }
+      },
+      "extraction_calls": [
+        {
+          "request_sha256": "e50d6a00b173047d2585f6f626d9fa562dec122588104bcd851ce5abd8c6ede1",
+          "response_sha256": "303cd74075ac239c009433564446852dd8aa90ec8ae55a533cdb5ce5a917f7a8",
+          "prompt_sha256": "52625a6602f7546b096617cc1b3b43b89c0416e56d68b34412fd89bca36112e5",
+          "model": "qwen3.5-27b",
+          "prompt_tokens": 2001,
+          "completion_tokens": 4,
+          "usage_reported": true,
+          "cached": true,
+          "used_image_crop": false
+        }
+      ],
+      "repair_calls": []
+    },
+    {
+      "document_id": "ntap_archive",
+      "market": "US_SEC_10K",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_sha256": "5aec15265c7b26cdcdb58e11edde806a6488cce791de1dbff7ca6b04eb25ae5e",
+      "required_fields": 2,
+      "error": null,
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "PASS",
+      "repair_attempts": 0,
+      "sections_sha256": "c7fd952f6563a06f53666d22d0a36992451b0e6884f6f8a24166cab05aacb814",
+      "initial_reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "initial_failed_rules": [],
+      "repair_trace": [],
+      "repair_stop": "abstention",
+      "schedule_repair": {
+        "method": "issuer_tagged_schedule",
+        "base_version": "c2af5ed1-b9fd-40e8-96ed-1997bdca15f2",
+        "candidate_version": "9f175ef7-1fe5-4dbd-be6f-24a31d1d80c4",
+        "after_gate": "PASS",
+        "proof": {
+          "schedule_member_1849366a5c55a70f67c8": [
+            {
+              "document_version_id": "ad6d30ae-8dbe-5825-b8de-52909e8684c9",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 4212174,
+              "char_end": 4212405,
+              "verbatim_quote": "<p style=\"font-size:8pt;margin-top:0;font-family:Times New Roman;margin-bottom:0;text-align:center;\"><span style=\"color:#000000;white-space:pre-wrap;font-weight:bold;font-kerning:none;min-width:fit-content;\">Hybrid Cloud</span></p>",
+              "bbox": null
+            },
+            {
+              "document_version_id": "ad6d30ae-8dbe-5825-b8de-52909e8684c9",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 4236107,
+              "char_end": 4236579,
+              "verbatim_quote": "<p style=\"font-size:10pt;margin-top:0;font-family:Times New Roman;margin-bottom:0;text-align:right;\"><span style=\"color:#000000;white-space:pre-wrap;font-kerning:none;min-width:fit-content;\"><ix:nonFraction id=\"F_66ba2f98-1f5d-4074-8f33-0c4d24424c0a\" contextRef=\"C_6653bd5d-3fe3-49a3-a22c-7d89689aab69\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" unitRef=\"U_USD\" scale=\"6\" decimals=\"-6\" format=\"ixt:num-dot-decimal\">5,907</ix:nonFraction></span></p>",
+              "bbox": null
+            }
+          ],
+          "schedule_member_e079f0a21a74dc9d8ea1": [
+            {
+              "document_version_id": "ad6d30ae-8dbe-5825-b8de-52909e8684c9",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 4213283,
+              "char_end": 4213514,
+              "verbatim_quote": "<p style=\"font-size:8pt;margin-top:0;font-family:Times New Roman;margin-bottom:0;text-align:center;\"><span style=\"color:#000000;white-space:pre-wrap;font-weight:bold;font-kerning:none;min-width:fit-content;\">Public Cloud</span></p>",
+              "bbox": null
+            },
+            {
+              "document_version_id": "ad6d30ae-8dbe-5825-b8de-52909e8684c9",
+              "physical_page": 1,
+              "section_id": "ixbrl_filing",
+              "char_start": 4237798,
+              "char_end": 4238268,
+              "verbatim_quote": "<p style=\"font-size:10pt;margin-top:0;font-family:Times New Roman;margin-bottom:0;text-align:right;\"><span style=\"color:#000000;white-space:pre-wrap;font-kerning:none;min-width:fit-content;\"><ix:nonFraction id=\"F_3c006015-e958-4235-8535-980e0dfa84b4\" contextRef=\"C_c9d8f1cf-d087-4ba7-b066-24053c47eb54\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" unitRef=\"U_USD\" scale=\"6\" decimals=\"-6\" format=\"ixt:num-dot-decimal\">665</ix:nonFraction></span></p>",
+              "bbox": null
+            }
+          ]
+        }
+      },
+      "reason_codes": [
+        "VERIFICATION_PASSED"
+      ],
+      "final_observations": [
+        {
+          "item_id": "schedule_member_1849366a5c55a70f67c8",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "member_1849366a5c55a70f67c8",
+          "value_status": "observed",
+          "raw_value": "5,907",
+          "sign_convention": "as_printed",
+          "sign_multiplier": 1,
+          "normalized_value": "5907000000",
+          "unit_scale": "1000000",
+          "display_decimals": 0,
+          "quantum": "1000000",
+          "rounding_error_bound": "1000000",
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_scaled_decimal",
+            "tolerance:unspecified"
+          ],
+          "missing_reason": null
+        },
+        {
+          "item_id": "schedule_member_e079f0a21a74dc9d8ea1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "member_e079f0a21a74dc9d8ea1",
+          "value_status": "observed",
+          "raw_value": "665",
+          "sign_convention": "as_printed",
+          "sign_multiplier": 1,
+          "normalized_value": "665000000",
+          "unit_scale": "1000000",
+          "display_decimals": 0,
+          "quantum": "1000000",
+          "rounding_error_bound": "1000000",
+          "steps": [
+            "nfkc_strip_minus",
+            "lexical_syntax_verified",
+            "unit_scaled_decimal",
+            "tolerance:unspecified"
+          ],
+          "missing_reason": null
+        }
+      ],
+      "repaired_field_ids": [
+        "revenue_1",
+        "revenue_2"
+      ],
+      "regressed_field_ids": [],
+      "scores": {
+        "anchor_only": {
+          "correct": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "wrong": [],
+          "missing": [],
+          "predicted": 2,
+          "bad": 0,
+          "grounded": 2,
+          "auditable_correct": 2,
+          "released": true,
+          "api_cost_usd": "0"
+        },
+        "extraction_without_gate_or_repair": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000519268"
+        },
+        "anchored_verified_repaired": {
+          "correct": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "wrong": [],
+          "missing": [],
+          "predicted": 2,
+          "bad": 0,
+          "grounded": 2,
+          "auditable_correct": 2,
+          "released": true,
+          "api_cost_usd": "0.000519268"
+        }
+      },
+      "extraction_calls": [
+        {
+          "request_sha256": "c85f8f11e9ddb4bb8af3b5eca7b392b5c3ad429c75423acc26a1a49b1fef92e6",
+          "response_sha256": "403dd113fab09a9057d3eb15ef59ba273739d0444ddf80b20c4dd70262122594",
+          "prompt_sha256": "dc58127cf0839f59eb513805f9bfe84993b13083e884ae8c629b536281a410ff",
+          "model": "qwen3.5-27b",
+          "prompt_tokens": 1158,
+          "completion_tokens": 610,
+          "usage_reported": true,
+          "cached": true,
+          "used_image_crop": false
+        }
+      ],
+      "repair_calls": []
+    },
+    {
+      "document_id": "tgi_archive",
+      "market": "US_SEC_10K",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_sha256": "c320011a6dd7838471201e8dd5716fdfe1e528712e5f30c7d59bd9375b13ef7a",
+      "required_fields": 3,
+      "error": null,
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "NEEDS_REVIEW",
+      "repair_attempts": 0,
+      "sections_sha256": "d73b7982d2d55f67af2ef848d7efcba1113f96f477e21a5b4ba767f700254197",
+      "initial_reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "initial_failed_rules": [],
+      "repair_trace": [],
+      "repair_stop": "abstention",
+      "reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "final_observations": [
+        {
+          "item_id": "segment_not_reported",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "segment_not_reported",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "sign_convention": "as_printed",
+          "sign_multiplier": null,
+          "normalized_value": null,
+          "unit_scale": null,
+          "display_decimals": null,
+          "quantum": null,
+          "rounding_error_bound": null,
+          "steps": [
+            "non_observed"
+          ],
+          "missing_reason": "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+        }
+      ],
+      "repaired_field_ids": [],
+      "regressed_field_ids": [],
+      "scores": {
+        "anchor_only": {
+          "correct": [],
+          "wrong": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "missing": [
+            "revenue_3"
+          ],
+          "predicted": 3,
+          "bad": 3,
+          "grounded": 3,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0"
+        },
+        "extraction_without_gate_or_repair": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000545412"
+        },
+        "anchored_verified_repaired": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000545412"
+        }
+      },
+      "extraction_calls": [
+        {
+          "request_sha256": "15ed158785426fc2c249f46f522004304b51463337dba0916e3a4fbc47d70f37",
+          "response_sha256": "93a842d712e247609b233ffb8af208d1f17a07c2fb23bc3151ef615a0d11208f",
+          "prompt_sha256": "31b0be5e865c1adf590456639521b289bf6286a6293db728bd74d159071148b8",
+          "model": "qwen3.5-27b",
+          "prompt_tokens": 1862,
+          "completion_tokens": 560,
+          "usage_reported": true,
+          "cached": true,
+          "used_image_crop": false
+        }
+      ],
+      "repair_calls": []
+    },
+    {
+      "document_id": "vsat_archive",
+      "market": "US_SEC_10K",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_sha256": "c7dc3fbd2127894c74427d28775825d146e5b2bab9f9023afcfb5c27e76e4e0f",
+      "required_fields": 2,
+      "error": null,
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "NEEDS_REVIEW",
+      "repair_attempts": 0,
+      "sections_sha256": "4121307ccde0c2d9b35a47d6e8aae8427e741e3dfac629fca6d0b815a670fadf",
+      "initial_reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "initial_failed_rules": [],
+      "repair_trace": [],
+      "repair_stop": "abstention",
+      "reason_codes": [
+        "DEPENDENT_ITEM_UNRESOLVED",
+        "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+      ],
+      "final_observations": [
+        {
+          "item_id": "segment_not_reported",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member_key": "segment_not_reported",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "sign_convention": "as_printed",
+          "sign_multiplier": null,
+          "normalized_value": null,
+          "unit_scale": null,
+          "display_decimals": null,
+          "quantum": null,
+          "rounding_error_bound": null,
+          "steps": [
+            "non_observed"
+          ],
+          "missing_reason": "NO_GROUNDED_SEGMENT_OBSERVATIONS"
+        }
+      ],
+      "repaired_field_ids": [],
+      "regressed_field_ids": [],
+      "scores": {
+        "anchor_only": {
+          "correct": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "wrong": [],
+          "missing": [],
+          "predicted": 2,
+          "bad": 0,
+          "grounded": 2,
+          "auditable_correct": 2,
+          "released": true,
+          "api_cost_usd": "0"
+        },
+        "extraction_without_gate_or_repair": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000460874"
+        },
+        "anchored_verified_repaired": {
+          "correct": [],
+          "wrong": [],
+          "missing": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "predicted": 0,
+          "bad": 0,
+          "grounded": 0,
+          "auditable_correct": 0,
+          "released": false,
+          "api_cost_usd": "0.000460874"
+        }
+      },
+      "extraction_calls": [
+        {
+          "request_sha256": "24df9916baefee6e5efd9999e3160c5adbc4e5a21e0c0975903271ed97ad6519",
+          "response_sha256": "cd3fd5bcafb62a3ba33373cd3efa2f4e4c4c6bdecfc1041692bda2db03680616",
+          "prompt_sha256": "d7b7d724b23aee03f9d75239b4034f774f645f187548d851d3bc7ff7a004975e",
+          "model": "qwen3.5-27b",
+          "prompt_tokens": 2231,
+          "completion_tokens": 391,
+          "usage_reported": true,
+          "cached": true,
+          "used_image_crop": false
+        }
+      ],
+      "repair_calls": []
+    }
+  ]
+}

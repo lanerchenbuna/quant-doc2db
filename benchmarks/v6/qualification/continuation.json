@@ -1,0 +1,13 @@
+{
+  "reason": "Third shard exhausted before ten new distinct eligible issuers. Carry all selected issuers forward, continue in filename order without looking at segment tables or inference.",
+  "shards": [
+    {
+      "shard": "10-K/015a22bc-640f-4e63-9274-710902d39f96-129.parquet",
+      "shard_sha256": "c24b27d69583c25042aa9df02c674cf6987aaea09f22bee6e962e031cdfc8230"
+    },
+    {
+      "shard": "10-K/0170c644-58eb-4b56-8245-cb6ee091e484-81.parquet",
+      "shard_sha256": "47853055b53a8456ff0103eb5c2ff7b3d1fec20c024eae7c5fd609b2fa84eea2"
+    }
+  ]
+}

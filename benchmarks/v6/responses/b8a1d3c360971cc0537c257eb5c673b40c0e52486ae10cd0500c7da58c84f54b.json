@@ -1,0 +1,11 @@
+{
+  "request_sha256": "b8a1d3c360971cc0537c257eb5c673b40c0e52486ae10cd0500c7da58c84f54b",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"in thousands\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Semiconductor Test & Inspection\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"(in thousands) | 2021 | 2020\",\n      \"raw_value\": \"860,454\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Semiconductor Test & Inspection | 860,454 | 585,240\",\n      \"physical_page\": 183,\n      \"section_id\": \"sec_segment_table_183\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"PCB Test\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"(in thousands) | 2021 | 2020\",\n      \"raw_value\": \"26,760\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"PCB Test | 26,760 | 50,767\",\n      \"physical_page\": 183,\n      \"section_id\": \"sec_segment_table_183\"\n    }\n  ]\n}",
+    "prompt_tokens": 1125,
+    "completion_tokens": 303,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "305854957e6d2c76a2c9241ae090efa5e2da79282675fff8124fc4f8cc670cd7"
+}

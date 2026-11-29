@@ -1,0 +1,21 @@
+{
+  "reason": "First shard supplied five eligible issuers. Continue in shard filename order, using identical eligibility within each shard, excluding selected issuers. Stop immediately at ten. Registered before reading continuation contents or any segment labels or model responses.",
+  "shards": [
+    {
+      "shard": "10-K/002931a9-b8b0-4b26-8f57-dcbb80290dc7-65.parquet",
+      "shard_sha256": "2e180534d6b6b7a3b42a6d0fb09f3630e245647fede61471191dbb95d62df3cc"
+    },
+    {
+      "shard": "10-K/009416bf-1f98-4ecb-86b5-2ac750f9fbe2-141.parquet",
+      "shard_sha256": "e77c97ae75ae8cafab34826e38e21bd70da15169ec1ac1e6b9d51695f1522924"
+    },
+    {
+      "shard": "10-K/015a22bc-640f-4e63-9274-710902d39f96-129.parquet",
+      "shard_sha256": "c24b27d69583c25042aa9df02c674cf6987aaea09f22bee6e962e031cdfc8230"
+    },
+    {
+      "shard": "10-K/0170c644-58eb-4b56-8245-cb6ee091e484-81.parquet",
+      "shard_sha256": "47853055b53a8456ff0103eb5c2ff7b3d1fec20c024eae7c5fd609b2fa84eea2"
+    }
+  ]
+}

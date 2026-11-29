@@ -1,0 +1,11 @@
+{
+  "request_sha256": "53f0de5690d3aae1a913f3a387bd95b9cfdb7dabbffa8bbe8d9fa6110a0a0bd6",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"$ in millions\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Hygiene, Health and Consumable Adhesives\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"2022 | 2021 | 2020\\nNet revenue\",\n      \"raw_value\": \"1,695,934\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Hygiene, Health and Consumable Adhesives | 1,695,934 | 1,472,756 | 1,332,786\",\n      \"physical_page\": 134,\n      \"section_id\": \"sec_segment_table_134\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Engineering Adhesives\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"2022 | 2021 | 2020\\nNet revenue\",\n      \"raw_value\": \"1,532,639\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Engineering Adhesives | 1,532,639 | 1,371,756 | 1,088,313\",\n      \"physical_page\": 134,\n      \"section_id\": \"sec_segment_table_134\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Construction Adhesives\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"2022 | 2021 | 2020\\nNet revenue\",\n      \"raw_value\": \"520,610\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Construction Adhesives | 520,610 | 433,519 | 369,170\",\n      \"physical_page\": 134,\n      \"section_id\": \"sec_segment_table_134\"\n    }\n  ]\n}",
+    "prompt_tokens": 1811,
+    "completion_tokens": 517,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "4d8e3fd8ec59fa4182ecaaaa9bcf957775dcbf956a85b9b35fe18475636b07dc"
+}

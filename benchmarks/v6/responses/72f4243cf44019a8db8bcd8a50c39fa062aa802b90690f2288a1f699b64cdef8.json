@@ -1,0 +1,11 @@
+{
+  "request_sha256": "72f4243cf44019a8db8bcd8a50c39fa062aa802b90690f2288a1f699b64cdef8",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"in thousands\",\n  \"observations\": [],\n  \"claims\": []\n}",
+    "prompt_tokens": 1678,
+    "completion_tokens": 26,
+    "response_model": "qwen3.5-27b",
+    "usage_reported": true
+  },
+  "response_sha256": "5d18fe64c74a4f1cc78af44ac6b32e1bd7c1f42f85dfd27cb02b7b4ca89218d2"
+}

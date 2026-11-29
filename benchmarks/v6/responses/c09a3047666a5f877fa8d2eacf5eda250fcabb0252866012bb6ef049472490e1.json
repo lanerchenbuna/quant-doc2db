@@ -1,0 +1,11 @@
+{
+  "request_sha256": "c09a3047666a5f877fa8d2eacf5eda250fcabb0252866012bb6ef049472490e1",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"(in thousands)\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Semiconductor Test & Inspection\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Net sales by segment:\",\n      \"raw_value\": \"860,454\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Semiconductor Test & Inspection | 860,454 | 585,240\",\n      \"deduction_quote_hint\": null,\n      \"physical_page\": 183,\n      \"section_id\": \"sec_segment_table_183\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"PCB Test\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Net sales by segment:\",\n      \"raw_value\": \"26,760\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"PCB Test | 26,760 | 50,767\",\n      \"deduction_quote_hint\": null,\n      \"physical_page\": 183,\n      \"section_id\": \"sec_segment_table_183\"\n    }\n  ],\n  \"claims\": []\n}",
+    "prompt_tokens": 1164,
+    "completion_tokens": 336,
+    "response_model": "qwen3.5-27b",
+    "usage_reported": true
+  },
+  "response_sha256": "735f2b37665100e340a86b15808a6daeb976c12d87bada090fbf45bd78ef54c0"
+}

@@ -1,0 +1,11 @@
+{
+  "request_sha256": "0c1b9d6a15d3f426ad57a0953221579bec3f4f01da9bbbe923c04d5d3f0be28c",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"in thousands\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Food Service\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"September 24, | September 25, | September 26,\\n2022 | 2021 | 2020\\n(52 weeks) | (52 weeks) | (52 weeks)\\n(in thousands)\\nSales to external customers:\",\n      \"raw_value\": \"872,687\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Total Food Service | 872,687 | 724,983 | 618,893\",\n      \"physical_page\": 150,\n      \"section_id\": \"sec_segment_table_150\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Retail Supermarket\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"September 24, | September 25, | September 26,\\n2022 | 2021 | 2020\\n(52 weeks) | (52 weeks) | (52 weeks)\\n(in thousands)\\nSales to external customers:\",\n      \"raw_value\": \"197,943\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Total Retail Supermarket | 197,943 | 184,897 | 177,165\",\n      \"physical_page\": 150,\n      \"section_id\": \"sec_segment_table_150\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Frozen Beverages\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"September 24, | September 25, | September 26,\\n2022 | 2021 | 2020\\n(52 weeks) | (52 weeks) | (52 weeks)\\n(in thousands)\\nSales to external customers:\",\n      \"raw_value\": \"310,026\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Total Frozen Beverages | 310,026 | 234,699 | 225,980\",\n      \"physical_page\": 150,\n      \"section_id\": \"sec_segment_table_150\"\n    }\n  ],\n  \"claims\": []\n}",
+    "prompt_tokens": 1959,
+    "completion_tokens": 615,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "c8dee1bf14432b81efa6ba49abb69177c09971b4ec16c69cfa37da34789d313e"
+}

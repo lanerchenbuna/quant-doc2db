@@ -1,0 +1,10 @@
+{
+  "code_sha256": "09d42265b477ead3fe0a68cc3dc4feab051c84ec42a8a8a4eeb9f5e5b4357529",
+  "manifest_sha256": "13094166217deefc6f96b8257f8d6a8220f36122d31c8e88f3b1fccb431ed46a",
+  "selection_sha256": "7db35aa0b3f93c46b41432da0c84101f861d96135c85ac7d60d871eb850aac8f",
+  "receipt_sha256": "ab1dd7880bc30e59f6c81f4b33ec760e1a0449d30a4b1cd0c00c05f1eea036de",
+  "primary": "qwen-plus",
+  "control": "qwen3.5-27b",
+  "vision": "qwen3-vl-plus",
+  "labels": "Issuer original source, transcribed after code freeze and before first inference. Independent human adjudication = 0."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "version": 1,
+    "file": "0001_baseline.sql",
+    "sha256": "c5c2f9bbf5230e82e50103dce1ea2c0e4c4337d93e6431f8c3c1f5dfcda1dd7d"
+  },
+  {
+    "version": 2,
+    "file": "0002_repository.sql",
+    "sha256": "35894735ddd8e158ad0f95393706f38d8d518903f14d184e25668b9b46e71c14"
+  },
+  {
+    "version": 3,
+    "file": "0003_single_worker_templates.sql",
+    "sha256": "5288ccb65d7264becf47f9969b248aaf7772fb7c7b9f79dd3b53245e203eeaf0"
+  },
+  {
+    "version": 4,
+    "file": "0004_query_and_source_revision.sql",
+    "sha256": "b31f26731547e834dc0d3ab0835567279ebd9213dc51fa72e5d5b9d29bd304b9"
+  },
+  {
+    "version": 5,
+    "file": "0005_structured_anchors_and_generalized_ledger.sql",
+    "sha256": "4e1173b992e505df6488d2a620eb18c02e35efdcc0710960b4760be190d7932d"
+  },
+  {
+    "version": 6,
+    "file": "0006_generalized_pit_and_snapshots.sql",
+    "sha256": "428ddb74d675ed0836447812415f0fefc5aeacfcd0ed792c9eaaf8df628e4a75"
+  }
+]

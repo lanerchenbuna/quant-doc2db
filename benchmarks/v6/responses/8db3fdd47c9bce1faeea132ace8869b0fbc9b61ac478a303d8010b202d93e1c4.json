@@ -1,0 +1,11 @@
+{
+  "request_sha256": "8db3fdd47c9bce1faeea132ace8869b0fbc9b61ac478a303d8010b202d93e1c4",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"In millions\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Performance Coatings\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Year Ended December 31, 2024\\nPerformance Coatings | Mobility Coatings | Total\",\n      \"raw_value\": \"3,455\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Net sales | 3,455 | 1,821 | 5,276\",\n      \"deduction_quote_hint\": null,\n      \"physical_page\": 100,\n      \"section_id\": \"sec_segment_table_100\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Mobility Coatings\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Year Ended December 31, 2024\\nPerformance Coatings | Mobility Coatings | Total\",\n      \"raw_value\": \"1,821\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Net sales | 3,455 | 1,821 | 5,276\",\n      \"deduction_quote_hint\": null,\n      \"physical_page\": 100,\n      \"section_id\": \"sec_segment_table_100\"\n    }\n  ],\n  \"claims\": []\n}",
+    "prompt_tokens": 1602,
+    "completion_tokens": 372,
+    "response_model": "qwen3.5-27b",
+    "usage_reported": true
+  },
+  "response_sha256": "3b63bd6b69288b2177b453821458bdcd91130f3399fd8f06ce15d9d49b99ed6c"
+}

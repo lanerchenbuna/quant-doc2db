@@ -1,0 +1,11 @@
+{
+  "request_sha256": "d41c97d7b5a84598688acdb4e3ab4a403290c22fb158d3b02657ffc62c2c6ba5",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"in thousands\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Direct-selling\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Year Ended\\n2023 | 2022 | 2021\",\n      \"raw_value\": \"915,211\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Direct-selling | 915,211 | 995,043 | 1,186,464\",\n      \"physical_page\": 59,\n      \"section_id\": \"sec_segment_table_59\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"All other\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"Year Ended\\n2023 | 2022 | 2021\",\n      \"raw_value\": \"5,799\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"All other | 5,799 | 3,558 | —\",\n      \"physical_page\": 59,\n      \"section_id\": \"sec_segment_table_59\"\n    }\n  ],\n  \"claims\": []\n}",
+    "prompt_tokens": 1117,
+    "completion_tokens": 314,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "bcf5454cdb7eaedee5cbb6dac7d8b1fede9f6021fbf09e903478afd9104b8db9"
+}

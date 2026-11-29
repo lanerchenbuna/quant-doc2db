@@ -1,0 +1,11 @@
+{
+  "request_sha256": "928354926890629c047815e1d84cbc726e2596d39e3d62c1bbe38ac523ee392a",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"in thousands\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Roivant Sciences Ltd.\",\n      \"value_status\": \"observed\",\n      \"raw_value\": \"29,053\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Revenue | 29,053 | 32,713 | 31,530\",\n      \"physical_page\": 492,\n      \"section_id\": \"sec_segment_table_492\"\n    }\n  ]\n}",
+    "prompt_tokens": 3303,
+    "completion_tokens": 141,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "1b7c46379e553c0a84bdce8aae831029432a8e1fca5dce1631dc5203bdf0d15b"
+}

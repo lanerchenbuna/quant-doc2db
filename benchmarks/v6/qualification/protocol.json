@@ -1,0 +1,12 @@
+{
+  "code_sha256": "8a1e7ad780e6b7e3a2c990fee2a73ef37bbc28f6f1a499da216a0701f31ce8b0",
+  "manifest_sha256": "f92ee7927976b2dab455166df5c4bf404de23b4ddc1b189071f91ccd0efa1ab9",
+  "selection_sha256": "fc3ead912e1006cdb2f000d5b56a4d7b5ef8f4e0efbc60484e956d1ecd6965d5",
+  "continuation_sha256": "d433594c3166de4df5cb29101efba89c1a987b998ec82d68b187bd800a238e1c",
+  "receipt_sha256": "a35c68b285f8469a63700f1342f9a701a3ae178f7190c09e8e2980886b778d94",
+  "primary": "qwen-plus",
+  "control": "qwen3.5-27b",
+  "vision": "qwen3-vl-plus",
+  "labels": "Issuer original source, transcribed after code freeze and before first inference. Independent human adjudication = 0.",
+  "target_scope": "Use printed gross member totals plus adjustments where disclosed. For Dana, only external sales are individually reported beside separate inter-segment sales; retain the four printed external values. Include Corning named businesses and its printed consolidated currency bridge."
+}

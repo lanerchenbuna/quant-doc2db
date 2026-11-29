@@ -1,0 +1,11 @@
+{
+  "request_sha256": "6fd8b64456cb7731a5e7bc0e02741deb59acdcde35f4867c51be72d5b4fa50d9",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"U.S. Dollars in thousands\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Domestic\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"External Net Sales | Intersegment Sales | Total Sales\",\n      \"raw_value\": \"3,867,866\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Domestic | 3,867,866 | 60,731 | 3,928,597 | 3,164,050 | 39,339 | 3,203,389\",\n      \"physical_page\": 60,\n      \"section_id\": \"sec_segment_table_60\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"International\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"External Net Sales | Intersegment Sales | Total Sales\",\n      \"raw_value\": \"696,871\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"International | 696,871 | 93,699 | 790,570 | 573,134 | 26,123 | 599,257\",\n      \"physical_page\": 60,\n      \"section_id\": \"sec_segment_table_60\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"inter_segment_elimination\",\n      \"member_label\": \"Intercompany elimination\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"External Net Sales | Intersegment Sales | Total Sales\",\n      \"raw_value\": \"(154,430)\",\n      \"sign_convention\": \"parentheses_negative\",\n      \"quote_hint\": \"Intercompany elimination | - | (154,430) | (154,430) | - | (65,462) | (65,462)\",\n      \"deduction_quote_hint\": \"Intercompany elimination\",\n      \"physical_page\": 60,\n      \"section_id\": \"sec_segment_table_60\"\n    }\n  ],\n  \"claims\": []\n}",
+    "prompt_tokens": 1943,
+    "completion_tokens": 540,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "7c7ec3a7f4d95bef88d4599a19e08e156fe68dd2c065298676918eb78aacb868"
+}

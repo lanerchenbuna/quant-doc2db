@@ -1,0 +1,325 @@
+{
+  "design": "Post-study attribution control. Apply the same gated issuer-schedule repair to the original structured arm. Use the registered labels and source files. No model calls.",
+  "manifest_sha256": "f92ee7927976b2dab455166df5c4bf404de23b4ddc1b189071f91ccd0efa1ab9",
+  "paired_report_sha256": {
+    "plus": "a3fa1d5d446097a6fb4adb7bbacd9d02389a07b354e267909b154f6478c8f88d",
+    "open": "a0c23849ad72b120f3539c164310c78819b4eda9b16aa287c7b76cb980a4b2c3"
+  },
+  "metrics": {
+    "documents": 10,
+    "gold_fields": 28,
+    "correct_fields": 16,
+    "predictions": 19,
+    "incorrect_predictions": 3,
+    "abstained_or_missing_fields": 10,
+    "auto_released_facts": 16,
+    "auto_released_documents": 6,
+    "auto_released_bad_facts": 0,
+    "verified_auditable_released_facts": 16,
+    "routed_document_fraction": "1.000000",
+    "field_recall": "0.571429",
+    "output_precision": "0.842105",
+    "source_readback_rate": "1.000000",
+    "evidence_accuracy": "0.842105",
+    "silent_bad_release_rate": "0.000000",
+    "human_review_rate": "0.428571",
+    "total_api_cost_usd": "0",
+    "cost_per_filing_usd": "0.000000",
+    "cost_per_verified_fact_usd": "0.000000",
+    "verified_auditable_facts_per_dollar": null
+  },
+  "paired_differences": {
+    "plus": {
+      "only_with_model": 7,
+      "only_with_structured_control": 0,
+      "additional_correct_releases_with_model": 2,
+      "additional_correct_releases_with_control": 0
+    },
+    "open": {
+      "only_with_model": 0,
+      "only_with_structured_control": 5,
+      "additional_correct_releases_with_model": 0,
+      "additional_correct_releases_with_control": 5
+    }
+  },
+  "filings": [
+    {
+      "document_id": "dan_archive",
+      "initial_gate": "PASS",
+      "final_gate": "PASS",
+      "schedule_method": null,
+      "correct": [
+        "revenue_1",
+        "revenue_2",
+        "revenue_3",
+        "revenue_4"
+      ],
+      "incorrect_predictions": 0,
+      "repair_evidence": null,
+      "paired_fields": {
+        "plus": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        },
+        "open": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        }
+      }
+    },
+    {
+      "document_id": "plow_archive",
+      "initial_gate": "PASS",
+      "final_gate": "PASS",
+      "schedule_method": null,
+      "correct": [
+        "revenue_1",
+        "revenue_2"
+      ],
+      "incorrect_predictions": 0,
+      "repair_evidence": null,
+      "paired_fields": {
+        "plus": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        },
+        "open": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        }
+      }
+    },
+    {
+      "document_id": "lscc_archive",
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "NEEDS_REVIEW",
+      "schedule_method": null,
+      "correct": [],
+      "incorrect_predictions": 0,
+      "repair_evidence": null,
+      "paired_fields": {
+        "plus": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        },
+        "open": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        }
+      }
+    },
+    {
+      "document_id": "cohu_archive",
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "NEEDS_REVIEW",
+      "schedule_method": null,
+      "correct": [],
+      "incorrect_predictions": 0,
+      "repair_evidence": null,
+      "paired_fields": {
+        "plus": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        },
+        "open": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        }
+      }
+    },
+    {
+      "document_id": "glw_archive",
+      "initial_gate": "NEEDS_REVIEW",
+      "final_gate": "NEEDS_REVIEW",
+      "schedule_method": null,
+      "correct": [],
+      "incorrect_predictions": 0,
+      "repair_evidence": null,
+      "paired_fields": {
+        "plus": {
+          "only_with_model": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3",
+            "revenue_4",
+            "revenue_5"
+          ],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        },
+        "open": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        }
+      }
+    },
+    {
+      "document_id": "ful_archive",
+      "initial_gate": "PASS",
+      "final_gate": "PASS",
+      "schedule_method": null,
+      "correct": [
+        "revenue_1",
+        "revenue_2",
+        "revenue_3"
+      ],
+      "incorrect_predictions": 0,
+      "repair_evidence": null,
+      "paired_fields": {
+        "plus": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        },
+        "open": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        }
+      }
+    },
+    {
+      "document_id": "jjsf_archive",
+      "initial_gate": "PASS",
+      "final_gate": "PASS",
+      "schedule_method": null,
+      "correct": [
+        "revenue_1",
+        "revenue_2",
+        "revenue_3"
+      ],
+      "incorrect_predictions": 0,
+      "repair_evidence": null,
+      "paired_fields": {
+        "plus": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        },
+        "open": {
+          "only_with_model": [],
+          "only_with_structured_control": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3"
+          ],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": [
+            "revenue_1",
+            "revenue_2",
+            "revenue_3"
+          ]
+        }
+      }
+    },
+    {
+      "document_id": "ntap_archive",
+      "initial_gate": "PASS",
+      "final_gate": "PASS",
+      "schedule_method": null,
+      "correct": [
+        "revenue_1",
+        "revenue_2"
+      ],
+      "incorrect_predictions": 0,
+      "repair_evidence": null,
+      "paired_fields": {
+        "plus": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        },
+        "open": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        }
+      }
+    },
+    {
+      "document_id": "tgi_archive",
+      "initial_gate": "QUARANTINED",
+      "final_gate": "QUARANTINED",
+      "schedule_method": null,
+      "correct": [],
+      "incorrect_predictions": 3,
+      "repair_evidence": null,
+      "paired_fields": {
+        "plus": {
+          "only_with_model": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "additional_correct_releases_with_control": []
+        },
+        "open": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        }
+      }
+    },
+    {
+      "document_id": "vsat_archive",
+      "initial_gate": "PASS",
+      "final_gate": "PASS",
+      "schedule_method": null,
+      "correct": [
+        "revenue_1",
+        "revenue_2"
+      ],
+      "incorrect_predictions": 0,
+      "repair_evidence": null,
+      "paired_fields": {
+        "plus": {
+          "only_with_model": [],
+          "only_with_structured_control": [],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": []
+        },
+        "open": {
+          "only_with_model": [],
+          "only_with_structured_control": [
+            "revenue_1",
+            "revenue_2"
+          ],
+          "additional_correct_releases_with_model": [],
+          "additional_correct_releases_with_control": [
+            "revenue_1",
+            "revenue_2"
+          ]
+        }
+      }
+    }
+  ]
+}

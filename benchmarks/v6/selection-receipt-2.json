@@ -1,0 +1,1786 @@
+{
+  "rows": 1358,
+  "excluded_outside_window": {
+    "outside_date_range": 1165
+  },
+  "selected": [
+    {
+      "row": 526,
+      "accession": "0001140361-25-020715",
+      "filed": "20250529",
+      "issuer_id": "CIK:0001635088",
+      "company": "Roivant Sciences Ltd.",
+      "sic": "2834",
+      "symbol": "ROIV",
+      "source_sha256": "4ec2b6f640a4ed6984ded896f950ce98998db9cc182a6c9032af6b4ced184f21",
+      "filename": "0001140361-25-020715.htm"
+    },
+    {
+      "row": 80,
+      "accession": "0000950170-25-046499",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001280263",
+      "company": "AMBARELLA INC",
+      "sic": "3674",
+      "symbol": "AMBA",
+      "source_sha256": "b2bb60561d051bcf8cdd8e5182f7a1bb5d70338335673747224f41f28226b45c",
+      "filename": "0000950170-25-046499.htm"
+    },
+    {
+      "row": 687,
+      "accession": "0001142596-23-000013",
+      "filed": "20230222",
+      "issuer_id": "CIK:0001142596",
+      "company": "NUVASIVE INC",
+      "sic": "3841",
+      "symbol": "NUVA",
+      "source_sha256": "1c883c8ae61f050c6a0c11b2d201ae58374b94aa5952d48be2ae17870aec1e1c",
+      "filename": "0001142596-23-000013.htm"
+    }
+  ],
+  "selection_log": [
+    {
+      "row": 529,
+      "accession": "0001140361-25-024063",
+      "filed": "20250630",
+      "issuer_id": "CIK:0001858258",
+      "company": "Franklin Templeton Holdings Trust",
+      "sic": "6221",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 530,
+      "accession": "0001140361-25-024064",
+      "filed": "20250630",
+      "issuer_id": "CIK:0002011535",
+      "company": "Franklin Ethereum Trust",
+      "sic": "6221",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 531,
+      "accession": "0001140361-25-024065",
+      "filed": "20250630",
+      "issuer_id": "CIK:0001992870",
+      "company": "Franklin Templeton Digital Holdings Trust",
+      "sic": "6221",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 528,
+      "accession": "0001140361-25-023259",
+      "filed": "20250623",
+      "issuer_id": "CIK:0001444192",
+      "company": "Grace Therapeutics, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 527,
+      "accession": "0001140361-25-021940",
+      "filed": "20250609",
+      "issuer_id": "CIK:0000918251",
+      "company": "MOTORCAR PARTS OF AMERICA INC",
+      "sic": "3714",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 526,
+      "accession": "0001140361-25-020715",
+      "filed": "20250529",
+      "issuer_id": "CIK:0001635088",
+      "company": "Roivant Sciences Ltd.",
+      "sic": "2834",
+      "symbol": "ROIV",
+      "source_sha256": "4ec2b6f640a4ed6984ded896f950ce98998db9cc182a6c9032af6b4ced184f21",
+      "disposition": "selected"
+    },
+    {
+      "row": 525,
+      "accession": "0001140361-25-020204",
+      "filed": "20250522",
+      "issuer_id": "CIK:0001022408",
+      "company": "EPLUS INC",
+      "sic": "5045",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 524,
+      "accession": "0001140361-25-013493",
+      "filed": "20250411",
+      "issuer_id": "CIK:0001829280",
+      "company": "Forian Inc.",
+      "sic": "7374",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 523,
+      "accession": "0001140361-25-012058",
+      "filed": "20250403",
+      "issuer_id": "CIK:0001015155",
+      "company": "CHARLES & COLVARD LTD",
+      "sic": "3910",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 522,
+      "accession": "0001140361-25-011607",
+      "filed": "20250401",
+      "issuer_id": "CIK:0001707919",
+      "company": "Cenntro Inc.",
+      "sic": "3711",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 497,
+      "accession": "0001140361-25-011370",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001613767",
+      "company": "Navient Student Loan Trust 2014-7",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 498,
+      "accession": "0001140361-25-011371",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001623518",
+      "company": "Navient Student Loan Trust 2014-8",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 499,
+      "accession": "0001140361-25-011372",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001633023",
+      "company": "Navient Student Loan Trust 2015-1",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 500,
+      "accession": "0001140361-25-011373",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001636459",
+      "company": "Navient Student Loan Trust 2015-2",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 501,
+      "accession": "0001140361-25-011374",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001641623",
+      "company": "Navient Student Loan Trust 2015-3",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 502,
+      "accession": "0001140361-25-011376",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001482912",
+      "company": "SLM Student Loan Trust 2010-1",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 503,
+      "accession": "0001140361-25-011377",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001482913",
+      "company": "SLM Student Loan Trust 2010-2",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 504,
+      "accession": "0001140361-25-011378",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001510872",
+      "company": "SLM Student Loan Trust 2011-1",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 505,
+      "accession": "0001140361-25-011379",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001510873",
+      "company": "SLM Student Loan Trust 2011-2",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 506,
+      "accession": "0001140361-25-011380",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001510874",
+      "company": "SLM Student Loan Trust 2011-3",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 507,
+      "accession": "0001140361-25-011381",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001536720",
+      "company": "SLM Student Loan Trust 2012-1",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 508,
+      "accession": "0001140361-25-011382",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001540960",
+      "company": "SLM Student Loan Trust 2012-2",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 509,
+      "accession": "0001140361-25-011384",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001546637",
+      "company": "SLM Student Loan Trust 2012-3",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 510,
+      "accession": "0001140361-25-011385",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001551271",
+      "company": "SLM Student Loan Trust 2012-5",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 511,
+      "accession": "0001140361-25-011386",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001556107",
+      "company": "SLM Student Loan Trust 2012-6",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 512,
+      "accession": "0001140361-25-011387",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001559856",
+      "company": "SLM Student Loan Trust 2012-7",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 513,
+      "accession": "0001140361-25-011388",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001565531",
+      "company": "SLM Student Loan Trust 2013-1",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 514,
+      "accession": "0001140361-25-011389",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001572987",
+      "company": "SLM Student Loan Trust 2013-2",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 515,
+      "accession": "0001140361-25-011390",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001575098",
+      "company": "SLM Student Loan Trust 2013-3",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 516,
+      "accession": "0001140361-25-011391",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001582081",
+      "company": "SLM Student Loan Trust 2013-4",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 517,
+      "accession": "0001140361-25-011393",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001584747",
+      "company": "SLM Student Loan Trust 2013-5",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 518,
+      "accession": "0001140361-25-011394",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001589224",
+      "company": "SLM Student Loan Trust 2013-6",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 519,
+      "accession": "0001140361-25-011395",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001594688",
+      "company": "SLM Student Loan Trust 2014-1",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 520,
+      "accession": "0001140361-25-011396",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001599033",
+      "company": "SLM Student Loan Trust 2014-2",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 521,
+      "accession": "0001140361-25-011410",
+      "filed": "20250331",
+      "issuer_id": "CIK:0001228627",
+      "company": "Opus Genetics, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 73,
+      "accession": "0000950170-25-046217",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001826892",
+      "company": "BioAtla, Inc.",
+      "sic": "2836",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 74,
+      "accession": "0000950170-25-046338",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001829802",
+      "company": "Sensei Biotherapeutics, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 75,
+      "accession": "0000950170-25-046349",
+      "filed": "20250328",
+      "issuer_id": "CIK:0000000000",
+      "company": null,
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 76,
+      "accession": "0000950170-25-046351",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001991792",
+      "company": "CG Oncology, Inc.",
+      "sic": "2836",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 77,
+      "accession": "0000950170-25-046366",
+      "filed": "20250328",
+      "issuer_id": "CIK:0000882361",
+      "company": "Aptose Biosciences Inc.",
+      "sic": "2836",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 78,
+      "accession": "0000950170-25-046424",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001966983",
+      "company": "LITHIUM AMERICAS CORP.",
+      "sic": "1000",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 79,
+      "accession": "0000950170-25-046444",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001854149",
+      "company": "Agriculture & Natural Solutions Acquisition Corp",
+      "sic": "6770",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 80,
+      "accession": "0000950170-25-046499",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001280263",
+      "company": "AMBARELLA INC",
+      "sic": "3674",
+      "symbol": "AMBA",
+      "source_sha256": "b2bb60561d051bcf8cdd8e5182f7a1bb5d70338335673747224f41f28226b45c",
+      "disposition": "selected"
+    },
+    {
+      "row": 81,
+      "accession": "0000950170-25-046611",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001862080",
+      "company": "BENCHMARK 2021-B27 MORTGAGE TRUST",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 82,
+      "accession": "0000950170-25-046613",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001894714",
+      "company": "BENCHMARK 2021-B31 MORTGAGE TRUST",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 83,
+      "accession": "0000950170-25-046620",
+      "filed": "20250328",
+      "issuer_id": "CIK:0002038432",
+      "company": "BMO 2024-C10 Mortgage Trust",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 84,
+      "accession": "0000950170-25-046626",
+      "filed": "20250328",
+      "issuer_id": "CIK:0002012263",
+      "company": "BMO 2024-C8 Mortgage Trust",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 85,
+      "accession": "0000950170-25-046637",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001840644",
+      "company": "BENCHMARK 2021-B23 MORTGAGE TRUST",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 86,
+      "accession": "0000950170-25-046646",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001821946",
+      "company": "BENCHMARK 2020-B19 MORTGAGE TRUST",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 87,
+      "accession": "0000950170-25-046651",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001794303",
+      "company": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 88,
+      "accession": "0000950170-25-046655",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001793651",
+      "company": "BENCHMARK 2019-B15 MORTGAGE TRUST",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 89,
+      "accession": "0000950170-25-046656",
+      "filed": "20250328",
+      "issuer_id": "CIK:0000019871",
+      "company": "CHICAGO RIVET & MACHINE CO",
+      "sic": "3540",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 90,
+      "accession": "0000950170-25-046663",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001800294",
+      "company": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2020-GC46",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 91,
+      "accession": "0000950170-25-046695",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001791183",
+      "company": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 92,
+      "accession": "0000950170-25-046719",
+      "filed": "20250328",
+      "issuer_id": "CIK:0001502292",
+      "company": "Conifer Holdings, Inc.",
+      "sic": "6331",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 46,
+      "accession": "0000950170-25-045556",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001715933",
+      "company": "TCW Direct Lending VII LLC",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 47,
+      "accession": "0000950170-25-045559",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001825265",
+      "company": "TCW Direct Lending VIII LLC",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 48,
+      "accession": "0000950170-25-045562",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001916608",
+      "company": "TCW Star Direct Lending LLC",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 49,
+      "accession": "0000950170-25-045725",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001782303",
+      "company": "Boundless Bio, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 50,
+      "accession": "0000950170-25-045726",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001746466",
+      "company": "Equillium, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 51,
+      "accession": "0000950170-25-045731",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001160308",
+      "company": "Savara Inc",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 52,
+      "accession": "0000950170-25-045736",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001923840",
+      "company": "Third Harmonic Bio, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 53,
+      "accession": "0000950170-25-045745",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001984086",
+      "company": "Septerna, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 54,
+      "accession": "0000950170-25-045749",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001490161",
+      "company": "Sow Good Inc.",
+      "sic": "2000",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 55,
+      "accession": "0000950170-25-045909",
+      "filed": "20250327",
+      "issuer_id": "CIK:0000881787",
+      "company": "CROSS TIMBERS ROYALTY TRUST",
+      "sic": "6792",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 56,
+      "accession": "0000950170-25-045947",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001302387",
+      "company": "BV Financial, Inc.",
+      "sic": "6035",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 57,
+      "accession": "0000950170-25-046035",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001534133",
+      "company": "CalciMedica, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 58,
+      "accession": "0000950170-25-046044",
+      "filed": "20250327",
+      "issuer_id": "CIK:0000799288",
+      "company": "LANDS' END, INC.",
+      "sic": "5651",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 59,
+      "accession": "0000950170-25-046056",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001781174",
+      "company": "Acrivon Therapeutics, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 60,
+      "accession": "0000950170-25-046063",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001964979",
+      "company": "ALLURION TECHNOLOGIES, INC.",
+      "sic": "3841",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 61,
+      "accession": "0000950170-25-046074",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001994702",
+      "company": "Kyverna Therapeutics, Inc.",
+      "sic": "2836",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 62,
+      "accession": "0000950170-25-046089",
+      "filed": "20250327",
+      "issuer_id": "CIK:0002013639",
+      "company": "FB Bancorp, Inc. /MD/",
+      "sic": "6036",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 63,
+      "accession": "0000950170-25-046096",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001750149",
+      "company": "Inhibikase Therapeutics, Inc.",
+      "sic": "2836",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 64,
+      "accession": "0000950170-25-046098",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001468748",
+      "company": "Kodiak Sciences Inc.",
+      "sic": "2836",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 65,
+      "accession": "0000950170-25-046107",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001006045",
+      "company": "IRIDEX CORP",
+      "sic": "3845",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 66,
+      "accession": "0000950170-25-046124",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001863127",
+      "company": "Tyra Biosciences, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 67,
+      "accession": "0000950170-25-046125",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001701108",
+      "company": "Spero Therapeutics, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 68,
+      "accession": "0000950170-25-046134",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001539029",
+      "company": "Clearside Biomedical, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 69,
+      "accession": "0000950170-25-046144",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001544227",
+      "company": "Tempest Therapeutics, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 70,
+      "accession": "0000950170-25-046180",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001510964",
+      "company": "CV Sciences, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 71,
+      "accession": "0000950170-25-046200",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001831868",
+      "company": "SeaStar Medical Holding Corp",
+      "sic": "3841",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 72,
+      "accession": "0000950170-25-046209",
+      "filed": "20250327",
+      "issuer_id": "CIK:0001082038",
+      "company": "DURECT CORP",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 1134,
+      "accession": "0001072613-25-000246",
+      "filed": "20250327",
+      "issuer_id": "CIK:0000887396",
+      "company": "EMPIRE PETROLEUM CORP",
+      "sic": "1311",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 33,
+      "accession": "0000950170-25-044775",
+      "filed": "20250326",
+      "issuer_id": "CIK:0001357874",
+      "company": "PRECISION BIOSCIENCES INC",
+      "sic": "2836",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 34,
+      "accession": "0000950170-25-044778",
+      "filed": "20250326",
+      "issuer_id": "CIK:0002040807",
+      "company": "Metsera, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 35,
+      "accession": "0000950170-25-044787",
+      "filed": "20250326",
+      "issuer_id": "CIK:0001719714",
+      "company": "Mereo BioPharma Group plc",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 36,
+      "accession": "0000950170-25-044864",
+      "filed": "20250326",
+      "issuer_id": "CIK:0000018498",
+      "company": "GENESCO INC",
+      "sic": "5661",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 37,
+      "accession": "0000950170-25-045057",
+      "filed": "20250326",
+      "issuer_id": "CIK:0001911321",
+      "company": "Kennedy Lewis Capital Co",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 38,
+      "accession": "0000950170-25-045186",
+      "filed": "20250326",
+      "issuer_id": "CIK:0001031235",
+      "company": "Global Self Storage, Inc.",
+      "sic": "6798",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 39,
+      "accession": "0000950170-25-045206",
+      "filed": "20250326",
+      "issuer_id": "CIK:0001965934",
+      "company": "Overland Advantage",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 40,
+      "accession": "0000950170-25-045211",
+      "filed": "20250326",
+      "issuer_id": "CIK:0001099160",
+      "company": "BEASLEY BROADCAST GROUP INC",
+      "sic": "4832",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 41,
+      "accession": "0000950170-25-045214",
+      "filed": "20250326",
+      "issuer_id": "CIK:0001407973",
+      "company": "Sonendo, Inc.",
+      "sic": "3843",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 42,
+      "accession": "0000950170-25-045242",
+      "filed": "20250326",
+      "issuer_id": "CIK:0000728387",
+      "company": "Perspective Therapeutics, Inc.",
+      "sic": "3841",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 43,
+      "accession": "0000950170-25-045262",
+      "filed": "20250326",
+      "issuer_id": "CIK:0001787400",
+      "company": "Nkarta, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 44,
+      "accession": "0000950170-25-045444",
+      "filed": "20250326",
+      "issuer_id": "CIK:0001914605",
+      "company": "ECB Bancorp, Inc. /MD/",
+      "sic": "6036",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 45,
+      "accession": "0000950170-25-045464",
+      "filed": "20250326",
+      "issuer_id": "CIK:0001876255",
+      "company": "AB Commercial Real Estate Private Debt Fund, LLC",
+      "sic": "6798",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 24,
+      "accession": "0000950170-25-044099",
+      "filed": "20250325",
+      "issuer_id": "CIK:0001488039",
+      "company": "ATOSSA THERAPEUTICS, INC.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 25,
+      "accession": "0000950170-25-044350",
+      "filed": "20250325",
+      "issuer_id": "CIK:0001768446",
+      "company": "Climb Bio, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 26,
+      "accession": "0000950170-25-044366",
+      "filed": "20250325",
+      "issuer_id": "CIK:0001880438",
+      "company": "AN2 Therapeutics, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 27,
+      "accession": "0000950170-25-044398",
+      "filed": "20250325",
+      "issuer_id": "CIK:0000034956",
+      "company": "TENAX THERAPEUTICS, INC.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 28,
+      "accession": "0000950170-25-044438",
+      "filed": "20250325",
+      "issuer_id": "CIK:0001851961",
+      "company": "GCT Semiconductor Holding, Inc.",
+      "sic": "3674",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 29,
+      "accession": "0000950170-25-044443",
+      "filed": "20250325",
+      "issuer_id": "CIK:0001959568",
+      "company": "Senior Credit Investments, LLC",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 30,
+      "accession": "0000950170-25-044452",
+      "filed": "20250325",
+      "issuer_id": "CIK:0001959604",
+      "company": "Jefferies Credit Partners BDC Inc.",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 31,
+      "accession": "0000950170-25-044487",
+      "filed": "20250325",
+      "issuer_id": "CIK:0001469443",
+      "company": "Arcadia Biosciences, Inc.",
+      "sic": "1311",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 32,
+      "accession": "0000950170-25-044516",
+      "filed": "20250325",
+      "issuer_id": "CIK:0001674632",
+      "company": "Beta Bionics, Inc.",
+      "sic": "3841",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 13,
+      "accession": "0000950170-25-043370",
+      "filed": "20250324",
+      "issuer_id": "CIK:0000013156",
+      "company": "Galaxy Gaming, Inc.",
+      "sic": "7900",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 14,
+      "accession": "0000950170-25-043486",
+      "filed": "20250324",
+      "issuer_id": "CIK:0001907108",
+      "company": "Lexeo Therapeutics, Inc.",
+      "sic": "2836",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 15,
+      "accession": "0000950170-25-043837",
+      "filed": "20250324",
+      "issuer_id": "CIK:0001817241",
+      "company": "Artiva Biotherapeutics, Inc.",
+      "sic": "2836",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 16,
+      "accession": "0000950170-25-043852",
+      "filed": "20250324",
+      "issuer_id": "CIK:0001642380",
+      "company": "Oncocyte Corp",
+      "sic": "2835",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 17,
+      "accession": "0000950170-25-043857",
+      "filed": "20250324",
+      "issuer_id": "CIK:0001633858",
+      "company": "Audax Credit BDC Inc.",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 18,
+      "accession": "0000950170-25-043859",
+      "filed": "20250324",
+      "issuer_id": "CIK:0001357459",
+      "company": "PALISADE BIO, INC.",
+      "sic": "2836",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 19,
+      "accession": "0000950170-25-043873",
+      "filed": "20250324",
+      "issuer_id": "CIK:0001641281",
+      "company": "Bolt Biotherapeutics, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 20,
+      "accession": "0000950170-25-043874",
+      "filed": "20250324",
+      "issuer_id": "CIK:0001643154",
+      "company": "iANTHUS CAPITAL HOLDINGS, INC.",
+      "sic": "0100",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 21,
+      "accession": "0000950170-25-043923",
+      "filed": "20250324",
+      "issuer_id": "CIK:0001901799",
+      "company": "Bitcoin Depot Inc.",
+      "sic": "6199",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 22,
+      "accession": "0000950170-25-043925",
+      "filed": "20250324",
+      "issuer_id": "CIK:0001374690",
+      "company": "Larimar Therapeutics, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 23,
+      "accession": "0000950170-25-043943",
+      "filed": "20250324",
+      "issuer_id": "CIK:0001501796",
+      "company": "Aura Biosciences, Inc.",
+      "sic": "2836",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 0,
+      "accession": "0000950170-25-043090",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001787001",
+      "company": "CF 2019-CF2 Mortgage Trust",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1,
+      "accession": "0000950170-25-043101",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001771200",
+      "company": "CF 2019-CF1 Mortgage Trust",
+      "sic": "6189",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 2,
+      "accession": "0000950170-25-043115",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001698538",
+      "company": "Strategic Student & Senior Housing Trust, Inc.",
+      "sic": "6798",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 3,
+      "accession": "0000950170-25-043128",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001711929",
+      "company": "Starwood Real Estate Income Trust, Inc.",
+      "sic": "6798",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 4,
+      "accession": "0000950170-25-043190",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001878313",
+      "company": "MAIA Biotechnology, Inc.",
+      "sic": "2834",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 5,
+      "accession": "0000950170-25-043195",
+      "filed": "20250321",
+      "issuer_id": "CIK:0000895447",
+      "company": "SHOE CARNIVAL INC",
+      "sic": "5661",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 6,
+      "accession": "0000950170-25-043210",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001873529",
+      "company": "KinderCare Learning Companies, Inc.",
+      "sic": "8351",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 7,
+      "accession": "0000950170-25-043234",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001787740",
+      "company": "Tivic Health Systems, Inc.",
+      "sic": "3845",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 8,
+      "accession": "0000950170-25-043249",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001823406",
+      "company": "Affinity Bancshares, Inc.",
+      "sic": "6036",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 9,
+      "accession": "0000950170-25-043295",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001784700",
+      "company": "Varagon Capital Corp",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 10,
+      "accession": "0000950170-25-043325",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001052354",
+      "company": "MAN AHL DIVERSIFIED I LP",
+      "sic": "6221",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 11,
+      "accession": "0000950170-25-043326",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001936224",
+      "company": "SURF AIR MOBILITY INC.",
+      "sic": "4522",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 12,
+      "accession": "0000950170-25-043328",
+      "filed": "20250321",
+      "issuer_id": "CIK:0001882850",
+      "company": "Apollo Realty Income Solutions, Inc.",
+      "sic": "6798",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 972,
+      "accession": "0001057706-25-000002",
+      "filed": "20250228",
+      "issuer_id": "CIK:0001057706",
+      "company": "FIRST BANCORP /PR/",
+      "sic": "6022",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1133,
+      "accession": "0001072613-25-000187",
+      "filed": "20250228",
+      "issuer_id": "CIK:0001065078",
+      "company": "NETWORK-1 TECHNOLOGIES, INC.",
+      "sic": "6794",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1067,
+      "accession": "0001058623-25-000031",
+      "filed": "20250227",
+      "issuer_id": "CIK:0001058623",
+      "company": "CUMULUS MEDIA INC",
+      "sic": "4832",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1263,
+      "accession": "0001075415-25-000012",
+      "filed": "20250225",
+      "issuer_id": "CIK:0001075415",
+      "company": "DIVERSIFIED HEALTHCARE TRUST",
+      "sic": "6798",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 699,
+      "accession": "0001142750-25-000011",
+      "filed": "20250221",
+      "issuer_id": "CIK:0001142750",
+      "company": "AMN HEALTHCARE SERVICES INC",
+      "sic": "7363",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1007,
+      "accession": "0001057877-25-000014",
+      "filed": "20250220",
+      "issuer_id": "CIK:0000000000",
+      "company": null,
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1277,
+      "accession": "0001075531-25-000010",
+      "filed": "20250220",
+      "issuer_id": "CIK:0001075531",
+      "company": "Booking Holdings Inc.",
+      "sic": "4700",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 805,
+      "accession": "0001077183-25-000028",
+      "filed": "20250218",
+      "issuer_id": "CIK:0001077183",
+      "company": "NEOGENOMICS INC",
+      "sic": "8734",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1050,
+      "accession": "0001058290-25-000017",
+      "filed": "20250212",
+      "issuer_id": "CIK:0001058290",
+      "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+      "sic": "7371",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 629,
+      "accession": "0001141391-25-000011",
+      "filed": "20250212",
+      "issuer_id": "CIK:0001141391",
+      "company": "Mastercard Inc",
+      "sic": "7389",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 823,
+      "accession": "0001077428-25-000036",
+      "filed": "20250211",
+      "issuer_id": "CIK:0001077428",
+      "company": "TEXAS CAPITAL BANCSHARES INC/TX",
+      "sic": "6022",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1020,
+      "accession": "0001058090-25-000014",
+      "filed": "20250205",
+      "issuer_id": "CIK:0001058090",
+      "company": "CHIPOTLE MEXICAN GRILL INC",
+      "sic": "5812",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 571,
+      "accession": "0001140859-24-000177",
+      "filed": "20241126",
+      "issuer_id": "CIK:0001140859",
+      "company": "Cencora, Inc.",
+      "sic": "5122",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 725,
+      "accession": "0001143513-24-000011",
+      "filed": "20241113",
+      "issuer_id": "CIK:0001143513",
+      "company": "GLADSTONE CAPITAL CORP",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 863,
+      "accession": "0001078207-24-000092",
+      "filed": "20240806",
+      "issuer_id": "CIK:0001078207",
+      "company": "BOWFLEX INC.",
+      "sic": "3949",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 1132,
+      "accession": "0001072613-24-000353",
+      "filed": "20240328",
+      "issuer_id": "CIK:0000887396",
+      "company": "EMPIRE PETROLEUM CORP",
+      "sic": "1311",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1254,
+      "accession": "0001074902-24-000060",
+      "filed": "20240315",
+      "issuer_id": "CIK:0001074902",
+      "company": "LCNB CORP",
+      "sic": "6021",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1131,
+      "accession": "0001072613-24-000334",
+      "filed": "20240308",
+      "issuer_id": "CIK:0001065078",
+      "company": "NETWORK-1 TECHNOLOGIES, INC.",
+      "sic": "6794",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 971,
+      "accession": "0001057706-24-000004",
+      "filed": "20240228",
+      "issuer_id": "CIK:0001057706",
+      "company": "FIRST BANCORP /PR/",
+      "sic": "6022",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1066,
+      "accession": "0001058623-24-000025",
+      "filed": "20240227",
+      "issuer_id": "CIK:0001058623",
+      "company": "CUMULUS MEDIA INC",
+      "sic": "4832",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1262,
+      "accession": "0001075415-24-000007",
+      "filed": "20240226",
+      "issuer_id": "CIK:0001075415",
+      "company": "DIVERSIFIED HEALTHCARE TRUST",
+      "sic": "6798",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1276,
+      "accession": "0001075531-24-000014",
+      "filed": "20240222",
+      "issuer_id": "CIK:0001075531",
+      "company": "Booking Holdings Inc.",
+      "sic": "4700",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 698,
+      "accession": "0001142750-24-000016",
+      "filed": "20240222",
+      "issuer_id": "CIK:0001142750",
+      "company": "AMN HEALTHCARE SERVICES INC",
+      "sic": "7363",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 804,
+      "accession": "0001077183-24-000011",
+      "filed": "20240220",
+      "issuer_id": "CIK:0001077183",
+      "company": "NEOGENOMICS INC",
+      "sic": "8734",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1006,
+      "accession": "0001057877-24-000005",
+      "filed": "20240215",
+      "issuer_id": "CIK:0000000000",
+      "company": null,
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1049,
+      "accession": "0001058290-24-000017",
+      "filed": "20240214",
+      "issuer_id": "CIK:0001058290",
+      "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+      "sic": "7371",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 822,
+      "accession": "0001077428-24-000040",
+      "filed": "20240213",
+      "issuer_id": "CIK:0001077428",
+      "company": "TEXAS CAPITAL BANCSHARES INC/TX",
+      "sic": "6022",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 628,
+      "accession": "0001141391-24-000022",
+      "filed": "20240213",
+      "issuer_id": "CIK:0001141391",
+      "company": "Mastercard Inc",
+      "sic": "7389",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 570,
+      "accession": "0001140859-23-000197",
+      "filed": "20231121",
+      "issuer_id": "CIK:0001140859",
+      "company": "Cencora, Inc.",
+      "sic": "5122",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 724,
+      "accession": "0001143513-23-000013",
+      "filed": "20231113",
+      "issuer_id": "CIK:0001143513",
+      "company": "GLADSTONE CAPITAL CORP",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 862,
+      "accession": "0001078207-23-000055",
+      "filed": "20230601",
+      "issuer_id": "CIK:0001078207",
+      "company": "NAUTILUS, INC.",
+      "sic": "3949",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 1130,
+      "accession": "0001072613-23-000285",
+      "filed": "20230331",
+      "issuer_id": "CIK:0000887396",
+      "company": "EMPIRE PETROLEUM CORP",
+      "sic": "1311",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1129,
+      "accession": "0001072613-23-000275",
+      "filed": "20230330",
+      "issuer_id": "CIK:0001065078",
+      "company": "NETWORK-1 TECHNOLOGIES, INC.",
+      "sic": "6794",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1253,
+      "accession": "0001074902-23-000046",
+      "filed": "20230315",
+      "issuer_id": "CIK:0001074902",
+      "company": "LCNB CORP",
+      "sic": "6021",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1261,
+      "accession": "0001075415-23-000008",
+      "filed": "20230301",
+      "issuer_id": "CIK:0001075415",
+      "company": "DIVERSIFIED HEALTHCARE TRUST",
+      "sic": "6798",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 970,
+      "accession": "0001057706-23-000002",
+      "filed": "20230228",
+      "issuer_id": "CIK:0001057706",
+      "company": "FIRST BANCORP /PR/",
+      "sic": "6022",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 803,
+      "accession": "0001077183-23-000023",
+      "filed": "20230224",
+      "issuer_id": "CIK:0001077183",
+      "company": "NEOGENOMICS INC",
+      "sic": "8734",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 844,
+      "accession": "0001077771-23-000012",
+      "filed": "20230224",
+      "issuer_id": "CIK:0001077771",
+      "company": "UMPQUA HOLDINGS CORP",
+      "sic": "6035",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1065,
+      "accession": "0001058623-23-000010",
+      "filed": "20230223",
+      "issuer_id": "CIK:0001058623",
+      "company": "CUMULUS MEDIA INC",
+      "sic": "4832",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1275,
+      "accession": "0001075531-23-000016",
+      "filed": "20230223",
+      "issuer_id": "CIK:0001075531",
+      "company": "Booking Holdings Inc.",
+      "sic": "4700",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 687,
+      "accession": "0001142596-23-000013",
+      "filed": "20230222",
+      "issuer_id": "CIK:0001142596",
+      "company": "NUVASIVE INC",
+      "sic": "3841",
+      "symbol": "NUVA",
+      "source_sha256": "1c883c8ae61f050c6a0c11b2d201ae58374b94aa5952d48be2ae17870aec1e1c",
+      "disposition": "selected"
+    },
+    {
+      "row": 697,
+      "accession": "0001142750-23-000006",
+      "filed": "20230222",
+      "issuer_id": "CIK:0001142750",
+      "company": "AMN HEALTHCARE SERVICES INC",
+      "sic": "7363",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1005,
+      "accession": "0001057877-23-000007",
+      "filed": "20230216",
+      "issuer_id": "CIK:0000000000",
+      "company": null,
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1048,
+      "accession": "0001058290-23-000027",
+      "filed": "20230215",
+      "issuer_id": "CIK:0001058290",
+      "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+      "sic": "7371",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 627,
+      "accession": "0001141391-23-000020",
+      "filed": "20230214",
+      "issuer_id": "CIK:0001141391",
+      "company": "Mastercard Inc",
+      "sic": "7389",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1019,
+      "accession": "0001058090-23-000010",
+      "filed": "20230209",
+      "issuer_id": "CIK:0001058090",
+      "company": "CHIPOTLE MEXICAN GRILL INC",
+      "sic": "5812",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 821,
+      "accession": "0001077428-23-000014",
+      "filed": "20230209",
+      "issuer_id": "CIK:0001077428",
+      "company": "TEXAS CAPITAL BANCSHARES INC/TX",
+      "sic": "6022",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 569,
+      "accession": "0001140859-22-000098",
+      "filed": "20221122",
+      "issuer_id": "CIK:0001140859",
+      "company": "AMERISOURCEBERGEN CORP",
+      "sic": "5122",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 723,
+      "accession": "0001143513-22-000017",
+      "filed": "20221114",
+      "issuer_id": "CIK:0001143513",
+      "company": "GLADSTONE CAPITAL CORP",
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 861,
+      "accession": "0001078207-22-000114",
+      "filed": "20220603",
+      "issuer_id": "CIK:0001078207",
+      "company": "NAUTILUS, INC.",
+      "sic": "3949",
+      "disposition": "other_filer_category"
+    },
+    {
+      "row": 1128,
+      "accession": "0001072613-22-000370",
+      "filed": "20220330",
+      "issuer_id": "CIK:0001065078",
+      "company": "NETWORK-1 TECHNOLOGIES, INC.",
+      "sic": "6794",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1252,
+      "accession": "0001074902-22-000061",
+      "filed": "20220310",
+      "issuer_id": "CIK:0001074902",
+      "company": "LCNB CORP",
+      "sic": "6021",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 969,
+      "accession": "0001057706-22-000005",
+      "filed": "20220301",
+      "issuer_id": "CIK:0001057706",
+      "company": "FIRST BANCORP /PR/",
+      "sic": "6022",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 802,
+      "accession": "0001077183-22-000017",
+      "filed": "20220225",
+      "issuer_id": "CIK:0001077183",
+      "company": "NEOGENOMICS INC",
+      "sic": "8734",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 843,
+      "accession": "0001077771-22-000011",
+      "filed": "20220225",
+      "issuer_id": "CIK:0001077771",
+      "company": "UMPQUA HOLDINGS CORP",
+      "sic": "6035",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1260,
+      "accession": "0001075415-22-000007",
+      "filed": "20220224",
+      "issuer_id": "CIK:0001075415",
+      "company": "DIVERSIFIED HEALTHCARE TRUST",
+      "sic": "6798",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 696,
+      "accession": "0001142750-22-000010",
+      "filed": "20220224",
+      "issuer_id": "CIK:0001142750",
+      "company": "AMN HEALTHCARE SERVICES INC",
+      "sic": "7363",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1064,
+      "accession": "0001058623-22-000028",
+      "filed": "20220223",
+      "issuer_id": "CIK:0001058623",
+      "company": "CUMULUS MEDIA INC",
+      "sic": "4832",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1274,
+      "accession": "0001075531-22-000008",
+      "filed": "20220223",
+      "issuer_id": "CIK:0001075531",
+      "company": "Booking Holdings Inc.",
+      "sic": "4700",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1004,
+      "accession": "0001057877-22-000014",
+      "filed": "20220217",
+      "issuer_id": "CIK:0000000000",
+      "company": null,
+      "sic": null,
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1047,
+      "accession": "0001058290-22-000023",
+      "filed": "20220216",
+      "issuer_id": "CIK:0001058290",
+      "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+      "sic": "7371",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 1018,
+      "accession": "0001058090-22-000011",
+      "filed": "20220211",
+      "issuer_id": "CIK:0001058090",
+      "company": "CHIPOTLE MEXICAN GRILL INC",
+      "sic": "5812",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 626,
+      "accession": "0001141391-22-000023",
+      "filed": "20220211",
+      "issuer_id": "CIK:0001141391",
+      "company": "Mastercard Inc",
+      "sic": "7389",
+      "disposition": "outside_manufacturing"
+    },
+    {
+      "row": 820,
+      "accession": "0001077428-22-000012",
+      "filed": "20220209",
+      "issuer_id": "CIK:0001077428",
+      "company": "TEXAS CAPITAL BANCSHARES INC/TX",
+      "sic": "6022",
+      "disposition": "outside_manufacturing"
+    }
+  ]
+}

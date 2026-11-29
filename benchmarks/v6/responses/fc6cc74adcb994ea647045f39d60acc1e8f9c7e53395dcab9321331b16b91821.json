@@ -1,0 +1,11 @@
+{
+  "request_sha256": "fc6cc74adcb994ea647045f39d60acc1e8f9c7e53395dcab9321331b16b91821",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"in thousands\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Work Truck Attachments\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"For the year ended December 31,\\n2020 | 2021 | 2022\\nNet sales\",\n      \"raw_value\": \"382,296\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Work Truck Attachments | 252,838 | 325,707 | 382,296\",\n      \"physical_page\": 83,\n      \"section_id\": \"sec_segment_table_83\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"Work Truck Solutions\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"For the year ended December 31,\\n2020 | 2021 | 2022\\nNet sales\",\n      \"raw_value\": \"233,772\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"Work Truck Solutions | 227,316 | 215,746 | 233,772\",\n      \"physical_page\": 83,\n      \"section_id\": \"sec_segment_table_83\"\n    }\n  ]\n}",
+    "prompt_tokens": 1728,
+    "completion_tokens": 346,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "3278ccb9001099e3ff4a03df0fe0271eeabe7adf02729b083c9561f6a84b93f2"
+}

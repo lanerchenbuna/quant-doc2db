@@ -1,0 +1,2236 @@
+{
+  "relations": [
+    {
+      "relname": "bundle_lookup",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "dataset_snapshot",
+      "relkind": "r",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "dataset_snapshot_name_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "dataset_snapshot_pkey",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "fact_observation",
+      "relkind": "r",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "fact_observation_pkey",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "processing_attempt",
+      "relkind": "r",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "processing_attempt_pkey",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "processing_attempt_run_id_attempt_no_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "processing_run",
+      "relkind": "r",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "processing_run_pkey",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "processing_run_processing_fingerprint_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "processing_run_run_id_document_id_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "release_time_lookup",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "release_withdrawal",
+      "relkind": "r",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "release_withdrawal_pkey",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "snapshot_member",
+      "relkind": "r",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "snapshot_member_pkey",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "snapshot_member_snapshot_id_release_id_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "source_document",
+      "relkind": "r",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "source_document_document_id_issuer_id_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "source_document_issuer_id_public_available_at_publication_o_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "source_document_issuer_id_source_ref_bytes_sha256_metadata__key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "source_document_issuer_id_source_ref_source_revision_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "source_document_pkey",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "source_time_lookup",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "statement_bundle",
+      "relkind": "r",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "statement_bundle_bundle_id_bundle_hash_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "statement_bundle_bundle_id_document_id_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "statement_bundle_pkey",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "statement_bundle_run_id_as_of_date_scope_currency_candidate_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "statement_release",
+      "relkind": "r",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "statement_release_bundle_id_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "statement_release_pkey",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "statement_release_release_seq_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "statement_release_release_seq_seq",
+      "relkind": "S",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "validation_receipt",
+      "relkind": "r",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "validation_receipt_bundle_id_bundle_hash_ruleset_hash_valid_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "validation_receipt_pkey",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    },
+    {
+      "relname": "validation_receipt_receipt_id_bundle_id_key",
+      "relkind": "i",
+      "relpersistence": "p",
+      "relrowsecurity": false,
+      "relforcerowsecurity": false,
+      "reloptions": null
+    }
+  ],
+  "columns": [
+    {
+      "relname": "dataset_snapshot",
+      "attname": "snapshot_id",
+      "attnum": 1,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "dataset_snapshot",
+      "attname": "name",
+      "attnum": 2,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "dataset_snapshot",
+      "attname": "created_at",
+      "attnum": 3,
+      "type": "timestamp with time zone",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "clock_timestamp()"
+    },
+    {
+      "relname": "dataset_snapshot",
+      "attname": "frozen_at",
+      "attnum": 4,
+      "type": "timestamp with time zone",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "dataset_snapshot",
+      "attname": "manifest_hash",
+      "attnum": 5,
+      "type": "text",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "bundle_id",
+      "attnum": 1,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "document_id",
+      "attnum": 2,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "field_id",
+      "attnum": 3,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "value_status",
+      "attnum": 4,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "raw_numeric_text",
+      "attnum": 5,
+      "type": "text",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "raw_unit",
+      "attnum": 6,
+      "type": "text",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "display_decimals",
+      "attnum": 7,
+      "type": "smallint",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "rounding_mode",
+      "attnum": 8,
+      "type": "text",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "unit_scale",
+      "attnum": 9,
+      "type": "numeric(20,0)",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "normalized_value",
+      "attnum": 10,
+      "type": "numeric(68,20)",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "reported_quantum",
+      "attnum": 11,
+      "type": "numeric(68,20)",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "rounding_error_bound",
+      "attnum": 12,
+      "type": "numeric(68,20)",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "evidence",
+      "attnum": 13,
+      "type": "jsonb",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "fact_observation",
+      "attname": "missing_reason",
+      "attnum": 14,
+      "type": "text",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_attempt",
+      "attname": "attempt_id",
+      "attnum": 1,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_attempt",
+      "attname": "run_id",
+      "attnum": 2,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_attempt",
+      "attname": "attempt_no",
+      "attnum": 3,
+      "type": "integer",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_attempt",
+      "attname": "started_at",
+      "attnum": 4,
+      "type": "timestamp with time zone",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "clock_timestamp()"
+    },
+    {
+      "relname": "processing_attempt",
+      "attname": "finished_at",
+      "attnum": 5,
+      "type": "timestamp with time zone",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_attempt",
+      "attname": "outcome",
+      "attnum": 6,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_attempt",
+      "attname": "error_code",
+      "attnum": 7,
+      "type": "text",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_run",
+      "attname": "run_id",
+      "attnum": 1,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_run",
+      "attname": "document_id",
+      "attnum": 2,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_run",
+      "attname": "processing_fingerprint",
+      "attnum": 3,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_run",
+      "attname": "manifest",
+      "attnum": 4,
+      "type": "jsonb",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_run",
+      "attname": "state",
+      "attnum": 5,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "processing_run",
+      "attname": "started_at",
+      "attnum": 6,
+      "type": "timestamp with time zone",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "clock_timestamp()"
+    },
+    {
+      "relname": "processing_run",
+      "attname": "finished_at",
+      "attnum": 7,
+      "type": "timestamp with time zone",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "release_withdrawal",
+      "attname": "release_id",
+      "attnum": 1,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "release_withdrawal",
+      "attname": "withdrawn_at",
+      "attnum": 2,
+      "type": "timestamp with time zone",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "clock_timestamp()"
+    },
+    {
+      "relname": "release_withdrawal",
+      "attname": "reason",
+      "attnum": 3,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "release_withdrawal",
+      "attname": "actor_id",
+      "attnum": 4,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "snapshot_member",
+      "attname": "snapshot_id",
+      "attnum": 1,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "snapshot_member",
+      "attname": "document_id",
+      "attnum": 2,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "snapshot_member",
+      "attname": "issuer_id",
+      "attnum": 3,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "snapshot_member",
+      "attname": "as_of_date",
+      "attnum": 4,
+      "type": "date",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "snapshot_member",
+      "attname": "scope",
+      "attnum": 5,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "snapshot_member",
+      "attname": "currency",
+      "attnum": 6,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "snapshot_member",
+      "attname": "release_id",
+      "attnum": 7,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "document_id",
+      "attnum": 1,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "issuer_id",
+      "attnum": 2,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "source_ref",
+      "attnum": 3,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "source_revision",
+      "attnum": 4,
+      "type": "integer",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "supersedes_document_id",
+      "attnum": 5,
+      "type": "uuid",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "bytes_sha256",
+      "attnum": 6,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "metadata_sha256",
+      "attnum": 7,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "object_uri",
+      "attnum": 8,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "published_raw",
+      "attnum": 9,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "published_precision",
+      "attnum": 10,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "public_available_at",
+      "attnum": 11,
+      "type": "timestamp with time zone",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "received_at",
+      "attnum": 12,
+      "type": "timestamp with time zone",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "publication_order",
+      "attnum": 13,
+      "type": "integer",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "source_document",
+      "attname": "publication_order_evidence",
+      "attnum": 14,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "bundle_id",
+      "attnum": 1,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "run_id",
+      "attnum": 2,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "document_id",
+      "attnum": 3,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "issuer_id",
+      "attnum": 4,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "as_of_date",
+      "attnum": 5,
+      "type": "date",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "statement_type",
+      "attnum": 6,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "'balance_sheet'::text"
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "scope",
+      "attnum": 7,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "'consolidated'::text"
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "currency",
+      "attnum": 8,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "'CNY'::text"
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "period_kind",
+      "attnum": 9,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "'instant'::text"
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "industry_profile",
+      "attnum": 10,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "'non_financial'::text"
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "presentation",
+      "attnum": 11,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "'classified'::text"
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "equity_breakdown",
+      "attnum": 12,
+      "type": "text",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "column_label",
+      "attnum": 13,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "table_locator",
+      "attnum": 14,
+      "type": "jsonb",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "candidate_revision",
+      "attnum": 15,
+      "type": "integer",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "parent_bundle_id",
+      "attnum": 16,
+      "type": "uuid",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "bundle_hash",
+      "attnum": 17,
+      "type": "text",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_bundle",
+      "attname": "sealed_at",
+      "attnum": 18,
+      "type": "timestamp with time zone",
+      "attnotnull": false,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_release",
+      "attname": "release_id",
+      "attnum": 1,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_release",
+      "attname": "bundle_id",
+      "attnum": 2,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_release",
+      "attname": "receipt_id",
+      "attnum": 3,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "statement_release",
+      "attname": "available_at",
+      "attnum": 4,
+      "type": "timestamp with time zone",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "clock_timestamp()"
+    },
+    {
+      "relname": "statement_release",
+      "attname": "release_seq",
+      "attnum": 5,
+      "type": "bigint",
+      "attnotnull": true,
+      "attidentity": "a",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "validation_receipt",
+      "attname": "receipt_id",
+      "attnum": 1,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "validation_receipt",
+      "attname": "bundle_id",
+      "attnum": 2,
+      "type": "uuid",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "validation_receipt",
+      "attname": "bundle_hash",
+      "attnum": 3,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "validation_receipt",
+      "attname": "ruleset_hash",
+      "attnum": 4,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "validation_receipt",
+      "attname": "validator_version",
+      "attnum": 5,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "validation_receipt",
+      "attname": "overall_status",
+      "attnum": 6,
+      "type": "text",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "validation_receipt",
+      "attname": "hard_fail_count",
+      "attnum": 7,
+      "type": "integer",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "validation_receipt",
+      "attname": "unknown_count",
+      "attnum": 8,
+      "type": "integer",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "validation_receipt",
+      "attname": "evidence_verified",
+      "attnum": 9,
+      "type": "boolean",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "validation_receipt",
+      "attname": "report",
+      "attnum": 10,
+      "type": "jsonb",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": null
+    },
+    {
+      "relname": "validation_receipt",
+      "attname": "created_at",
+      "attnum": 11,
+      "type": "timestamp with time zone",
+      "attnotnull": true,
+      "attidentity": "",
+      "attgenerated": "",
+      "default_expr": "clock_timestamp()"
+    }
+  ],
+  "constraints": [
+    {
+      "relname": "dataset_snapshot",
+      "conname": "dataset_snapshot_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK (((frozen_at IS NULL) = (manifest_hash IS NULL)))"
+    },
+    {
+      "relname": "dataset_snapshot",
+      "conname": "dataset_snapshot_manifest_hash_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((manifest_hash ~ '^[0-9a-f]{64}$'::text))"
+    },
+    {
+      "relname": "dataset_snapshot",
+      "conname": "dataset_snapshot_name_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (name)"
+    },
+    {
+      "relname": "dataset_snapshot",
+      "conname": "dataset_snapshot_pkey",
+      "contype": "p",
+      "convalidated": true,
+      "definition": "PRIMARY KEY (snapshot_id)"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_bundle_id_document_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (bundle_id, document_id) REFERENCES statement_bundle(bundle_id, document_id)"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((((value_status = 'observed'::text) AND (normalized_value IS NOT NULL) AND (raw_numeric_text IS NOT NULL) AND (raw_unit IS NOT NULL) AND (unit_scale IS NOT NULL) AND (display_decimals IS NOT NULL) AND (rounding_mode IS NOT NULL) AND (reported_quantum IS NOT NULL) AND (rounding_error_bound IS NOT NULL) AND (evidence ?& ARRAY['value_cells'::text, 'row_label_cells'::text, 'column_header_cells'::text, 'unit_cells'::text, 'scope_cells'::text])) OR ((value_status <> 'observed'::text) AND (normalized_value IS NULL) AND (missing_reason IS NOT NULL))))"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_display_decimals_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK (((display_decimals >= 0) AND (display_decimals <= 12)))"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_evidence_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((jsonb_typeof(evidence) = 'object'::text))"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_field_id_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((field_id = ANY (ARRAY['total_assets'::text, 'total_liabilities'::text, 'total_equity'::text, 'current_liabilities'::text, 'non_current_liabilities'::text, 'current_assets'::text, 'non_current_assets'::text, 'equity_attr_parent'::text, 'minority_interest'::text])))"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_normalized_value_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK (((normalized_value IS NULL) OR (normalized_value <> 'NaN'::numeric)))"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_pkey",
+      "contype": "p",
+      "convalidated": true,
+      "definition": "PRIMARY KEY (bundle_id, field_id)"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_reported_quantum_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((reported_quantum > (0)::numeric))"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_reported_quantum_check1",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK (((reported_quantum IS NULL) OR (reported_quantum <> 'NaN'::numeric)))"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_rounding_error_bound_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((rounding_error_bound >= (0)::numeric))"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_rounding_error_bound_check1",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK (((rounding_error_bound IS NULL) OR (rounding_error_bound <> 'NaN'::numeric)))"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_rounding_mode_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((rounding_mode = ANY (ARRAY['nearest'::text, 'truncated'::text, 'unspecified'::text, 'exact'::text])))"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_unit_scale_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((unit_scale = ANY (ARRAY[(1)::numeric, (1000)::numeric, (10000)::numeric, (1000000)::numeric, (100000000)::numeric])))"
+    },
+    {
+      "relname": "fact_observation",
+      "conname": "fact_observation_value_status_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((value_status = ANY (ARRAY['observed'::text, 'not_reported'::text, 'not_applicable'::text, 'unreadable'::text, 'conflicting'::text])))"
+    },
+    {
+      "relname": "processing_attempt",
+      "conname": "processing_attempt_attempt_no_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((attempt_no > 0))"
+    },
+    {
+      "relname": "processing_attempt",
+      "conname": "processing_attempt_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((finished_at >= started_at))"
+    },
+    {
+      "relname": "processing_attempt",
+      "conname": "processing_attempt_outcome_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((outcome = ANY (ARRAY['SUCCEEDED'::text, 'FAILED'::text, 'CANCELLED'::text])))"
+    },
+    {
+      "relname": "processing_attempt",
+      "conname": "processing_attempt_pkey",
+      "contype": "p",
+      "convalidated": true,
+      "definition": "PRIMARY KEY (attempt_id)"
+    },
+    {
+      "relname": "processing_attempt",
+      "conname": "processing_attempt_run_id_attempt_no_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (run_id, attempt_no)"
+    },
+    {
+      "relname": "processing_attempt",
+      "conname": "processing_attempt_run_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (run_id) REFERENCES processing_run(run_id)"
+    },
+    {
+      "relname": "processing_run",
+      "conname": "processing_run_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((((state = 'RUNNING'::text) AND (finished_at IS NULL)) OR ((state = ANY (ARRAY['SUCCEEDED'::text, 'FAILED'::text])) AND (finished_at IS NOT NULL) AND (finished_at >= started_at))))"
+    },
+    {
+      "relname": "processing_run",
+      "conname": "processing_run_document_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (document_id) REFERENCES source_document(document_id)"
+    },
+    {
+      "relname": "processing_run",
+      "conname": "processing_run_manifest_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((jsonb_typeof(manifest) = 'object'::text))"
+    },
+    {
+      "relname": "processing_run",
+      "conname": "processing_run_pkey",
+      "contype": "p",
+      "convalidated": true,
+      "definition": "PRIMARY KEY (run_id)"
+    },
+    {
+      "relname": "processing_run",
+      "conname": "processing_run_processing_fingerprint_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((processing_fingerprint ~ '^[0-9a-f]{64}$'::text))"
+    },
+    {
+      "relname": "processing_run",
+      "conname": "processing_run_processing_fingerprint_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (processing_fingerprint)"
+    },
+    {
+      "relname": "processing_run",
+      "conname": "processing_run_run_id_document_id_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (run_id, document_id)"
+    },
+    {
+      "relname": "processing_run",
+      "conname": "processing_run_state_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((state = ANY (ARRAY['RUNNING'::text, 'SUCCEEDED'::text, 'FAILED'::text])))"
+    },
+    {
+      "relname": "release_withdrawal",
+      "conname": "release_withdrawal_pkey",
+      "contype": "p",
+      "convalidated": true,
+      "definition": "PRIMARY KEY (release_id)"
+    },
+    {
+      "relname": "release_withdrawal",
+      "conname": "release_withdrawal_release_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (release_id) REFERENCES statement_release(release_id)"
+    },
+    {
+      "relname": "snapshot_member",
+      "conname": "snapshot_member_currency_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((currency = 'CNY'::text))"
+    },
+    {
+      "relname": "snapshot_member",
+      "conname": "snapshot_member_pkey",
+      "contype": "p",
+      "convalidated": true,
+      "definition": "PRIMARY KEY (snapshot_id, document_id, issuer_id, as_of_date, scope, currency)"
+    },
+    {
+      "relname": "snapshot_member",
+      "conname": "snapshot_member_release_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (release_id) REFERENCES statement_release(release_id)"
+    },
+    {
+      "relname": "snapshot_member",
+      "conname": "snapshot_member_scope_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((scope = 'consolidated'::text))"
+    },
+    {
+      "relname": "snapshot_member",
+      "conname": "snapshot_member_snapshot_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (snapshot_id) REFERENCES dataset_snapshot(snapshot_id)"
+    },
+    {
+      "relname": "snapshot_member",
+      "conname": "snapshot_member_snapshot_id_release_id_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (snapshot_id, release_id)"
+    },
+    {
+      "relname": "source_document",
+      "conname": "source_document_bytes_sha256_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((bytes_sha256 ~ '^[0-9a-f]{64}$'::text))"
+    },
+    {
+      "relname": "source_document",
+      "conname": "source_document_document_id_issuer_id_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (document_id, issuer_id)"
+    },
+    {
+      "relname": "source_document",
+      "conname": "source_document_issuer_id_public_available_at_publication_o_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (issuer_id, public_available_at, publication_order)"
+    },
+    {
+      "relname": "source_document",
+      "conname": "source_document_issuer_id_source_ref_bytes_sha256_metadata__key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (issuer_id, source_ref, bytes_sha256, metadata_sha256)"
+    },
+    {
+      "relname": "source_document",
+      "conname": "source_document_issuer_id_source_ref_source_revision_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (issuer_id, source_ref, source_revision)"
+    },
+    {
+      "relname": "source_document",
+      "conname": "source_document_metadata_sha256_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((metadata_sha256 ~ '^[0-9a-f]{64}$'::text))"
+    },
+    {
+      "relname": "source_document",
+      "conname": "source_document_pkey",
+      "contype": "p",
+      "convalidated": true,
+      "definition": "PRIMARY KEY (document_id)"
+    },
+    {
+      "relname": "source_document",
+      "conname": "source_document_publication_order_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((publication_order > 0))"
+    },
+    {
+      "relname": "source_document",
+      "conname": "source_document_published_precision_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((published_precision = ANY (ARRAY['timestamp'::text, 'date'::text])))"
+    },
+    {
+      "relname": "source_document",
+      "conname": "source_document_source_revision_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((source_revision > 0))"
+    },
+    {
+      "relname": "source_document",
+      "conname": "source_document_supersedes_document_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (supersedes_document_id) REFERENCES source_document(document_id)"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_bundle_hash_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((bundle_hash ~ '^[0-9a-f]{64}$'::text))"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_bundle_id_bundle_hash_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (bundle_id, bundle_hash)"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_bundle_id_document_id_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (bundle_id, document_id)"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_candidate_revision_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((candidate_revision > 0))"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK (((bundle_hash IS NULL) = (sealed_at IS NULL)))"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_currency_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((currency = 'CNY'::text))"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_document_id_issuer_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (document_id, issuer_id) REFERENCES source_document(document_id, issuer_id)"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_equity_breakdown_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((equity_breakdown = ANY (ARRAY['present'::text, 'absent'::text])))"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_industry_profile_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((industry_profile = 'non_financial'::text))"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_parent_bundle_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (parent_bundle_id) REFERENCES statement_bundle(bundle_id)"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_period_kind_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((period_kind = 'instant'::text))"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_pkey",
+      "contype": "p",
+      "convalidated": true,
+      "definition": "PRIMARY KEY (bundle_id)"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_presentation_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((presentation = 'classified'::text))"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_run_id_as_of_date_scope_currency_candidate_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (run_id, as_of_date, scope, currency, candidate_revision)"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_run_id_document_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (run_id, document_id) REFERENCES processing_run(run_id, document_id)"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_scope_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((scope = 'consolidated'::text))"
+    },
+    {
+      "relname": "statement_bundle",
+      "conname": "statement_bundle_statement_type_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((statement_type = 'balance_sheet'::text))"
+    },
+    {
+      "relname": "statement_release",
+      "conname": "statement_release_bundle_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (bundle_id) REFERENCES statement_bundle(bundle_id)"
+    },
+    {
+      "relname": "statement_release",
+      "conname": "statement_release_bundle_id_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (bundle_id)"
+    },
+    {
+      "relname": "statement_release",
+      "conname": "statement_release_pkey",
+      "contype": "p",
+      "convalidated": true,
+      "definition": "PRIMARY KEY (release_id)"
+    },
+    {
+      "relname": "statement_release",
+      "conname": "statement_release_receipt_id_bundle_id_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (receipt_id, bundle_id) REFERENCES validation_receipt(receipt_id, bundle_id)"
+    },
+    {
+      "relname": "statement_release",
+      "conname": "statement_release_release_seq_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (release_seq)"
+    },
+    {
+      "relname": "validation_receipt",
+      "conname": "validation_receipt_bundle_id_bundle_hash_fkey",
+      "contype": "f",
+      "convalidated": true,
+      "definition": "FOREIGN KEY (bundle_id, bundle_hash) REFERENCES statement_bundle(bundle_id, bundle_hash)"
+    },
+    {
+      "relname": "validation_receipt",
+      "conname": "validation_receipt_bundle_id_bundle_hash_ruleset_hash_valid_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (bundle_id, bundle_hash, ruleset_hash, validator_version)"
+    },
+    {
+      "relname": "validation_receipt",
+      "conname": "validation_receipt_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK (((overall_status <> 'PASS'::text) OR ((hard_fail_count = 0) AND (unknown_count = 0) AND evidence_verified)))"
+    },
+    {
+      "relname": "validation_receipt",
+      "conname": "validation_receipt_hard_fail_count_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((hard_fail_count >= 0))"
+    },
+    {
+      "relname": "validation_receipt",
+      "conname": "validation_receipt_overall_status_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((overall_status = ANY (ARRAY['PASS'::text, 'NEEDS_REVIEW'::text, 'QUARANTINED'::text])))"
+    },
+    {
+      "relname": "validation_receipt",
+      "conname": "validation_receipt_pkey",
+      "contype": "p",
+      "convalidated": true,
+      "definition": "PRIMARY KEY (receipt_id)"
+    },
+    {
+      "relname": "validation_receipt",
+      "conname": "validation_receipt_receipt_id_bundle_id_key",
+      "contype": "u",
+      "convalidated": true,
+      "definition": "UNIQUE (receipt_id, bundle_id)"
+    },
+    {
+      "relname": "validation_receipt",
+      "conname": "validation_receipt_report_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((jsonb_typeof(report) = 'object'::text))"
+    },
+    {
+      "relname": "validation_receipt",
+      "conname": "validation_receipt_ruleset_hash_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((ruleset_hash ~ '^[0-9a-f]{64}$'::text))"
+    },
+    {
+      "relname": "validation_receipt",
+      "conname": "validation_receipt_unknown_count_check",
+      "contype": "c",
+      "convalidated": true,
+      "definition": "CHECK ((unknown_count >= 0))"
+    }
+  ],
+  "indexes": [
+    {
+      "relname": "bundle_lookup",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE INDEX bundle_lookup ON quant_doc2db.statement_bundle USING btree (issuer_id, as_of_date, scope, currency)"
+    },
+    {
+      "relname": "dataset_snapshot_name_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX dataset_snapshot_name_key ON quant_doc2db.dataset_snapshot USING btree (name)"
+    },
+    {
+      "relname": "dataset_snapshot_pkey",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX dataset_snapshot_pkey ON quant_doc2db.dataset_snapshot USING btree (snapshot_id)"
+    },
+    {
+      "relname": "fact_observation_pkey",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX fact_observation_pkey ON quant_doc2db.fact_observation USING btree (bundle_id, field_id)"
+    },
+    {
+      "relname": "processing_attempt_pkey",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX processing_attempt_pkey ON quant_doc2db.processing_attempt USING btree (attempt_id)"
+    },
+    {
+      "relname": "processing_attempt_run_id_attempt_no_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX processing_attempt_run_id_attempt_no_key ON quant_doc2db.processing_attempt USING btree (run_id, attempt_no)"
+    },
+    {
+      "relname": "processing_run_pkey",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX processing_run_pkey ON quant_doc2db.processing_run USING btree (run_id)"
+    },
+    {
+      "relname": "processing_run_processing_fingerprint_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX processing_run_processing_fingerprint_key ON quant_doc2db.processing_run USING btree (processing_fingerprint)"
+    },
+    {
+      "relname": "processing_run_run_id_document_id_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX processing_run_run_id_document_id_key ON quant_doc2db.processing_run USING btree (run_id, document_id)"
+    },
+    {
+      "relname": "release_time_lookup",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE INDEX release_time_lookup ON quant_doc2db.statement_release USING btree (available_at)"
+    },
+    {
+      "relname": "release_withdrawal_pkey",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX release_withdrawal_pkey ON quant_doc2db.release_withdrawal USING btree (release_id)"
+    },
+    {
+      "relname": "snapshot_member_pkey",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX snapshot_member_pkey ON quant_doc2db.snapshot_member USING btree (snapshot_id, document_id, issuer_id, as_of_date, scope, currency)"
+    },
+    {
+      "relname": "snapshot_member_snapshot_id_release_id_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX snapshot_member_snapshot_id_release_id_key ON quant_doc2db.snapshot_member USING btree (snapshot_id, release_id)"
+    },
+    {
+      "relname": "source_document_document_id_issuer_id_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX source_document_document_id_issuer_id_key ON quant_doc2db.source_document USING btree (document_id, issuer_id)"
+    },
+    {
+      "relname": "source_document_issuer_id_public_available_at_publication_o_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX source_document_issuer_id_public_available_at_publication_o_key ON quant_doc2db.source_document USING btree (issuer_id, public_available_at, publication_order)"
+    },
+    {
+      "relname": "source_document_issuer_id_source_ref_bytes_sha256_metadata__key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX source_document_issuer_id_source_ref_bytes_sha256_metadata__key ON quant_doc2db.source_document USING btree (issuer_id, source_ref, bytes_sha256, metadata_sha256)"
+    },
+    {
+      "relname": "source_document_issuer_id_source_ref_source_revision_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX source_document_issuer_id_source_ref_source_revision_key ON quant_doc2db.source_document USING btree (issuer_id, source_ref, source_revision)"
+    },
+    {
+      "relname": "source_document_pkey",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX source_document_pkey ON quant_doc2db.source_document USING btree (document_id)"
+    },
+    {
+      "relname": "source_time_lookup",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE INDEX source_time_lookup ON quant_doc2db.source_document USING btree (issuer_id, public_available_at, publication_order)"
+    },
+    {
+      "relname": "statement_bundle_bundle_id_bundle_hash_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX statement_bundle_bundle_id_bundle_hash_key ON quant_doc2db.statement_bundle USING btree (bundle_id, bundle_hash)"
+    },
+    {
+      "relname": "statement_bundle_bundle_id_document_id_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX statement_bundle_bundle_id_document_id_key ON quant_doc2db.statement_bundle USING btree (bundle_id, document_id)"
+    },
+    {
+      "relname": "statement_bundle_pkey",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX statement_bundle_pkey ON quant_doc2db.statement_bundle USING btree (bundle_id)"
+    },
+    {
+      "relname": "statement_bundle_run_id_as_of_date_scope_currency_candidate_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX statement_bundle_run_id_as_of_date_scope_currency_candidate_key ON quant_doc2db.statement_bundle USING btree (run_id, as_of_date, scope, currency, candidate_revision)"
+    },
+    {
+      "relname": "statement_release_bundle_id_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX statement_release_bundle_id_key ON quant_doc2db.statement_release USING btree (bundle_id)"
+    },
+    {
+      "relname": "statement_release_pkey",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX statement_release_pkey ON quant_doc2db.statement_release USING btree (release_id)"
+    },
+    {
+      "relname": "statement_release_release_seq_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX statement_release_release_seq_key ON quant_doc2db.statement_release USING btree (release_seq)"
+    },
+    {
+      "relname": "validation_receipt_bundle_id_bundle_hash_ruleset_hash_valid_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX validation_receipt_bundle_id_bundle_hash_ruleset_hash_valid_key ON quant_doc2db.validation_receipt USING btree (bundle_id, bundle_hash, ruleset_hash, validator_version)"
+    },
+    {
+      "relname": "validation_receipt_pkey",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX validation_receipt_pkey ON quant_doc2db.validation_receipt USING btree (receipt_id)"
+    },
+    {
+      "relname": "validation_receipt_receipt_id_bundle_id_key",
+      "indisvalid": true,
+      "indisready": true,
+      "definition": "CREATE UNIQUE INDEX validation_receipt_receipt_id_bundle_id_key ON quant_doc2db.validation_receipt USING btree (receipt_id, bundle_id)"
+    }
+  ],
+  "triggers": [
+    {
+      "relname": "dataset_snapshot",
+      "tgname": "snapshot_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER snapshot_guard BEFORE DELETE OR UPDATE ON quant_doc2db.dataset_snapshot FOR EACH ROW EXECUTE FUNCTION guard_snapshot()"
+    },
+    {
+      "relname": "fact_observation",
+      "tgname": "fact_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER fact_guard BEFORE INSERT OR DELETE OR UPDATE ON quant_doc2db.fact_observation FOR EACH ROW EXECUTE FUNCTION guard_observation()"
+    },
+    {
+      "relname": "processing_attempt",
+      "tgname": "immutable_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER immutable_guard BEFORE DELETE OR UPDATE ON quant_doc2db.processing_attempt FOR EACH ROW EXECUTE FUNCTION deny_mutation()"
+    },
+    {
+      "relname": "processing_run",
+      "tgname": "run_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER run_guard BEFORE DELETE OR UPDATE ON quant_doc2db.processing_run FOR EACH ROW EXECUTE FUNCTION guard_run()"
+    },
+    {
+      "relname": "release_withdrawal",
+      "tgname": "immutable_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER immutable_guard BEFORE DELETE OR UPDATE ON quant_doc2db.release_withdrawal FOR EACH ROW EXECUTE FUNCTION deny_mutation()"
+    },
+    {
+      "relname": "release_withdrawal",
+      "tgname": "withdrawal_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER withdrawal_guard BEFORE INSERT ON quant_doc2db.release_withdrawal FOR EACH ROW EXECUTE FUNCTION guard_withdrawal()"
+    },
+    {
+      "relname": "snapshot_member",
+      "tgname": "snapshot_member_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER snapshot_member_guard BEFORE INSERT OR DELETE OR UPDATE ON quant_doc2db.snapshot_member FOR EACH ROW EXECUTE FUNCTION guard_snapshot_member()"
+    },
+    {
+      "relname": "source_document",
+      "tgname": "immutable_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER immutable_guard BEFORE DELETE OR UPDATE ON quant_doc2db.source_document FOR EACH ROW EXECUTE FUNCTION deny_mutation()"
+    },
+    {
+      "relname": "statement_bundle",
+      "tgname": "bundle_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER bundle_guard BEFORE DELETE OR UPDATE ON quant_doc2db.statement_bundle FOR EACH ROW EXECUTE FUNCTION guard_bundle()"
+    },
+    {
+      "relname": "statement_release",
+      "tgname": "immutable_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER immutable_guard BEFORE DELETE OR UPDATE ON quant_doc2db.statement_release FOR EACH ROW EXECUTE FUNCTION deny_mutation()"
+    },
+    {
+      "relname": "statement_release",
+      "tgname": "release_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER release_guard BEFORE INSERT ON quant_doc2db.statement_release FOR EACH ROW EXECUTE FUNCTION guard_release()"
+    },
+    {
+      "relname": "validation_receipt",
+      "tgname": "immutable_guard",
+      "tgenabled": "O",
+      "definition": "CREATE TRIGGER immutable_guard BEFORE DELETE OR UPDATE ON quant_doc2db.validation_receipt FOR EACH ROW EXECUTE FUNCTION deny_mutation()"
+    }
+  ],
+  "functions": [
+    {
+      "proname": "deny_mutation",
+      "args": "",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.deny_mutation()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\nBEGIN\n    RAISE EXCEPTION '% is append-only; create a new version/event', TG_TABLE_NAME;\nEND $function$\n"
+    },
+    {
+      "proname": "freeze_snapshot",
+      "args": "p_snapshot_id uuid",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.freeze_snapshot(p_snapshot_id uuid)\n RETURNS text\n LANGUAGE plpgsql\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\nDECLARE s dataset_snapshot; payload jsonb; h text;\nBEGIN\n    SELECT * INTO STRICT s FROM dataset_snapshot WHERE snapshot_id=p_snapshot_id FOR UPDATE;\n    IF s.frozen_at IS NOT NULL THEN RETURN s.manifest_hash; END IF;\n    -- 与 withdrawal 串行；冻结后发生的撤回不会改变已经冻结的 manifest。\n    PERFORM r.release_id FROM statement_release r JOIN snapshot_member m USING(release_id)\n      WHERE m.snapshot_id=p_snapshot_id ORDER BY r.release_id FOR SHARE OF r;\n    SELECT jsonb_agg(jsonb_build_object('release_id',m.release_id,'bundle_hash',b.bundle_hash)\n                     ORDER BY m.release_id) INTO payload\n      FROM snapshot_member m JOIN statement_release r USING(release_id)\n      JOIN statement_bundle b USING(bundle_id) WHERE m.snapshot_id=p_snapshot_id;\n    IF payload IS NULL THEN RAISE EXCEPTION 'cannot freeze an empty snapshot'; END IF;\n    IF EXISTS(SELECT 1 FROM snapshot_member m JOIN release_withdrawal w USING(release_id)\n              WHERE m.snapshot_id=p_snapshot_id) THEN\n        RAISE EXCEPTION 'snapshot contains withdrawn releases; remove them before freeze';\n    END IF;\n    h:=encode(digest(payload::text,'sha256'),'hex');\n    UPDATE dataset_snapshot SET frozen_at=clock_timestamp(),manifest_hash=h\n      WHERE snapshot_id=p_snapshot_id;\n    RETURN h;\nEND $function$\n"
+    },
+    {
+      "proname": "guard_bundle",
+      "args": "",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.guard_bundle()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\nBEGIN\n    IF TG_OP='DELETE' OR OLD.sealed_at IS NOT NULL THEN\n        RAISE EXCEPTION 'bundle context is immutable; create a new candidate';\n    END IF;\n    IF (to_jsonb(NEW)-'bundle_hash'-'sealed_at') IS DISTINCT FROM\n       (to_jsonb(OLD)-'bundle_hash'-'sealed_at') OR NEW.sealed_at IS NULL THEN\n        RAISE EXCEPTION 'only sealing an unsealed bundle is allowed';\n    END IF;\n    RETURN NEW;\nEND $function$\n"
+    },
+    {
+      "proname": "guard_observation",
+      "args": "",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.guard_observation()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\nDECLARE b statement_bundle; target uuid;\nBEGIN\n    target := CASE WHEN TG_OP='DELETE' THEN OLD.bundle_id ELSE NEW.bundle_id END;\n    IF TG_OP='UPDATE' AND (NEW.bundle_id,NEW.field_id,NEW.document_id) IS DISTINCT FROM\n                         (OLD.bundle_id,OLD.field_id,OLD.document_id) THEN\n        RAISE EXCEPTION 'observation identity is immutable';\n    END IF;\n    SELECT * INTO STRICT b FROM statement_bundle WHERE bundle_id=target FOR UPDATE;\n    IF b.sealed_at IS NOT NULL THEN RAISE EXCEPTION 'bundle already sealed'; END IF;\n    IF TG_OP='DELETE' THEN RETURN OLD; ELSE RETURN NEW; END IF;\nEND $function$\n"
+    },
+    {
+      "proname": "guard_release",
+      "args": "",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.guard_release()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\nDECLARE v validation_receipt; b statement_bundle; d source_document; r processing_run;\nBEGIN\n    SELECT * INTO STRICT b FROM statement_bundle WHERE bundle_id=NEW.bundle_id FOR UPDATE;\n    SELECT * INTO STRICT v FROM validation_receipt WHERE receipt_id=NEW.receipt_id;\n    SELECT * INTO STRICT d FROM source_document WHERE document_id=b.document_id;\n    SELECT * INTO STRICT r FROM processing_run WHERE run_id=b.run_id;\n    IF v.bundle_id<>b.bundle_id OR v.bundle_hash<>b.bundle_hash OR\n       v.overall_status<>'PASS' OR v.hard_fail_count<>0 OR v.unknown_count<>0 OR\n       NOT v.evidence_verified OR b.sealed_at IS NULL OR r.state<>'SUCCEEDED' THEN\n        RAISE EXCEPTION 'release requires a sealed bundle and matching PASS receipt from a succeeded run';\n    END IF;\n    IF (SELECT count(*) FROM fact_observation WHERE bundle_id=b.bundle_id AND\n        field_id IN ('total_assets','total_liabilities','total_equity') AND value_status='observed')<>3 THEN\n        RAISE EXCEPTION 'three required totals must be observed';\n    END IF;\n    NEW.available_at := clock_timestamp();\n    IF d.public_available_at>NEW.available_at OR d.received_at>NEW.available_at OR\n       r.finished_at>NEW.available_at OR v.created_at>NEW.available_at THEN\n        RAISE EXCEPTION 'cannot publish before source, receipt or run is available';\n    END IF;\n    RETURN NEW;\nEND $function$\n"
+    },
+    {
+      "proname": "guard_run",
+      "args": "",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.guard_run()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\nBEGIN\n    IF TG_OP='DELETE' OR NOT (\n       (OLD.state='RUNNING' AND NEW.state IN ('SUCCEEDED','FAILED')) OR\n       (OLD.state='FAILED' AND NEW.state='RUNNING')) OR\n       (to_jsonb(NEW)-'state'-'finished_at') IS DISTINCT FROM (to_jsonb(OLD)-'state'-'finished_at') THEN\n        RAISE EXCEPTION 'allowed: RUNNING to terminal, FAILED to RUNNING; log each completed attempt';\n    END IF;\n    RETURN NEW;\nEND $function$\n"
+    },
+    {
+      "proname": "guard_snapshot",
+      "args": "",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.guard_snapshot()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\nBEGIN\n    IF TG_OP='DELETE' OR OLD.frozen_at IS NOT NULL OR NEW.frozen_at IS NULL OR\n       (to_jsonb(NEW)-'frozen_at'-'manifest_hash') IS DISTINCT FROM\n       (to_jsonb(OLD)-'frozen_at'-'manifest_hash') THEN\n        RAISE EXCEPTION 'snapshot immutable except first freeze';\n    END IF;\n    RETURN NEW;\nEND $function$\n"
+    },
+    {
+      "proname": "guard_snapshot_member",
+      "args": "",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.guard_snapshot_member()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\nDECLARE s dataset_snapshot; b statement_bundle; target uuid;\nBEGIN\n    target := CASE WHEN TG_OP='DELETE' THEN OLD.snapshot_id ELSE NEW.snapshot_id END;\n    IF TG_OP='UPDATE' AND NEW.snapshot_id<>OLD.snapshot_id THEN\n        RAISE EXCEPTION 'cannot move snapshot members';\n    END IF;\n    SELECT * INTO STRICT s FROM dataset_snapshot WHERE snapshot_id=target FOR UPDATE;\n    IF s.frozen_at IS NOT NULL THEN RAISE EXCEPTION 'snapshot frozen'; END IF;\n    IF TG_OP='DELETE' THEN RETURN OLD; END IF;\n    SELECT sb.* INTO STRICT b FROM statement_bundle sb JOIN statement_release sr\n      ON sr.bundle_id=sb.bundle_id WHERE sr.release_id=NEW.release_id;\n    IF (NEW.document_id,NEW.issuer_id,NEW.as_of_date,NEW.scope,NEW.currency) IS DISTINCT FROM\n       (b.document_id,b.issuer_id,b.as_of_date,b.scope,b.currency) THEN\n        RAISE EXCEPTION 'snapshot member key differs from referenced release';\n    END IF;\n    IF EXISTS(SELECT 1 FROM release_withdrawal WHERE release_id=NEW.release_id) THEN\n        RAISE EXCEPTION 'cannot add a withdrawn release to a new snapshot';\n    END IF;\n    RETURN NEW;\nEND $function$\n"
+    },
+    {
+      "proname": "guard_withdrawal",
+      "args": "",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.guard_withdrawal()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\nBEGIN\n    PERFORM 1 FROM statement_release WHERE release_id=NEW.release_id FOR UPDATE;\n    NEW.withdrawn_at := clock_timestamp();\n    RETURN NEW;\nEND $function$\n"
+    },
+    {
+      "proname": "market_asof",
+      "args": "p_snapshot_id uuid, p_issuer_id text, p_as_of_date date, p_cutoff timestamp with time zone",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.market_asof(p_snapshot_id uuid, p_issuer_id text, p_as_of_date date, p_cutoff timestamp with time zone)\n RETURNS TABLE(snapshot_id uuid, issuer_id text, as_of_date date, scope text, currency text, field_id text, value_status text, normalized_value numeric, document_id uuid, bundle_id uuid, release_id uuid, public_available_at timestamp with time zone, available_at timestamp with time zone, evidence jsonb)\n LANGUAGE plpgsql\n STABLE\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\nBEGIN\n    IF NOT EXISTS (SELECT 1 FROM dataset_snapshot s\n                   WHERE s.snapshot_id=p_snapshot_id AND s.frozen_at IS NOT NULL) THEN\n        RAISE EXCEPTION 'market_asof requires an existing frozen snapshot';\n    END IF;\n    RETURN QUERY\n    WITH eligible AS (\n        SELECT b.*,r.release_id,r.available_at,r.release_seq,\n               d.public_available_at,d.publication_order,\n               row_number() OVER (\n                 PARTITION BY b.issuer_id,b.as_of_date,b.scope,b.currency\n                 ORDER BY d.public_available_at DESC,d.publication_order DESC,\n                          r.available_at DESC,r.release_seq DESC\n               ) AS choice\n        FROM snapshot_member m JOIN statement_release r ON r.release_id=m.release_id\n        JOIN statement_bundle b ON b.bundle_id=r.bundle_id\n        JOIN source_document d ON d.document_id=b.document_id\n        WHERE m.snapshot_id=p_snapshot_id AND b.issuer_id=p_issuer_id\n          AND b.as_of_date=p_as_of_date AND d.public_available_at<=p_cutoff\n        -- 故意不按 received_at/available_at 与历史 cutoff 比较：这是固定版本的市场公开信息重建。\n        -- 冻结后的 manifest 不受未来 withdrawal 改写；修错需新 snapshot_id。\n    )\n    SELECT p_snapshot_id,e.issuer_id,e.as_of_date,e.scope,e.currency,\n           f.field_id,f.value_status,f.normalized_value,\n           e.document_id,e.bundle_id,e.release_id,e.public_available_at,e.available_at,f.evidence\n    FROM eligible e JOIN fact_observation f ON f.bundle_id=e.bundle_id\n    WHERE e.choice=1 ORDER BY f.field_id;\nEND $function$\n"
+    },
+    {
+      "proname": "operational_asof",
+      "args": "p_issuer_id text, p_as_of_date date, p_cutoff timestamp with time zone",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.operational_asof(p_issuer_id text, p_as_of_date date, p_cutoff timestamp with time zone)\n RETURNS TABLE(issuer_id text, as_of_date date, scope text, currency text, field_id text, value_status text, normalized_value numeric, document_id uuid, bundle_id uuid, release_id uuid, public_available_at timestamp with time zone, available_at timestamp with time zone, evidence jsonb)\n LANGUAGE sql\n STABLE\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\n    WITH eligible AS (\n        SELECT b.*,r.release_id,r.available_at,r.release_seq,\n               d.public_available_at,d.publication_order,\n               row_number() OVER (\n                 PARTITION BY b.issuer_id,b.as_of_date,b.scope,b.currency\n                 ORDER BY d.public_available_at DESC,d.publication_order DESC,\n                          r.available_at DESC,r.release_seq DESC\n               ) AS choice\n        FROM statement_release r JOIN statement_bundle b USING(bundle_id)\n        JOIN source_document d USING(document_id)\n        WHERE b.issuer_id=p_issuer_id AND b.as_of_date=p_as_of_date\n          AND d.public_available_at<=p_cutoff AND r.available_at<=p_cutoff\n          AND NOT EXISTS (\n              SELECT 1 FROM release_withdrawal w\n              WHERE w.release_id=r.release_id AND w.withdrawn_at<=p_cutoff\n          )\n    )\n    SELECT e.issuer_id,e.as_of_date,e.scope,e.currency,\n           f.field_id,f.value_status,f.normalized_value,\n           e.document_id,e.bundle_id,e.release_id,e.public_available_at,e.available_at,f.evidence\n    FROM eligible e JOIN fact_observation f USING(bundle_id)\n    WHERE e.choice=1 ORDER BY f.field_id\n$function$\n"
+    },
+    {
+      "proname": "seal_bundle",
+      "args": "p_bundle_id uuid",
+      "definition": "CREATE OR REPLACE FUNCTION quant_doc2db.seal_bundle(p_bundle_id uuid)\n RETURNS text\n LANGUAGE plpgsql\n SET search_path TO 'quant_doc2db', 'public'\nAS $function$\nDECLARE b statement_bundle; payload jsonb; result_hash text; n integer;\nBEGIN\n    SELECT * INTO STRICT b FROM statement_bundle WHERE bundle_id=p_bundle_id FOR UPDATE;\n    IF b.sealed_at IS NOT NULL THEN RETURN b.bundle_hash; END IF;\n    SELECT count(*),jsonb_agg(to_jsonb(f) ORDER BY f.field_id) INTO n,payload\n      FROM fact_observation f WHERE f.bundle_id=p_bundle_id;\n    IF n<>9 THEN RAISE EXCEPTION 'bundle must contain 9 field states, got %',n; END IF;\n    result_hash := encode(digest(jsonb_build_object(\n        'context',to_jsonb(b)-'bundle_hash'-'sealed_at','facts',payload)::text,'sha256'),'hex');\n    UPDATE statement_bundle SET bundle_hash=result_hash,sealed_at=clock_timestamp()\n      WHERE bundle_id=p_bundle_id;\n    RETURN result_hash;\nEND $function$\n"
+    }
+  ],
+  "policies": [],
+  "sequences": [
+    {
+      "sequencename": "statement_release_release_seq_seq",
+      "data_type": "bigint",
+      "start_value": 1,
+      "min_value": 1,
+      "max_value": 9223372036854775807,
+      "increment_by": 1,
+      "cycle": false,
+      "cache_size": 1
+    }
+  ],
+  "types": [
+    {
+      "typname": "_dataset_snapshot",
+      "typtype": "b"
+    },
+    {
+      "typname": "_fact_observation",
+      "typtype": "b"
+    },
+    {
+      "typname": "_processing_attempt",
+      "typtype": "b"
+    },
+    {
+      "typname": "_processing_run",
+      "typtype": "b"
+    },
+    {
+      "typname": "_release_withdrawal",
+      "typtype": "b"
+    },
+    {
+      "typname": "_snapshot_member",
+      "typtype": "b"
+    },
+    {
+      "typname": "_source_document",
+      "typtype": "b"
+    },
+    {
+      "typname": "_statement_bundle",
+      "typtype": "b"
+    },
+    {
+      "typname": "_statement_release",
+      "typtype": "b"
+    },
+    {
+      "typname": "_validation_receipt",
+      "typtype": "b"
+    },
+    {
+      "typname": "dataset_snapshot",
+      "typtype": "c"
+    },
+    {
+      "typname": "fact_observation",
+      "typtype": "c"
+    },
+    {
+      "typname": "processing_attempt",
+      "typtype": "c"
+    },
+    {
+      "typname": "processing_run",
+      "typtype": "c"
+    },
+    {
+      "typname": "release_withdrawal",
+      "typtype": "c"
+    },
+    {
+      "typname": "snapshot_member",
+      "typtype": "c"
+    },
+    {
+      "typname": "source_document",
+      "typtype": "c"
+    },
+    {
+      "typname": "statement_bundle",
+      "typtype": "c"
+    },
+    {
+      "typname": "statement_release",
+      "typtype": "c"
+    },
+    {
+      "typname": "validation_receipt",
+      "typtype": "c"
+    }
+  ]
+}

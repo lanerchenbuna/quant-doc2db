@@ -1,0 +1,816 @@
+{
+  "schema_version": "benchmark_corpus.v2",
+  "evaluation_partition": "prospective_archive",
+  "identity_protocol": "source_table_captions_v1",
+  "independent_human_review": false,
+  "documents": [
+    {
+      "document_id": "rbc_archive",
+      "market": "US_SEC_10K",
+      "issuer_id": "CIK:0001324948",
+      "currency": "USD",
+      "period_start": "2024-03-31",
+      "period_end": "2025-03-29",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_path": "artifacts/w53c-v6/originals/0001213900-25-044893.htm",
+      "source_sha256": "744b08e78269a0d3d879df4c871e09dda92f82abf68af8cc6eaf27d025ba92ad",
+      "source_url": "https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR",
+      "accession": "0001213900-25-044893",
+      "gold": [
+        {
+          "field_id": "revenue_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Aerospace/Defense",
+            "AerospaceDefenseMember"
+          ],
+          "value_status": "observed",
+          "value": "592800000.0",
+          "printed": "592.8",
+          "source_span": {
+            "document_version_id": "ccb98df6-1fe9-5f7d-93ed-4ae98a72679f",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1141617,
+            "char_end": 1141779,
+            "verbatim_quote": "<ix:nonFraction contextRef=\"c226\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" name=\"us-gaap:Revenues\" scale=\"6\" unitRef=\"usd\" id=\"ixv-15818\">592.8</ix:nonFraction>"
+          },
+          "header_span": {
+            "document_version_id": "ccb98df6-1fe9-5f7d-93ed-4ae98a72679f",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1141470,
+            "char_end": 1141487,
+            "verbatim_quote": "Aerospace/Defense"
+          },
+          "table_index": 100
+        },
+        {
+          "field_id": "revenue_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Industrial",
+            "IndustrialMember"
+          ],
+          "value_status": "observed",
+          "value": "1043500000.0",
+          "printed": "1,043.5",
+          "source_span": {
+            "document_version_id": "ccb98df6-1fe9-5f7d-93ed-4ae98a72679f",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1142871,
+            "char_end": 1143035,
+            "verbatim_quote": "<ix:nonFraction contextRef=\"c229\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" name=\"us-gaap:Revenues\" scale=\"6\" unitRef=\"usd\" id=\"ixv-15821\">1,043.5</ix:nonFraction>"
+          },
+          "header_span": {
+            "document_version_id": "ccb98df6-1fe9-5f7d-93ed-4ae98a72679f",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1142668,
+            "char_end": 1142678,
+            "verbatim_quote": "Industrial"
+          },
+          "table_index": 100
+        }
+      ],
+      "printed_total": "1,636.3",
+      "printed_total_span": {
+        "document_version_id": "ccb98df6-1fe9-5f7d-93ed-4ae98a72679f",
+        "physical_page": 1,
+        "section_id": "ixbrl_filing",
+        "char_start": 1144313,
+        "char_end": 1144475,
+        "verbatim_quote": "<ix:nonFraction contextRef=\"c0\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" name=\"us-gaap:Revenues\" scale=\"6\" unitRef=\"usd\" id=\"ixv-15824\">1,636.3</ix:nonFraction>"
+      }
+    },
+    {
+      "document_id": "gtls_archive",
+      "market": "US_SEC_10K",
+      "issuer_id": "CIK:0000892553",
+      "currency": "USD",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_path": "artifacts/w53c-v6/originals/0000892553-25-000039.htm",
+      "source_sha256": "4709c39134c3eaec2b4a69f89e2d56d705667c8bb5e1b7c9b4733ad262348cfb",
+      "source_url": "https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR",
+      "accession": "0000892553-25-000039",
+      "gold": [
+        {
+          "field_id": "revenue_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Cryo Tank Solutions",
+            "CryoTankSolutionsSegmentMember"
+          ],
+          "value_status": "observed",
+          "value": "637900000.0",
+          "printed": "637.9",
+          "source_span": {
+            "document_version_id": "4898f484-33ce-55ad-bfc5-ec23a5d11fa3",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1524445,
+            "char_end": 1524747,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-72\" decimals=\"-5\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"6\" id=\"f-618\">637.9</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "4898f484-33ce-55ad-bfc5-ec23a5d11fa3",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1521745,
+            "char_end": 1521887,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:100%\">Cryo Tank Solutions</span>"
+          },
+          "table_index": 38
+        },
+        {
+          "field_id": "revenue_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Heat Transfer Systems",
+            "HeatTransferSystemsSegmentMember"
+          ],
+          "value_status": "observed",
+          "value": "1035300000.0",
+          "printed": "1,035.3",
+          "source_span": {
+            "document_version_id": "4898f484-33ce-55ad-bfc5-ec23a5d11fa3",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1525319,
+            "char_end": 1525652,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-73\" decimals=\"-5\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-619\">1,035.3</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "4898f484-33ce-55ad-bfc5-ec23a5d11fa3",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1522063,
+            "char_end": 1522207,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:100%\">Heat Transfer Systems</span>"
+          },
+          "table_index": 38
+        },
+        {
+          "field_id": "revenue_3",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Specialty Products",
+            "SpecialtyProductsSegmentMember"
+          ],
+          "value_status": "observed",
+          "value": "1114300000.0",
+          "printed": "1,114.3",
+          "source_span": {
+            "document_version_id": "4898f484-33ce-55ad-bfc5-ec23a5d11fa3",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1526224,
+            "char_end": 1526557,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-74\" decimals=\"-5\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-620\">1,114.3</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "4898f484-33ce-55ad-bfc5-ec23a5d11fa3",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1522383,
+            "char_end": 1522524,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:100%\">Specialty Products</span>"
+          },
+          "table_index": 38
+        },
+        {
+          "field_id": "revenue_4",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Repair, Service & Leasing",
+            "RepairServiceAndLeasingSegmentMember"
+          ],
+          "value_status": "observed",
+          "value": "1372700000.0",
+          "printed": "1,372.7",
+          "source_span": {
+            "document_version_id": "4898f484-33ce-55ad-bfc5-ec23a5d11fa3",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1527129,
+            "char_end": 1527462,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-75\" decimals=\"-5\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-621\">1,372.7</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "4898f484-33ce-55ad-bfc5-ec23a5d11fa3",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1522700,
+            "char_end": 1522852,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:100%\">Repair, Service &amp; Leasing</span>"
+          },
+          "table_index": 38
+        },
+        {
+          "field_id": "revenue_5",
+          "metric_id": "revenue",
+          "semantic_role": "corporate_unallocated",
+          "aliases": [
+            "Corporate & Intersegment Eliminations"
+          ],
+          "value_status": "observed",
+          "value": "100000.0",
+          "printed": "0.1",
+          "source_span": {
+            "document_version_id": "4898f484-33ce-55ad-bfc5-ec23a5d11fa3",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1528933,
+            "char_end": 1529233,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-77\" decimals=\"-5\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"6\" id=\"f-623\">0.1</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "4898f484-33ce-55ad-bfc5-ec23a5d11fa3",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1523344,
+            "char_end": 1523508,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:100%\">Corporate &amp; Intersegment Eliminations</span>"
+          },
+          "table_index": 38
+        }
+      ],
+      "printed_total": "4,160.3",
+      "printed_total_span": {
+        "document_version_id": "4898f484-33ce-55ad-bfc5-ec23a5d11fa3",
+        "physical_page": 1,
+        "section_id": "ixbrl_filing",
+        "char_start": 1529802,
+        "char_end": 1530134,
+        "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-1\" decimals=\"-5\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-624\">4,160.3</ix:nonFraction>&#160;</span>"
+      }
+    },
+    {
+      "document_id": "cldx_archive",
+      "market": "US_SEC_10K",
+      "issuer_id": "CIK:0000744218",
+      "currency": "USD",
+      "period_start": "2021-01-01",
+      "period_end": "2021-12-31",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_path": "artifacts/w53c-v6/originals/0001104659-22-028070.htm",
+      "source_sha256": "156ee2472761008f5527ee3dc592ff22924fcf08737be2e6277d897c99a3b496",
+      "source_url": "https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR",
+      "accession": "0001104659-22-028070",
+      "gold": [
+        {
+          "field_id": "single_segment",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "single_segment"
+          ],
+          "value_status": "not_applicable",
+          "value": null,
+          "source_span": {
+            "document_version_id": "ea0e11b7-1af4-5d43-9334-7464af18b335",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 1387559,
+            "char_end": 1387877,
+            "verbatim_quote": "The Company operates in <ix:nonFraction unitRef=\"Unit_Standard_segment_nBiPcuFXs02ujX45RqtUwA\" contextRef=\"Duration_1_1_2021_To_12_31_2021_c8DC_tfFP0-0uVxswT6adg\" decimals=\"INF\" format=\"ixt-sec:numwordsen\" name=\"us-gaap:NumberOfOperatingSegments\" scale=\"0\" id=\"Narr_JCQbyjPDQE2XDuf18bzNsw\">one</ix:nonFraction> segment"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "mnst_archive",
+      "market": "US_SEC_10K",
+      "issuer_id": "CIK:0000865752",
+      "currency": "USD",
+      "period_start": "2021-01-01",
+      "period_end": "2021-12-31",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_path": "artifacts/w53c-v6/originals/0001104659-22-028182.htm",
+      "source_sha256": "e3f30ab59e7de6751c248fc972591ef68407d9bb51c92d5eccf5fc69af5d09f0",
+      "source_url": "https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR",
+      "accession": "0001104659-22-028182",
+      "gold": [
+        {
+          "field_id": "revenue_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Monster Energy® Drinks⁽¹⁾",
+            "MonsterEnergyDrinksSegmentMember"
+          ],
+          "value_status": "observed",
+          "value": "5220673000",
+          "printed": "5,220,673",
+          "source_span": {
+            "document_version_id": "578d7adf-9798-51fc-840e-70a80e91cd14",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3542732,
+            "char_end": 3543299,
+            "verbatim_quote": "<p style=\"font-family:'Times New Roman','Times','serif';font-size:10pt;text-align:right;margin:0pt 3pt 0pt 0pt;\"> <ix:nonFraction unitRef=\"Unit_Standard_USD_rx0UJKopwkWfvvuu-u9AUQ\" contextRef=\"Duration_1_1_2021_To_12_31_2021_srt_ConsolidationItemsAxis_us-gaap_OperatingSegmentsMember_us-gaap_StatementBusinessSegmentsAxis_mnst_MonsterEnergyDrinksSegmentMember_P5EQER3U-UeEmgLRgDzdvA\" decimals=\"-3\" format=\"ixt:numdotdecimal\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"3\" id=\"Tc_O6Pc6e6zP0aK1UV6KMgcsQ_5_3\">5,220,673</ix:nonFraction></p>"
+          },
+          "header_span": {
+            "document_version_id": "578d7adf-9798-51fc-840e-70a80e91cd14",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3542077,
+            "char_end": 3542225,
+            "verbatim_quote": "<p style=\"font-family:'Times New Roman','Times','serif';font-size:10pt;margin:0pt 0pt 0pt 6pt;\">Monster Energy&#174; Drinks&#8317;&#185;&#8318; </p>"
+          },
+          "table_index": 279
+        },
+        {
+          "field_id": "revenue_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Strategic Brands",
+            "StrategicBrandsSegmentMember"
+          ],
+          "value_status": "observed",
+          "value": "294762000",
+          "printed": "294,762",
+          "source_span": {
+            "document_version_id": "578d7adf-9798-51fc-840e-70a80e91cd14",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3546233,
+            "char_end": 3546794,
+            "verbatim_quote": "<p style=\"font-family:'Times New Roman','Times','serif';font-size:10pt;text-align:right;margin:0pt 3pt 0pt 0pt;\"> <ix:nonFraction unitRef=\"Unit_Standard_USD_rx0UJKopwkWfvvuu-u9AUQ\" contextRef=\"Duration_1_1_2021_To_12_31_2021_srt_ConsolidationItemsAxis_us-gaap_OperatingSegmentsMember_us-gaap_StatementBusinessSegmentsAxis_mnst_StrategicBrandsSegmentMember_hjNP9WIkA0-zWvFenkg-Fw\" decimals=\"-3\" format=\"ixt:numdotdecimal\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"3\" id=\"Tc_FuRc0aHAMUagPde4sElnPA_6_3\">294,762</ix:nonFraction></p>"
+          },
+          "header_span": {
+            "document_version_id": "578d7adf-9798-51fc-840e-70a80e91cd14",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3545548,
+            "char_end": 3545664,
+            "verbatim_quote": "<p style=\"font-family:'Times New Roman','Times','serif';font-size:10pt;margin:0pt 0pt 0pt 6pt;\">Strategic Brands</p>"
+          },
+          "table_index": 279
+        },
+        {
+          "field_id": "revenue_3",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "AllOtherSegmentsMember",
+            "Other"
+          ],
+          "value_status": "observed",
+          "value": "25917000",
+          "printed": "25,917",
+          "source_span": {
+            "document_version_id": "578d7adf-9798-51fc-840e-70a80e91cd14",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3549753,
+            "char_end": 3550310,
+            "verbatim_quote": "<p style=\"font-family:'Times New Roman','Times','serif';font-size:10pt;text-align:right;margin:0pt 3pt 0pt 0pt;\"> <ix:nonFraction unitRef=\"Unit_Standard_USD_rx0UJKopwkWfvvuu-u9AUQ\" contextRef=\"Duration_1_1_2021_To_12_31_2021_srt_ConsolidationItemsAxis_us-gaap_OperatingSegmentsMember_us-gaap_StatementBusinessSegmentsAxis_us-gaap_AllOtherSegmentsMember_aDlHvDXDKUyEkO1lSSnUrA\" decimals=\"-3\" format=\"ixt:numdotdecimal\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"3\" id=\"Tc_fR0P-g1qo0m524dyoIgkQA_7_3\">25,917</ix:nonFraction></p>"
+          },
+          "header_span": {
+            "document_version_id": "578d7adf-9798-51fc-840e-70a80e91cd14",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3549136,
+            "char_end": 3549241,
+            "verbatim_quote": "<p style=\"font-family:'Times New Roman','Times','serif';font-size:10pt;margin:0pt 0pt 0pt 6pt;\">Other</p>"
+          },
+          "table_index": 279
+        }
+      ],
+      "printed_total": "5,541,352",
+      "printed_total_span": {
+        "document_version_id": "578d7adf-9798-51fc-840e-70a80e91cd14",
+        "physical_page": 1,
+        "section_id": "ixbrl_filing",
+        "char_start": 3555741,
+        "char_end": 3556173,
+        "verbatim_quote": "<p style=\"font-family:'Times New Roman','Times','serif';font-size:10pt;text-align:right;margin:0pt 3pt 0pt 0pt;\"> <ix:nonFraction unitRef=\"Unit_Standard_USD_rx0UJKopwkWfvvuu-u9AUQ\" contextRef=\"Duration_1_1_2021_To_12_31_2021_5qn6rpxWQEyD9GRqSKV2Ag\" decimals=\"-3\" format=\"ixt:numdotdecimal\" name=\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\" scale=\"3\" id=\"Tc_2pdLf1NuX0asHHpm5eBQdA_9_3\">5,541,352</ix:nonFraction></p>"
+      }
+    },
+    {
+      "document_id": "slab_archive",
+      "market": "US_SEC_10K",
+      "issuer_id": "CIK:0001038074",
+      "currency": "USD",
+      "period_start": "2021-01-03",
+      "period_end": "2022-01-01",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_path": "artifacts/w53c-v6/originals/0001104659-22-010931.htm",
+      "source_sha256": "2eb51fe6095ccf7e12bde650a926c90c48564430994fce71f692a24a17d6a11a",
+      "source_url": "https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR",
+      "accession": "0001104659-22-010931",
+      "gold": [
+        {
+          "field_id": "single_segment",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "single_segment"
+          ],
+          "value_status": "not_applicable",
+          "value": null,
+          "source_span": {
+            "document_version_id": "8aed04e3-b448-5bd6-9de9-570cad5b256b",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3044853,
+            "char_end": 3045171,
+            "verbatim_quote": "The Company has <ix:nonFraction unitRef=\"Unit_Standard_segment_XscIzn4Qs0-2mSg0kbUJ8w\" contextRef=\"Duration_1_3_2021_To_1_1_2022_TW3ad3DmZ0e1zwCpEHIoJA\" decimals=\"INF\" format=\"ixt-sec:numwordsen\" name=\"us-gaap:NumberOfOperatingSegments\" scale=\"0\" id=\"Narr_-7z9Iw9qY0y7Upz_83DtPg\">one</ix:nonFraction> operating segment"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "roiv_archive",
+      "market": "US_SEC_10K",
+      "issuer_id": "CIK:0001635088",
+      "currency": "USD",
+      "period_start": "2024-04-01",
+      "period_end": "2025-03-31",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_path": "artifacts/w53c-v6/originals/0001140361-25-020715.htm",
+      "source_sha256": "4ec2b6f640a4ed6984ded896f950ce98998db9cc182a6c9032af6b4ced184f21",
+      "source_url": "https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR",
+      "accession": "0001140361-25-020715",
+      "gold": [
+        {
+          "field_id": "single_segment",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "single_segment"
+          ],
+          "value_status": "not_applicable",
+          "value": null,
+          "source_span": {
+            "document_version_id": "2d4637e4-e7e3-5ce3-b3df-db54bce19bc3",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 4050481,
+            "char_end": 4050717,
+            "verbatim_quote": "The Company is operated and managed as a <span style=\"-sec-ix-hidden:Fact_d31d27bbe79e48b4ae3470d545001b76\"><span style=\"-sec-ix-hidden:Fact_4b12bed367514418bc6cc3886aca370a\">single</span></span>\n        operating and reportable segment"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "amba_archive",
+      "market": "US_SEC_10K",
+      "issuer_id": "CIK:0001280263",
+      "currency": "USD",
+      "period_start": "2024-02-01",
+      "period_end": "2025-01-31",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_path": "artifacts/w53c-v6/originals/0000950170-25-046499.htm",
+      "source_sha256": "b2bb60561d051bcf8cdd8e5182f7a1bb5d70338335673747224f41f28226b45c",
+      "source_url": "https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR",
+      "accession": "0000950170-25-046499",
+      "gold": [
+        {
+          "field_id": "single_segment",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "single_segment"
+          ],
+          "value_status": "not_applicable",
+          "value": null,
+          "source_span": {
+            "document_version_id": "1a6a439f-3642-5c3e-b04c-c2b5569c4238",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3634701,
+            "char_end": 3635187,
+            "verbatim_quote": "The Company operates as </span><span style=\"font-size:10pt;font-family:Times New Roman;\"><span style=\"-sec-ix-hidden:F_ad0a7dba-f955-4646-a963-3e4947926a11;\"><span style=\"color:#000000;white-space:pre-wrap;font-size:10pt;font-family:Times New Roman;font-kerning:none;min-width:fit-content;\">a</span></span></span><span style=\"color:#000000;white-space:pre-wrap;font-size:10pt;font-family:Times New Roman;font-kerning:none;min-width:fit-content;\"> single operating and reportable segment"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "nuva_archive",
+      "market": "US_SEC_10K",
+      "issuer_id": "CIK:0001142596",
+      "currency": "USD",
+      "period_start": "2022-01-01",
+      "period_end": "2022-12-31",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_path": "artifacts/w53c-v6/originals/0001142596-23-000013.htm",
+      "source_sha256": "1c883c8ae61f050c6a0c11b2d201ae58374b94aa5952d48be2ae17870aec1e1c",
+      "source_url": "https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR",
+      "accession": "0001142596-23-000013",
+      "gold": [
+        {
+          "field_id": "single_segment",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "single_segment"
+          ],
+          "value_status": "not_applicable",
+          "value": null,
+          "source_span": {
+            "document_version_id": "665ce73a-eec9-5ebe-9975-28eb5b2eeccf",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 2877486,
+            "char_end": 2878034,
+            "verbatim_quote": "The Company operates in <ix:nonFraction unitRef=\"number\" contextRef=\"i57872ac5aec44a3eba16044863037014_D20220101-20221231\" decimals=\"INF\" name=\"us-gaap:NumberOfOperatingSegments\" format=\"ixt-sec:numwordsen\" scale=\"0\" id=\"id3VybDovL2RvY3MudjEvZG9jOjMyZDRiZjBkYmIzYTRjMmNhOGUwZGNlZTBlZWIwNWYzL3NlYzozMmQ0YmYwZGJiM2E0YzJjYThlMGRjZWUwZWViMDVmM18xNjkvZnJhZzo2NTU1NzQxZjU1M2E0Y2RmYjY3MTVhN2NjZDc2MzI1ZS90ZXh0cmVnaW9uOjY1NTU3NDFmNTUzYTRjZGZiNjcxNWE3Y2NkNzYzMjVlXzg3_cc7e5c47-7d86-43e5-b2b4-3a97b047400e\">one</ix:nonFraction> segment based upon the Company"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "mos_archive",
+      "market": "US_SEC_10K",
+      "issuer_id": "CIK:0001285785",
+      "currency": "USD",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_path": "artifacts/w53c-v6/originals/0001618034-25-000003.htm",
+      "source_sha256": "fc8556d26f34c6e89ec8621ae4a7cc7453b697b3f354299d47951d3701aab35e",
+      "source_url": "https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR",
+      "accession": "0001618034-25-000003",
+      "gold": [
+        {
+          "field_id": "revenue_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Phosphates",
+            "PhosphatesSegmentMember"
+          ],
+          "value_status": "observed",
+          "value": "4518800000.0",
+          "printed": "4,518.8",
+          "source_span": {
+            "document_version_id": "852bdec7-f359-5573-8acd-6271571b838d",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3777806,
+            "char_end": 3778097,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-299\" decimals=\"-5\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1709\">4,518.8</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "852bdec7-f359-5573-8acd-6271571b838d",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3767193,
+            "char_end": 3767326,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:100%\">Phosphates</span>"
+          },
+          "table_index": 119
+        },
+        {
+          "field_id": "revenue_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Potash",
+            "PotashSegmentMember"
+          ],
+          "value_status": "observed",
+          "value": "2388700000.0",
+          "printed": "2,388.7",
+          "source_span": {
+            "document_version_id": "852bdec7-f359-5573-8acd-6271571b838d",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3778433,
+            "char_end": 3778723,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-93\" decimals=\"-5\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1710\">2,388.7</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "852bdec7-f359-5573-8acd-6271571b838d",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3767450,
+            "char_end": 3767579,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:100%\">Potash</span>"
+          },
+          "table_index": 119
+        },
+        {
+          "field_id": "revenue_3",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Mosaic Fertilizantes",
+            "MosaicFertilizantesMember"
+          ],
+          "value_status": "observed",
+          "value": "4422300000.0",
+          "printed": "4,422.3",
+          "source_span": {
+            "document_version_id": "852bdec7-f359-5573-8acd-6271571b838d",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3779059,
+            "char_end": 3779349,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-94\" decimals=\"-5\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1711\">4,422.3</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "852bdec7-f359-5573-8acd-6271571b838d",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3767703,
+            "char_end": 3767846,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:100%\">Mosaic Fertilizantes</span>"
+          },
+          "table_index": 119
+        },
+        {
+          "field_id": "revenue_4",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "aliases": [
+            "Corporate,Eliminationsand Other (a)",
+            "CorporateEliminationsAndOtherSegmentMember"
+          ],
+          "value_status": "observed",
+          "value": "-207000000.0",
+          "printed": "(207.0)",
+          "source_span": {
+            "document_version_id": "852bdec7-f359-5573-8acd-6271571b838d",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3779685,
+            "char_end": 3779949,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:100%\">(<ix:nonFraction unitRef=\"usd\" contextRef=\"c-95\" decimals=\"-5\" sign=\"-\" name=\"us-gaap:Revenues\" scale=\"6\" id=\"f-1712\">207.0</ix:nonFraction>)</span>"
+          },
+          "header_span": {
+            "document_version_id": "852bdec7-f359-5573-8acd-6271571b838d",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3767968,
+            "char_end": 3768661,
+            "verbatim_quote": "<div style=\"text-align:center\"><span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:100%\">Corporate,</span></div><div style=\"text-align:center\"><span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:100%\">Eliminations</span></div><div style=\"text-align:center\"><span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:100%\">and Other</span><span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:5.2pt;font-weight:700;line-height:100%;position:relative;top:-2.8pt;vertical-align:baseline\"> (a)</span></div>"
+          },
+          "table_index": 119
+        }
+      ],
+      "printed_total": "11,122.8",
+      "printed_total_span": {
+        "document_version_id": "852bdec7-f359-5573-8acd-6271571b838d",
+        "physical_page": 1,
+        "section_id": "ixbrl_filing",
+        "char_start": 3780285,
+        "char_end": 3780575,
+        "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-1\" decimals=\"-5\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-1713\">11,122.8</ix:nonFraction>&#160;</span>"
+      }
+    },
+    {
+      "document_id": "emn_archive",
+      "market": "US_SEC_10K",
+      "issuer_id": "CIK:0000915389",
+      "currency": "USD",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "label_quality": "issuer_table_blind_transcription",
+      "source_path": "artifacts/w53c-v6/originals/0000915389-25-000012.htm",
+      "source_sha256": "d3f616dce946f0f51c7b9377d5df6d10b02ef480549463f20a8416b7526971cb",
+      "source_url": "https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR",
+      "accession": "0000915389-25-000012",
+      "gold": [
+        {
+          "field_id": "revenue_1",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Advanced Materials",
+            "AdvancedMaterialsMember"
+          ],
+          "value_status": "observed",
+          "value": "3050000000",
+          "printed": "3,050",
+          "source_span": {
+            "document_version_id": "087a6b46-7f28-53fe-af6c-350d4ca2ef28",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3562604,
+            "char_end": 3562894,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-633\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-2362\">3,050</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "087a6b46-7f28-53fe-af6c-350d4ca2ef28",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3560525,
+            "char_end": 3560667,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:700;line-height:100%\">Advanced Materials</span>"
+          },
+          "table_index": 140
+        },
+        {
+          "field_id": "revenue_2",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Additives & Functional Products",
+            "AdditivesAndFunctionalProductsMember"
+          ],
+          "value_status": "observed",
+          "value": "2862000000",
+          "printed": "2,862",
+          "source_span": {
+            "document_version_id": "087a6b46-7f28-53fe-af6c-350d4ca2ef28",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3563466,
+            "char_end": 3563756,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-634\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-2363\">2,862</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "087a6b46-7f28-53fe-af6c-350d4ca2ef28",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3560849,
+            "char_end": 3561008,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:700;line-height:100%\">Additives &amp; Functional Products</span>"
+          },
+          "table_index": 140
+        },
+        {
+          "field_id": "revenue_3",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Chemical Intermediates",
+            "ChemicalIntermediatesMember"
+          ],
+          "value_status": "observed",
+          "value": "2134000000",
+          "printed": "2,134",
+          "source_span": {
+            "document_version_id": "087a6b46-7f28-53fe-af6c-350d4ca2ef28",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3564328,
+            "char_end": 3564618,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-635\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-2364\">2,134</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "087a6b46-7f28-53fe-af6c-350d4ca2ef28",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3561190,
+            "char_end": 3561336,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:700;line-height:100%\">Chemical Intermediates</span>"
+          },
+          "table_index": 140
+        },
+        {
+          "field_id": "revenue_4",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "aliases": [
+            "Fibers",
+            "FibersMember"
+          ],
+          "value_status": "observed",
+          "value": "1318000000",
+          "printed": "1,318",
+          "source_span": {
+            "document_version_id": "087a6b46-7f28-53fe-af6c-350d4ca2ef28",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3565190,
+            "char_end": 3565480,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-636\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-2365\">1,318</ix:nonFraction>&#160;</span>"
+          },
+          "header_span": {
+            "document_version_id": "087a6b46-7f28-53fe-af6c-350d4ca2ef28",
+            "physical_page": 1,
+            "section_id": "ixbrl_filing",
+            "char_start": 3561518,
+            "char_end": 3561648,
+            "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:700;line-height:100%\">Fibers</span>"
+          },
+          "table_index": 140
+        }
+      ],
+      "printed_total": "9,364",
+      "printed_total_span": {
+        "document_version_id": "087a6b46-7f28-53fe-af6c-350d4ca2ef28",
+        "physical_page": 1,
+        "section_id": "ixbrl_filing",
+        "char_start": 3566052,
+        "char_end": 3566342,
+        "verbatim_quote": "<span style=\"color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:100%\"><ix:nonFraction unitRef=\"usd\" contextRef=\"c-637\" decimals=\"-6\" name=\"us-gaap:Revenues\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-2366\">9,364</ix:nonFraction>&#160;</span>"
+      }
+    }
+  ],
+  "selection": "First ten eligible unseen issuers in sequential pinned archive shards, each ordered by filing date and accession.",
+  "cn_labels": "not included"
+}
