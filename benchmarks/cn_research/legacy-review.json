@@ -1,0 +1,2202 @@
+{
+  "method": "Agent reread original tables; historical labels known; compare identity, basis and normalized amount after transcription. No independent reviewers.",
+  "documents": [
+    {
+      "document_id": "byd_2025fy",
+      "source_path": "data/w0_2/v1/raw/byd_2025fy.pdf",
+      "source_sha256": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+      "period_end": "2025-12-31",
+      "fields": [
+        {
+          "member": "手机部件、组装及其他产品",
+          "basis": "对外交易收入",
+          "raw": "155,236,528",
+          "unit": "千元",
+          "value": "155236528000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 139,
+            "char_end": 188,
+            "verbatim_quote": "对外交易收入 155,236,528 648,645,636 82,794 803,964,958"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "汽车、汽车相关产品及其他产品",
+          "basis": "对外交易收入",
+          "raw": "648,645,636",
+          "unit": "千元",
+          "value": "648645636000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 139,
+            "char_end": 188,
+            "verbatim_quote": "对外交易收入 155,236,528 648,645,636 82,794 803,964,958"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "调整和抵销",
+          "basis": "对外交易收入",
+          "raw": "82,794",
+          "unit": "千元",
+          "value": "82794000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 139,
+            "char_end": 188,
+            "verbatim_quote": "对外交易收入 155,236,528 648,645,636 82,794 803,964,958"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "手机部件、组装及其他产品",
+          "basis": "分部间交易收入",
+          "raw": "26,342,005",
+          "unit": "千元",
+          "value": "26342005000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 189,
+            "char_end": 232,
+            "verbatim_quote": "分部间交易收入 26,342,005 3,836,361 (30,178,366) -"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "汽车、汽车相关产品及其他产品",
+          "basis": "分部间交易收入",
+          "raw": "3,836,361",
+          "unit": "千元",
+          "value": "3836361000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 189,
+            "char_end": 232,
+            "verbatim_quote": "分部间交易收入 26,342,005 3,836,361 (30,178,366) -"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "调整和抵销",
+          "basis": "分部间交易收入",
+          "raw": "(30,178,366)",
+          "unit": "千元",
+          "value": "-30178366000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 189,
+            "char_end": 232,
+            "verbatim_quote": "分部间交易收入 26,342,005 3,836,361 (30,178,366) -"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "手机部件、组装及其他产品",
+          "basis": "合计",
+          "raw": "181,578,533",
+          "unit": "千元",
+          "value": "181578533000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 233,
+            "char_end": 284,
+            "verbatim_quote": "合计 181,578,533 652,481,997 (30,095,572) 803,964,958"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_1"
+        },
+        {
+          "member": "汽车、汽车相关产品及其他产品",
+          "basis": "合计",
+          "raw": "652,481,997",
+          "unit": "千元",
+          "value": "652481997000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 233,
+            "char_end": 284,
+            "verbatim_quote": "合计 181,578,533 652,481,997 (30,095,572) 803,964,958"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_2"
+        },
+        {
+          "member": "调整和抵销",
+          "basis": "合计",
+          "raw": "(30,095,572)",
+          "unit": "千元",
+          "value": "-30095572000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 233,
+            "char_end": 284,
+            "verbatim_quote": "合计 181,578,533 652,481,997 (30,095,572) 803,964,958"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_3"
+        },
+        {
+          "member": "手机部件、组装及其他产品",
+          "basis": "利润总额",
+          "raw": "2,749,565",
+          "unit": "千元",
+          "value": "2749565000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 370,
+            "char_end": 416,
+            "verbatim_quote": "利润总额 2,749,565 28,417,336 8,586,148 39,753,049"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "汽车、汽车相关产品及其他产品",
+          "basis": "利润总额",
+          "raw": "28,417,336",
+          "unit": "千元",
+          "value": "28417336000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 370,
+            "char_end": 416,
+            "verbatim_quote": "利润总额 2,749,565 28,417,336 8,586,148 39,753,049"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "调整和抵销",
+          "basis": "利润总额",
+          "raw": "8,586,148",
+          "unit": "千元",
+          "value": "8586148000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 370,
+            "char_end": 416,
+            "verbatim_quote": "利润总额 2,749,565 28,417,336 8,586,148 39,753,049"
+          },
+          "header_span": {
+            "physical_page": 251,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 94,
+            "char_end": 138,
+            "verbatim_quote": "2025年\n手机部件、组装\n及其他产品\n汽车、汽车相关产品\n及其他产品 调整和抵销 合计"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "byd_2026h1",
+      "source_path": "data/w0_2/v1/raw/byd_2026h1.pdf",
+      "source_sha256": "5963ae29ba984295268ccf6c3fa2346a9895cffe6fc84ddf702a851eadbe5c0a",
+      "period_end": "2026-06-30",
+      "fields": [
+        {
+          "member": "电子及其他产品",
+          "basis": "对外交易收入",
+          "raw": "69,404,994",
+          "unit": "千元",
+          "value": "69404994000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 152,
+            "char_end": 200,
+            "verbatim_quote": "对外交易收入 69,404,994 275,341,358 69,069 344,815,421"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "汽车、汽车相关产品及其他产品",
+          "basis": "对外交易收入",
+          "raw": "275,341,358",
+          "unit": "千元",
+          "value": "275341358000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 152,
+            "char_end": 200,
+            "verbatim_quote": "对外交易收入 69,404,994 275,341,358 69,069 344,815,421"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "调整和抵销",
+          "basis": "对外交易收入",
+          "raw": "69,069",
+          "unit": "千元",
+          "value": "69069000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 152,
+            "char_end": 200,
+            "verbatim_quote": "对外交易收入 69,404,994 275,341,358 69,069 344,815,421"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "电子及其他产品",
+          "basis": "分部间交易收入",
+          "raw": "13,810,741",
+          "unit": "千元",
+          "value": "13810741000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 201,
+            "char_end": 242,
+            "verbatim_quote": "分部间交易收入 13,810,741 904,273 (14,715,014) -"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "汽车、汽车相关产品及其他产品",
+          "basis": "分部间交易收入",
+          "raw": "904,273",
+          "unit": "千元",
+          "value": "904273000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 201,
+            "char_end": 242,
+            "verbatim_quote": "分部间交易收入 13,810,741 904,273 (14,715,014) -"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "调整和抵销",
+          "basis": "分部间交易收入",
+          "raw": "(14,715,014)",
+          "unit": "千元",
+          "value": "-14715014000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 201,
+            "char_end": 242,
+            "verbatim_quote": "分部间交易收入 13,810,741 904,273 (14,715,014) -"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "电子及其他产品",
+          "basis": "合计",
+          "raw": "83,215,735",
+          "unit": "千元",
+          "value": "83215735000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 243,
+            "char_end": 293,
+            "verbatim_quote": "合计 83,215,735 276,245,631 (14,645,945) 344,815,421"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_1"
+        },
+        {
+          "member": "汽车、汽车相关产品及其他产品",
+          "basis": "合计",
+          "raw": "276,245,631",
+          "unit": "千元",
+          "value": "276245631000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 243,
+            "char_end": 293,
+            "verbatim_quote": "合计 83,215,735 276,245,631 (14,645,945) 344,815,421"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_2"
+        },
+        {
+          "member": "调整和抵销",
+          "basis": "合计",
+          "raw": "(14,645,945)",
+          "unit": "千元",
+          "value": "-14645945000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 243,
+            "char_end": 293,
+            "verbatim_quote": "合计 83,215,735 276,245,631 (14,645,945) 344,815,421"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_3"
+        },
+        {
+          "member": "电子及其他产品",
+          "basis": "利润总额",
+          "raw": "193,589",
+          "unit": "千元",
+          "value": "193589000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 372,
+            "char_end": 416,
+            "verbatim_quote": "利润总额 193,589 11,160,544 3,259,954 14,614,087"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "汽车、汽车相关产品及其他产品",
+          "basis": "利润总额",
+          "raw": "11,160,544",
+          "unit": "千元",
+          "value": "11160544000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 372,
+            "char_end": 416,
+            "verbatim_quote": "利润总额 193,589 11,160,544 3,259,954 14,614,087"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          }
+        },
+        {
+          "member": "调整和抵销",
+          "basis": "利润总额",
+          "raw": "3,259,954",
+          "unit": "千元",
+          "value": "3259954000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 372,
+            "char_end": 416,
+            "verbatim_quote": "利润总额 193,589 11,160,544 3,259,954 14,614,087"
+          },
+          "header_span": {
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 151,
+            "verbatim_quote": "止6个月期间\n(未经审计) 电子及其他产品\n汽车、汽车相关\n产品及其他产品 调整和抵销 合计"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "midea_2025fy",
+      "source_path": "data/w0_2/v1/raw/midea_2025fy.pdf",
+      "source_sha256": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+      "period_end": "2025-12-31",
+      "fields": [
+        {
+          "member": "智能家居业务",
+          "basis": "对外交易收入",
+          "raw": "326,084,667",
+          "unit": "千元",
+          "value": "326084667000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 154,
+            "char_end": 219,
+            "verbatim_quote": "对外交易收入 326,084,667 36,755,772 33,420,450 62,241,518 - 458,502,407"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          },
+          "legacy_field_id": "ext_rev_1"
+        },
+        {
+          "member": "楼宇科技",
+          "basis": "对外交易收入",
+          "raw": "36,755,772",
+          "unit": "千元",
+          "value": "36755772000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 154,
+            "char_end": 219,
+            "verbatim_quote": "对外交易收入 326,084,667 36,755,772 33,420,450 62,241,518 - 458,502,407"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          },
+          "legacy_field_id": "ext_rev_2"
+        },
+        {
+          "member": "工业技术",
+          "basis": "对外交易收入",
+          "raw": "33,420,450",
+          "unit": "千元",
+          "value": "33420450000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 154,
+            "char_end": 219,
+            "verbatim_quote": "对外交易收入 326,084,667 36,755,772 33,420,450 62,241,518 - 458,502,407"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          },
+          "legacy_field_id": "ext_rev_3"
+        },
+        {
+          "member": "其他分部及未分配的金额",
+          "basis": "对外交易收入",
+          "raw": "62,241,518",
+          "unit": "千元",
+          "value": "62241518000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 154,
+            "char_end": 219,
+            "verbatim_quote": "对外交易收入 326,084,667 36,755,772 33,420,450 62,241,518 - 458,502,407"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          },
+          "legacy_field_id": "ext_rev_4"
+        },
+        {
+          "member": "智能家居业务",
+          "basis": "分部间交易收入",
+          "raw": "2,744,257",
+          "unit": "千元",
+          "value": "2744257000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 220,
+            "char_end": 282,
+            "verbatim_quote": "分部间交易收入 2,744,257 786,522 23,206,144 10,691,684 (37,428,607) -"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          },
+          "legacy_field_id": "inter_rev_1"
+        },
+        {
+          "member": "楼宇科技",
+          "basis": "分部间交易收入",
+          "raw": "786,522",
+          "unit": "千元",
+          "value": "786522000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 220,
+            "char_end": 282,
+            "verbatim_quote": "分部间交易收入 2,744,257 786,522 23,206,144 10,691,684 (37,428,607) -"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          },
+          "legacy_field_id": "inter_rev_2"
+        },
+        {
+          "member": "工业技术",
+          "basis": "分部间交易收入",
+          "raw": "23,206,144",
+          "unit": "千元",
+          "value": "23206144000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 220,
+            "char_end": 282,
+            "verbatim_quote": "分部间交易收入 2,744,257 786,522 23,206,144 10,691,684 (37,428,607) -"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          },
+          "legacy_field_id": "inter_rev_3"
+        },
+        {
+          "member": "其他分部及未分配的金额",
+          "basis": "分部间交易收入",
+          "raw": "10,691,684",
+          "unit": "千元",
+          "value": "10691684000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 220,
+            "char_end": 282,
+            "verbatim_quote": "分部间交易收入 2,744,257 786,522 23,206,144 10,691,684 (37,428,607) -"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          },
+          "legacy_field_id": "inter_rev_4"
+        },
+        {
+          "member": "分部间抵销",
+          "basis": "分部间交易收入",
+          "raw": "(37,428,607)",
+          "unit": "千元",
+          "value": "-37428607000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 220,
+            "char_end": 282,
+            "verbatim_quote": "分部间交易收入 2,744,257 786,522 23,206,144 10,691,684 (37,428,607) -"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          },
+          "legacy_field_id": "inter_rev_5"
+        },
+        {
+          "member": "智能家居业务",
+          "basis": "分部利润",
+          "raw": "37,130,386",
+          "unit": "千元",
+          "value": "37130386000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 470,
+            "char_end": 533,
+            "verbatim_quote": "分部利润 37,130,386 4,503,740 5,088,171 2,603,866 99,631 49,425,794"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "楼宇科技",
+          "basis": "分部利润",
+          "raw": "4,503,740",
+          "unit": "千元",
+          "value": "4503740000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 470,
+            "char_end": 533,
+            "verbatim_quote": "分部利润 37,130,386 4,503,740 5,088,171 2,603,866 99,631 49,425,794"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "工业技术",
+          "basis": "分部利润",
+          "raw": "5,088,171",
+          "unit": "千元",
+          "value": "5088171000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 470,
+            "char_end": 533,
+            "verbatim_quote": "分部利润 37,130,386 4,503,740 5,088,171 2,603,866 99,631 49,425,794"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "其他分部及未分配的金额",
+          "basis": "分部利润",
+          "raw": "2,603,866",
+          "unit": "千元",
+          "value": "2603866000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 470,
+            "char_end": 533,
+            "verbatim_quote": "分部利润 37,130,386 4,503,740 5,088,171 2,603,866 99,631 49,425,794"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "分部间抵销",
+          "basis": "分部利润",
+          "raw": "99,631",
+          "unit": "千元",
+          "value": "99631000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 470,
+            "char_end": 533,
+            "verbatim_quote": "分部利润 37,130,386 4,503,740 5,088,171 2,603,866 99,631 49,425,794"
+          },
+          "header_span": {
+            "physical_page": 250,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 109,
+            "char_end": 153,
+            "verbatim_quote": "列示如下：\n智能家居业务 楼宇科技 工业技术\n其他分部及\n未分配的金额 分部间抵销 合计"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "midea_2026h1",
+      "source_path": "data/w0_2/v1/raw/midea_2026h1.pdf",
+      "source_sha256": "e0238eba2ab4912d4d2fb829b4f06afeaa4a5019272eb8e007f708be555cfbb5",
+      "period_end": "2026-06-30",
+      "fields": [
+        {
+          "member": "智能家居业务",
+          "basis": "对外交易收入",
+          "raw": "190,858,087",
+          "unit": "千元",
+          "value": "190858087000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 167,
+            "char_end": 232,
+            "verbatim_quote": "对外交易收入 190,858,087 20,827,899 16,266,386 33,100,007 - 261,052,379"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          },
+          "legacy_field_id": "ext_rev_1"
+        },
+        {
+          "member": "楼宇科技",
+          "basis": "对外交易收入",
+          "raw": "20,827,899",
+          "unit": "千元",
+          "value": "20827899000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 167,
+            "char_end": 232,
+            "verbatim_quote": "对外交易收入 190,858,087 20,827,899 16,266,386 33,100,007 - 261,052,379"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          },
+          "legacy_field_id": "ext_rev_2"
+        },
+        {
+          "member": "工业技术",
+          "basis": "对外交易收入",
+          "raw": "16,266,386",
+          "unit": "千元",
+          "value": "16266386000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 167,
+            "char_end": 232,
+            "verbatim_quote": "对外交易收入 190,858,087 20,827,899 16,266,386 33,100,007 - 261,052,379"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          },
+          "legacy_field_id": "ext_rev_3"
+        },
+        {
+          "member": "其他分部及未分配的金额",
+          "basis": "对外交易收入",
+          "raw": "33,100,007",
+          "unit": "千元",
+          "value": "33100007000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 167,
+            "char_end": 232,
+            "verbatim_quote": "对外交易收入 190,858,087 20,827,899 16,266,386 33,100,007 - 261,052,379"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          },
+          "legacy_field_id": "ext_rev_4"
+        },
+        {
+          "member": "智能家居业务",
+          "basis": "分部间交易收入",
+          "raw": "2,297,696",
+          "unit": "千元",
+          "value": "2297696000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 233,
+            "char_end": 296,
+            "verbatim_quote": "分部间交易收入 2,297,696 1,372,058 10,877,737 5,016,457 (19,563,948) -"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          },
+          "legacy_field_id": "inter_rev_1"
+        },
+        {
+          "member": "楼宇科技",
+          "basis": "分部间交易收入",
+          "raw": "1,372,058",
+          "unit": "千元",
+          "value": "1372058000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 233,
+            "char_end": 296,
+            "verbatim_quote": "分部间交易收入 2,297,696 1,372,058 10,877,737 5,016,457 (19,563,948) -"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          },
+          "legacy_field_id": "inter_rev_2"
+        },
+        {
+          "member": "工业技术",
+          "basis": "分部间交易收入",
+          "raw": "10,877,737",
+          "unit": "千元",
+          "value": "10877737000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 233,
+            "char_end": 296,
+            "verbatim_quote": "分部间交易收入 2,297,696 1,372,058 10,877,737 5,016,457 (19,563,948) -"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          },
+          "legacy_field_id": "inter_rev_3"
+        },
+        {
+          "member": "其他分部及未分配的金额",
+          "basis": "分部间交易收入",
+          "raw": "5,016,457",
+          "unit": "千元",
+          "value": "5016457000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 233,
+            "char_end": 296,
+            "verbatim_quote": "分部间交易收入 2,297,696 1,372,058 10,877,737 5,016,457 (19,563,948) -"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          },
+          "legacy_field_id": "inter_rev_4"
+        },
+        {
+          "member": "分部间抵销",
+          "basis": "分部间交易收入",
+          "raw": "(19,563,948)",
+          "unit": "千元",
+          "value": "-19563948000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 233,
+            "char_end": 296,
+            "verbatim_quote": "分部间交易收入 2,297,696 1,372,058 10,877,737 5,016,457 (19,563,948) -"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          },
+          "legacy_field_id": "inter_rev_5"
+        },
+        {
+          "member": "智能家居业务",
+          "basis": "分部利润",
+          "raw": "18,776,650",
+          "unit": "千元",
+          "value": "18776650000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 483,
+            "char_end": 546,
+            "verbatim_quote": "分部利润 18,776,650 3,163,385 1,982,125 744,344 (64,517) 24,601,987"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          }
+        },
+        {
+          "member": "楼宇科技",
+          "basis": "分部利润",
+          "raw": "3,163,385",
+          "unit": "千元",
+          "value": "3163385000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 483,
+            "char_end": 546,
+            "verbatim_quote": "分部利润 18,776,650 3,163,385 1,982,125 744,344 (64,517) 24,601,987"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          }
+        },
+        {
+          "member": "工业技术",
+          "basis": "分部利润",
+          "raw": "1,982,125",
+          "unit": "千元",
+          "value": "1982125000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 483,
+            "char_end": 546,
+            "verbatim_quote": "分部利润 18,776,650 3,163,385 1,982,125 744,344 (64,517) 24,601,987"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          }
+        },
+        {
+          "member": "其他分部及未分配的金额",
+          "basis": "分部利润",
+          "raw": "744,344",
+          "unit": "千元",
+          "value": "744344000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 483,
+            "char_end": 546,
+            "verbatim_quote": "分部利润 18,776,650 3,163,385 1,982,125 744,344 (64,517) 24,601,987"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          }
+        },
+        {
+          "member": "分部间抵销",
+          "basis": "分部利润",
+          "raw": "(64,517)",
+          "unit": "千元",
+          "value": "-64517000",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 483,
+            "char_end": 546,
+            "verbatim_quote": "分部利润 18,776,650 3,163,385 1,982,125 744,344 (64,517) 24,601,987"
+          },
+          "header_span": {
+            "physical_page": 189,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 114,
+            "char_end": 166,
+            "verbatim_quote": "列示如下：\n项 目\n本期数\n智能家居业务 楼宇科技 工业技术 其他分部及未分配的金\n额\n分部间抵销 合计"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "catl_2025fy",
+      "source_path": "data/w0_2/v1/raw/catl_2025fy.pdf",
+      "source_sha256": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+      "period_end": "2025-12-31",
+      "fields": [
+        {
+          "member": "单一经营分部",
+          "basis": "披露状态",
+          "raw": null,
+          "value": null,
+          "status": "not_applicable",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 142,
+            "char_end": 159,
+            "verbatim_quote": "管理层认为本公司仅有一个\n经营分部"
+          },
+          "legacy_field_id": "seg_rev_single_exempt"
+        }
+      ]
+    },
+    {
+      "document_id": "catl_2026h1",
+      "source_path": "data/w0_2/v1/raw/catl_2026h1.pdf",
+      "source_sha256": "d96b5d49ae75bec5913d032de781873565f5405bf99fd8b011eab152549862b9",
+      "period_end": "2026-06-30",
+      "fields": [
+        {
+          "member": "单一经营分部",
+          "basis": "披露状态",
+          "raw": null,
+          "value": null,
+          "status": "not_applicable",
+          "source_span": {
+            "physical_page": 174,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 245,
+            "char_end": 262,
+            "verbatim_quote": "管理层认为本公司仅有一个\n经营分部"
+          },
+          "legacy_field_id": "seg_rev_single_exempt"
+        }
+      ]
+    },
+    {
+      "document_id": "haier_2025fy",
+      "source_path": "data/w0_2/v1/raw/haier_2025fy.pdf",
+      "source_sha256": "14186f9f9b47f687c527ba14825664f3b09e51759d581636cddcc248f26e3660",
+      "period_end": "2025-12-31",
+      "fields": [
+        {
+          "member": "家庭美食保鲜烹饪解决方案（冰箱/冷柜）",
+          "basis": "分部收入",
+          "raw": "84,762,337,299.27",
+          "unit": "元",
+          "value": "84762337299.27",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 673,
+            "char_end": 749,
+            "verbatim_quote": "分部收入 84,762,337,299.27 41,538,427,334.59 54,391,654,687.48 65,564,834,526.00"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          },
+          "legacy_field_id": "seg_rev_1"
+        },
+        {
+          "member": "家庭美食保鲜烹饪解决方案（厨电）",
+          "basis": "分部收入",
+          "raw": "41,538,427,334.59",
+          "unit": "元",
+          "value": "41538427334.59",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 673,
+            "char_end": 749,
+            "verbatim_quote": "分部收入 84,762,337,299.27 41,538,427,334.59 54,391,654,687.48 65,564,834,526.00"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          },
+          "legacy_field_id": "seg_rev_2"
+        },
+        {
+          "member": "空气能源解决方案",
+          "basis": "分部收入",
+          "raw": "54,391,654,687.48",
+          "unit": "元",
+          "value": "54391654687.48",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 673,
+            "char_end": 749,
+            "verbatim_quote": "分部收入 84,762,337,299.27 41,538,427,334.59 54,391,654,687.48 65,564,834,526.00"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          },
+          "legacy_field_id": "seg_rev_3"
+        },
+        {
+          "member": "家庭衣物洗护方案",
+          "basis": "分部收入",
+          "raw": "65,564,834,526.00",
+          "unit": "元",
+          "value": "65564834526.00",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 673,
+            "char_end": 749,
+            "verbatim_quote": "分部收入 84,762,337,299.27 41,538,427,334.59 54,391,654,687.48 65,564,834,526.00"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          },
+          "legacy_field_id": "seg_rev_4"
+        },
+        {
+          "member": "家庭美食保鲜烹饪解决方案（冰箱/冷柜）",
+          "basis": "其中：对外收入",
+          "raw": "84,486,688,340.46",
+          "unit": "元",
+          "value": "84486688340.46",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 750,
+            "char_end": 829,
+            "verbatim_quote": "其中：对外收入 84,486,688,340.46 41,488,074,097.96 54,021,467,006.76 65,385,520,405.69"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "家庭美食保鲜烹饪解决方案（厨电）",
+          "basis": "其中：对外收入",
+          "raw": "41,488,074,097.96",
+          "unit": "元",
+          "value": "41488074097.96",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 750,
+            "char_end": 829,
+            "verbatim_quote": "其中：对外收入 84,486,688,340.46 41,488,074,097.96 54,021,467,006.76 65,385,520,405.69"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "空气能源解决方案",
+          "basis": "其中：对外收入",
+          "raw": "54,021,467,006.76",
+          "unit": "元",
+          "value": "54021467006.76",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 750,
+            "char_end": 829,
+            "verbatim_quote": "其中：对外收入 84,486,688,340.46 41,488,074,097.96 54,021,467,006.76 65,385,520,405.69"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "家庭衣物洗护方案",
+          "basis": "其中：对外收入",
+          "raw": "65,385,520,405.69",
+          "unit": "元",
+          "value": "65385520405.69",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 750,
+            "char_end": 829,
+            "verbatim_quote": "其中：对外收入 84,486,688,340.46 41,488,074,097.96 54,021,467,006.76 65,385,520,405.69"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "家庭美食保鲜烹饪解决方案（冰箱/冷柜）",
+          "basis": "分部间收入",
+          "raw": "275,648,958.81",
+          "unit": "元",
+          "value": "275648958.81",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 830,
+            "char_end": 894,
+            "verbatim_quote": "分部间收入 275,648,958.81 50,353,236.63 370,187,680.72 179,314,120.31"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "家庭美食保鲜烹饪解决方案（厨电）",
+          "basis": "分部间收入",
+          "raw": "50,353,236.63",
+          "unit": "元",
+          "value": "50353236.63",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 830,
+            "char_end": 894,
+            "verbatim_quote": "分部间收入 275,648,958.81 50,353,236.63 370,187,680.72 179,314,120.31"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "空气能源解决方案",
+          "basis": "分部间收入",
+          "raw": "370,187,680.72",
+          "unit": "元",
+          "value": "370187680.72",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 830,
+            "char_end": 894,
+            "verbatim_quote": "分部间收入 275,648,958.81 50,353,236.63 370,187,680.72 179,314,120.31"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "家庭衣物洗护方案",
+          "basis": "分部间收入",
+          "raw": "179,314,120.31",
+          "unit": "元",
+          "value": "179314120.31",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 830,
+            "char_end": 894,
+            "verbatim_quote": "分部间收入 275,648,958.81 50,353,236.63 370,187,680.72 179,314,120.31"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "家庭美食保鲜烹饪解决方案（冰箱/冷柜）",
+          "basis": "分部利润",
+          "raw": "6,114,844,989.30",
+          "unit": "元",
+          "value": "6114844989.30",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 973,
+            "char_end": 1045,
+            "verbatim_quote": "分部利润 6,114,844,989.30 2,892,926,093.38 2,341,370,464.51 6,597,184,900.68"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "家庭美食保鲜烹饪解决方案（厨电）",
+          "basis": "分部利润",
+          "raw": "2,892,926,093.38",
+          "unit": "元",
+          "value": "2892926093.38",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 973,
+            "char_end": 1045,
+            "verbatim_quote": "分部利润 6,114,844,989.30 2,892,926,093.38 2,341,370,464.51 6,597,184,900.68"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "空气能源解决方案",
+          "basis": "分部利润",
+          "raw": "2,341,370,464.51",
+          "unit": "元",
+          "value": "2341370464.51",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 973,
+            "char_end": 1045,
+            "verbatim_quote": "分部利润 6,114,844,989.30 2,892,926,093.38 2,341,370,464.51 6,597,184,900.68"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "家庭衣物洗护方案",
+          "basis": "分部利润",
+          "raw": "6,597,184,900.68",
+          "unit": "元",
+          "value": "6597184900.68",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 973,
+            "char_end": 1045,
+            "verbatim_quote": "分部利润 6,114,844,989.30 2,892,926,093.38 2,341,370,464.51 6,597,184,900.68"
+          },
+          "header_span": {
+            "physical_page": 223,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 627,
+            "char_end": 672,
+            "verbatim_quote": "分部信息\n家庭美食保鲜烹饪解决方案\n空气能源解决方案\n家庭衣物洗护方\n冰箱/冷柜 厨电 案"
+          }
+        },
+        {
+          "member": "全屋用水解决方案",
+          "basis": "分部收入",
+          "raw": "17,964,162,434.30",
+          "unit": "元",
+          "value": "17964162434.30",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 60,
+            "char_end": 139,
+            "verbatim_quote": "分部收入 17,964,162,434.30 136,385,286,216.31 -98,259,918,579.65 302,346,783,918.30"
+          },
+          "header_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 31,
+            "char_end": 59,
+            "verbatim_quote": "分部信息\n全屋用水解决方\n案\n其他业务 分部间抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_5"
+        },
+        {
+          "member": "其他业务",
+          "basis": "分部收入",
+          "raw": "136,385,286,216.31",
+          "unit": "元",
+          "value": "136385286216.31",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 60,
+            "char_end": 139,
+            "verbatim_quote": "分部收入 17,964,162,434.30 136,385,286,216.31 -98,259,918,579.65 302,346,783,918.30"
+          },
+          "header_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 31,
+            "char_end": 59,
+            "verbatim_quote": "分部信息\n全屋用水解决方\n案\n其他业务 分部间抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_6"
+        },
+        {
+          "member": "分部间抵销",
+          "basis": "分部收入",
+          "raw": "-98,259,918,579.65",
+          "unit": "元",
+          "value": "-98259918579.65",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 60,
+            "char_end": 139,
+            "verbatim_quote": "分部收入 17,964,162,434.30 136,385,286,216.31 -98,259,918,579.65 302,346,783,918.30"
+          },
+          "header_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 31,
+            "char_end": 59,
+            "verbatim_quote": "分部信息\n全屋用水解决方\n案\n其他业务 分部间抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_7"
+        },
+        {
+          "member": "全屋用水解决方案",
+          "basis": "其中：对外收入",
+          "raw": "17,736,195,892.99",
+          "unit": "元",
+          "value": "17736195892.99",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 140,
+            "char_end": 205,
+            "verbatim_quote": "其中：对外收\n入\n17,736,195,892.99 39,228,838,174.44 - 302,346,783,918.30"
+          },
+          "header_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 31,
+            "char_end": 59,
+            "verbatim_quote": "分部信息\n全屋用水解决方\n案\n其他业务 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "其他业务",
+          "basis": "其中：对外收入",
+          "raw": "39,228,838,174.44",
+          "unit": "元",
+          "value": "39228838174.44",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 140,
+            "char_end": 205,
+            "verbatim_quote": "其中：对外收\n入\n17,736,195,892.99 39,228,838,174.44 - 302,346,783,918.30"
+          },
+          "header_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 31,
+            "char_end": 59,
+            "verbatim_quote": "分部信息\n全屋用水解决方\n案\n其他业务 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "全屋用水解决方案",
+          "basis": "分部间收入",
+          "raw": "227,966,541.31",
+          "unit": "元",
+          "value": "227966541.31",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 206,
+            "char_end": 265,
+            "verbatim_quote": "分部间收入 227,966,541.31 97,156,448,041.87 -98,259,918,579.65 -"
+          },
+          "header_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 31,
+            "char_end": 59,
+            "verbatim_quote": "分部信息\n全屋用水解决方\n案\n其他业务 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "其他业务",
+          "basis": "分部间收入",
+          "raw": "97,156,448,041.87",
+          "unit": "元",
+          "value": "97156448041.87",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 206,
+            "char_end": 265,
+            "verbatim_quote": "分部间收入 227,966,541.31 97,156,448,041.87 -98,259,918,579.65 -"
+          },
+          "header_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 31,
+            "char_end": 59,
+            "verbatim_quote": "分部信息\n全屋用水解决方\n案\n其他业务 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "分部间抵销",
+          "basis": "分部间收入",
+          "raw": "-98,259,918,579.65",
+          "unit": "元",
+          "value": "-98259918579.65",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 206,
+            "char_end": 265,
+            "verbatim_quote": "分部间收入 227,966,541.31 97,156,448,041.87 -98,259,918,579.65 -"
+          },
+          "header_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 31,
+            "char_end": 59,
+            "verbatim_quote": "分部信息\n全屋用水解决方\n案\n其他业务 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "全屋用水解决方案",
+          "basis": "分部利润",
+          "raw": "2,417,663,798.14",
+          "unit": "元",
+          "value": "2417663798.14",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 415,
+            "verbatim_quote": "分部利润 2,417,663,798.14 354,290,373.43 50,074,264.13 20,768,354,883.57"
+          },
+          "header_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 31,
+            "char_end": 59,
+            "verbatim_quote": "分部信息\n全屋用水解决方\n案\n其他业务 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "其他业务",
+          "basis": "分部利润",
+          "raw": "354,290,373.43",
+          "unit": "元",
+          "value": "354290373.43",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 415,
+            "verbatim_quote": "分部利润 2,417,663,798.14 354,290,373.43 50,074,264.13 20,768,354,883.57"
+          },
+          "header_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 31,
+            "char_end": 59,
+            "verbatim_quote": "分部信息\n全屋用水解决方\n案\n其他业务 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "分部间抵销",
+          "basis": "分部利润",
+          "raw": "50,074,264.13",
+          "unit": "元",
+          "value": "50074264.13",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 415,
+            "verbatim_quote": "分部利润 2,417,663,798.14 354,290,373.43 50,074,264.13 20,768,354,883.57"
+          },
+          "header_span": {
+            "physical_page": 224,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 31,
+            "char_end": 59,
+            "verbatim_quote": "分部信息\n全屋用水解决方\n案\n其他业务 分部间抵销 合计"
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "haier_2026h1",
+      "source_path": "data/w0_2/v1/raw/haier_2026h1.pdf",
+      "source_sha256": "fe5814830fac441f9f71b77472c1090ee451d2cf411ad3ce0da469ffb898ed97",
+      "period_end": "2026-06-30",
+      "fields": [
+        {
+          "member": "智慧生活电器",
+          "basis": "分部收入",
+          "raw": "89,649,834,178.86",
+          "unit": "元",
+          "value": "89649834178.86",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 140,
+            "char_end": 236,
+            "verbatim_quote": "分部收入 89,649,834,178.86 45,362,450,419.85 42,346,446,219.04 -25,243,680,580.12 152,115,050,237.63"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_1"
+        },
+        {
+          "member": "智慧暖通方案",
+          "basis": "分部收入",
+          "raw": "45,362,450,419.85",
+          "unit": "元",
+          "value": "45362450419.85",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 140,
+            "char_end": 236,
+            "verbatim_quote": "分部收入 89,649,834,178.86 45,362,450,419.85 42,346,446,219.04 -25,243,680,580.12 152,115,050,237.63"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_2"
+        },
+        {
+          "member": "智慧家庭生态及其他",
+          "basis": "分部收入",
+          "raw": "42,346,446,219.04",
+          "unit": "元",
+          "value": "42346446219.04",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 140,
+            "char_end": 236,
+            "verbatim_quote": "分部收入 89,649,834,178.86 45,362,450,419.85 42,346,446,219.04 -25,243,680,580.12 152,115,050,237.63"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_3"
+        },
+        {
+          "member": "分部间抵销",
+          "basis": "分部收入",
+          "raw": "-25,243,680,580.12",
+          "unit": "元",
+          "value": "-25243680580.12",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 140,
+            "char_end": 236,
+            "verbatim_quote": "分部收入 89,649,834,178.86 45,362,450,419.85 42,346,446,219.04 -25,243,680,580.12 152,115,050,237.63"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          },
+          "legacy_field_id": "seg_rev_4"
+        },
+        {
+          "member": "智慧生活电器",
+          "basis": "其中：对外收入",
+          "raw": "89,356,378,603.19",
+          "unit": "元",
+          "value": "89356378603.19",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 237,
+            "char_end": 317,
+            "verbatim_quote": "其中：对外收入 89,356,378,603.19 45,028,171,651.55 17,730,499,982.89 152,115,050,237.63"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "智慧暖通方案",
+          "basis": "其中：对外收入",
+          "raw": "45,028,171,651.55",
+          "unit": "元",
+          "value": "45028171651.55",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 237,
+            "char_end": 317,
+            "verbatim_quote": "其中：对外收入 89,356,378,603.19 45,028,171,651.55 17,730,499,982.89 152,115,050,237.63"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "智慧家庭生态及其他",
+          "basis": "其中：对外收入",
+          "raw": "17,730,499,982.89",
+          "unit": "元",
+          "value": "17730499982.89",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 237,
+            "char_end": 317,
+            "verbatim_quote": "其中：对外收入 89,356,378,603.19 45,028,171,651.55 17,730,499,982.89 152,115,050,237.63"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "智慧生活电器",
+          "basis": "分部间收入",
+          "raw": "293,455,575.67",
+          "unit": "元",
+          "value": "293455575.67",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 318,
+            "char_end": 390,
+            "verbatim_quote": "分部间收入 293,455,575.67 334,278,768.30 24,615,946,236.15 -25,243,680,580.12"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "智慧暖通方案",
+          "basis": "分部间收入",
+          "raw": "334,278,768.30",
+          "unit": "元",
+          "value": "334278768.30",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 318,
+            "char_end": 390,
+            "verbatim_quote": "分部间收入 293,455,575.67 334,278,768.30 24,615,946,236.15 -25,243,680,580.12"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "智慧家庭生态及其他",
+          "basis": "分部间收入",
+          "raw": "24,615,946,236.15",
+          "unit": "元",
+          "value": "24615946236.15",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 318,
+            "char_end": 390,
+            "verbatim_quote": "分部间收入 293,455,575.67 334,278,768.30 24,615,946,236.15 -25,243,680,580.12"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "分部间抵销",
+          "basis": "分部间收入",
+          "raw": "-25,243,680,580.12",
+          "unit": "元",
+          "value": "-25243680580.12",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 318,
+            "char_end": 390,
+            "verbatim_quote": "分部间收入 293,455,575.67 334,278,768.30 24,615,946,236.15 -25,243,680,580.12"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "智慧生活电器",
+          "basis": "分部利润",
+          "raw": "8,181,462,891.22",
+          "unit": "元",
+          "value": "8181462891.22",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 489,
+            "char_end": 574,
+            "verbatim_quote": "分部利润 8,181,462,891.22 4,567,122,385.72 -173,673,957.27 1,582,864.14 12,576,494,183.81"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "智慧暖通方案",
+          "basis": "分部利润",
+          "raw": "4,567,122,385.72",
+          "unit": "元",
+          "value": "4567122385.72",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 489,
+            "char_end": 574,
+            "verbatim_quote": "分部利润 8,181,462,891.22 4,567,122,385.72 -173,673,957.27 1,582,864.14 12,576,494,183.81"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "智慧家庭生态及其他",
+          "basis": "分部利润",
+          "raw": "-173,673,957.27",
+          "unit": "元",
+          "value": "-173673957.27",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 489,
+            "char_end": 574,
+            "verbatim_quote": "分部利润 8,181,462,891.22 4,567,122,385.72 -173,673,957.27 1,582,864.14 12,576,494,183.81"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          }
+        },
+        {
+          "member": "分部间抵销",
+          "basis": "分部利润",
+          "raw": "1,582,864.14",
+          "unit": "元",
+          "value": "1582864.14",
+          "status": "observed",
+          "source_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 489,
+            "char_end": 574,
+            "verbatim_quote": "分部利润 8,181,462,891.22 4,567,122,385.72 -173,673,957.27 1,582,864.14 12,576,494,183.81"
+          },
+          "header_span": {
+            "physical_page": 172,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 102,
+            "char_end": 139,
+            "verbatim_quote": "分部信息 智慧生活电器 智慧暖通方案 智慧家庭生态及其他 分部间抵销 合计"
+          }
+        }
+      ]
+    }
+  ]
+}

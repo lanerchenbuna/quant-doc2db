@@ -1,0 +1,36 @@
+--- a/quant_doc2db/evaluation/benchmark.py
++++ b/quant_doc2db/evaluation/benchmark.py
+@@ -196,7 +196,6 @@
+     replay_only: bool = False,
+     document_ids: list[str] | None = None,
+     corpus_dir: Path | None = None,
+-    include_final_receipt: bool = False,
+ ) -> dict[str, Any]:
+     if provider == "openai" and not (base_url and model_name):
+         raise ValueError("MODEL_AND_ENDPOINT_REQUIRED")
+@@ -468,12 +467,6 @@
+                 for n in final_report.normalized_items
+                 if n.metric_id == "revenue"
+             ]
+-            if include_final_receipt:
+-                row["verified_payload"] = {
+-                    "bundle": final.model_dump(mode="json"),
+-                    "report": final_report.model_dump(mode="json"),
+-                    "anchors": entity_anchors.model_dump(mode="json"),
+-                }
+             newly_correct = sorted(scores[2].correct - scores[1].correct)
+             lost_correct = sorted(scores[1].correct - scores[2].correct)
+             fixed += len(newly_correct)
+@@ -616,10 +609,8 @@
+             "filings": len(corpus),
+             "selected_filings": total_selected,
+             "requested_document_ids": document_ids,
+-            "selection": metadata.get(
+-                "selection", metadata.get("evaluation_partition", "unspecified")
+-            ),
+-            "cn_labels": metadata.get("cn_labels", sorted({e["label_quality"] for e in corpus})),
++            "selection": metadata["selection"],
++            "cn_labels": metadata["cn_labels"],
+         },
+         "completed_without_errors": all(r["error"] is None for r in rows),
+         "live_calls": sum(not a["cached"] for a in calls),

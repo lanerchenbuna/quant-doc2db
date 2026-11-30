@@ -1,0 +1,145 @@
+{
+  "schema_version": "cn_segment_amendment.v1",
+  "chains": [
+    {
+      "code": "600168",
+      "period_end": "2023-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "member": "本部业务报告分部",
+      "metric": "profit_before_tax",
+      "basis": "财务报告分部附注，利润总额（亏损）",
+      "domain_type": "footnote_schedule",
+      "notice": {
+        "code": "600168",
+        "name": "武汉控股",
+        "announcement_id": "1220040784",
+        "title": "武汉三镇实业控股股份有限公司2023年年度报告更正公告",
+        "exchange": "SH",
+        "date": "2024-05-14",
+        "precision": "date",
+        "public_available_at": "2024-05-15T00:00:00+08:00",
+        "announcement_time_ms": 1715616000000,
+        "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600168&announcementId=1220040784",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220040784.PDF",
+        "sha256": "18c27d9f1864230944c8811eaf57839e88c11b9b54331788f62117e0123f5d9a",
+        "catalog_entry_sha256": "f9600afca0278b2889b22b0b74593ecf79c413a6822e3424c074b11ee314f19f"
+      },
+      "versions": [
+        {
+          "source": {
+            "code": "600168",
+            "name": "武汉控股",
+            "announcement_id": "1219429071",
+            "title": "武汉三镇实业控股股份有限公司2023年年度报告（全文）",
+            "exchange": "SH",
+            "date": "2024-03-28",
+            "precision": "date",
+            "public_available_at": "2024-03-29T00:00:00+08:00",
+            "announcement_time_ms": 1711555200000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600168&announcementId=1219429071",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219429071.PDF",
+            "sha256": "ceca8adbe7f7565db11bf1e373216805dcc18acaba6c7e38b34800354bd0a033",
+            "catalog_entry_sha256": "662806c7d8f35aa14a2f6d20bfc8f3206460a5b35d1a51242d0b10b5cb6ca7ac"
+          },
+          "raw_value": "84,806,954.55",
+          "raw_unit": "元",
+          "normalized_value": "84806954.55",
+          "evidence": [
+            {
+              "physical_page": 263,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 741,
+              "char_end": 770,
+              "verbatim_quote": "五、\n利润\n总额\n（亏\n损）\n84,806,\n954.55"
+            },
+            {
+              "physical_page": 263,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 34,
+              "char_end": 59,
+              "verbatim_quote": "单位：元 币种：人民币\n项目\n本部业\n务报告\n分部"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 2,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 191,
+            "char_end": 221,
+            "verbatim_quote": "五、\n利润\n总额\n（亏\n损）\n84,806\n,954.5\n5"
+          },
+          "source_kind": "annual_full_text",
+          "bounded_cell": {
+            "physical_page": 263,
+            "bbox": [
+              118.58,
+              494.589995,
+              168.14000000000001,
+              563.1100099999999
+            ],
+            "header": "本部业务报告分部",
+            "row": "五、利润总额（亏损）",
+            "raw_cell": "84,806,\n954.55"
+          }
+        },
+        {
+          "source": {
+            "code": "600168",
+            "name": "武汉控股",
+            "announcement_id": "1220040786",
+            "title": "武汉三镇实业控股股份有限公司2023年年度报告（更正后）",
+            "exchange": "SH",
+            "date": "2024-05-14",
+            "precision": "date",
+            "public_available_at": "2024-05-15T00:00:00+08:00",
+            "announcement_time_ms": 1715616000000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600168&announcementId=1220040786",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220040786.PDF",
+            "sha256": "99be426a1c3b3aa6fac519f669858846e4b032356e99a2920458f08521b677bd",
+            "catalog_entry_sha256": "ea471d4ae4e617fa49d0df68c82f2bd5c3aef0e7bf41533e49c6ff50ad725a8b"
+          },
+          "raw_value": "84,012,455.27",
+          "raw_unit": "元",
+          "normalized_value": "84012455.27",
+          "evidence": [
+            {
+              "physical_page": 263,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 741,
+              "char_end": 770,
+              "verbatim_quote": "五、\n利润\n总额\n（亏\n损）\n84,012,\n455.27"
+            },
+            {
+              "physical_page": 263,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 34,
+              "char_end": 59,
+              "verbatim_quote": "单位：元 币种：人民币\n项目\n本部业\n务报告\n分部"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 3,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 268,
+            "char_end": 298,
+            "verbatim_quote": "五、\n利润\n总额\n（亏\n损）\n84,012\n,455.2\n7"
+          },
+          "source_kind": "annual_full_text",
+          "bounded_cell": {
+            "physical_page": 263,
+            "bbox": [
+              118.58,
+              494.589995,
+              168.14000000000001,
+              563.1100099999999
+            ],
+            "header": "本部业务报告分部",
+            "row": "五、利润总额（亏损）",
+            "raw_cell": "84,012,\n455.27"
+          }
+        }
+      ],
+      "supersedes": "1219429071"
+    }
+  ]
+}

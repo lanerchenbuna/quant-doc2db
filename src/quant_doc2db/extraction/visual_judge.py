@@ -22,6 +22,7 @@ from typing import TYPE_CHECKING, Any, Literal, Protocol, cast
 from uuid import uuid4
 
 import pdfplumber
+from PIL import Image
 
 from quant_doc2db.contracts.generalized import (
     DimensionalFactBundle,
@@ -265,6 +266,56 @@ class VisualCropVerifier:
                     "dpi": 150,
                     "pdf_sha256": ir.source_bytes_sha256,
                 }
+                header_pages = sorted(
+                    {
+                        c.physical_page
+                        for o in visible
+                        for c in o.item.cell_evidence
+                        if c.physical_page != page
+                    }
+                )
+                if header_pages:
+                    panels = []
+                    coordinates = []
+                    for pg in [*header_pages, page]:
+                        native_boxes = [
+                            ir.resolve(c).native_bbox
+                            for o in visible
+                            for c in o.item.cell_evidence
+                            if c.physical_page == pg
+                        ]
+                        p = pdf.pages[pg - 1]
+                        bounds = (
+                            p.bbox[0],
+                            max(p.bbox[1], min(b[1] for b in native_boxes) - 14),
+                            p.bbox[2],
+                            min(p.bbox[3], max(b[3] for b in native_boxes) + 10),
+                        )
+                        panel = p.crop(bounds).to_image(resolution=150).original.convert("RGB")
+                        panels.append(panel)
+                        coordinates.append(
+                            {
+                                "physical_page": pg,
+                                "native_bbox": list(bounds),
+                                "height_px": panel.height,
+                            }
+                        )
+                    sheet = Image.new(
+                        "RGB",
+                        (
+                            max(p.width for p in panels),
+                            sum(p.height for p in panels) + 20 * (len(panels) - 1),
+                        ),
+                        "white",
+                    )
+                    top = 0
+                    for panel in panels:
+                        sheet.paste(panel, (0, top))
+                        top += panel.height + 20
+                    buf = io.BytesIO()
+                    sheet.save(buf, format="PNG")
+                    crop = buf.getvalue()
+                    crop_context["ordered_page_panels"] = coordinates
         prompt = """Audit one proposed segment reconciliation edit against the original table.
 Select exactly one of the listed keys ONLY if its caption, metric, reporting period and role
 are supported by the source. For an image verify the row and column visually. A subtotal or

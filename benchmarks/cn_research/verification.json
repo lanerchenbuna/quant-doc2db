@@ -1,0 +1,53 @@
+{
+  "verified_on": "2026-11-30",
+  "main_snapshot_sha256": "6c92db83ffabc529d04cfb0e5187e9524d8380b53b9c9aef25d9c7cdd4774038",
+  "addendum_sha256": "4e4dba04a78d6252a9d1e688d9667e05789cca5d3c5dcfb47b3a16e5e0972f14",
+  "pipeline_code_sha256": "37aec93a46c6e4dda9578a99b948ca7ad8341672e7979952b01486e2eddb3459",
+  "rules_sha256": "81739340ded1f70dd08971cb2ba2a6824a3cc24305960add8091444cd5d470cc",
+  "prompt_sha256": "b0ec72e88323bae947c5db6ddab61fd7e954bf882e39b26c309fafa24e92a320",
+  "commands": {
+    "./init.sh": {
+      "passed": 448,
+      "skipped_for_disposable_postgres": 46,
+      "strict_mypy_files": 178
+    },
+    "CN_RESEARCH_REQUIRE_ORIGINALS=1 ./scripts/check_database.sh": {
+      "postgres": "17.12",
+      "passed": 46,
+      "issuer_revision_chains": 6,
+      "queries_per_backend": 72,
+      "matching_queries": 72,
+      "unordered_conflicts_rejected_per_backend": 6
+    },
+    "./scripts/check_clean_install.sh": "passed",
+    "./scripts/reproduce_benchmark.sh": {
+      "evaluations": 70,
+      "live_calls": 0
+    },
+    "./scripts/reproduce_benchmark.sh --release-check": {
+      "evaluations": 100,
+      "live_calls": 0
+    },
+    "./scripts/reproduce_cn_research.sh": {
+      "targets": 104,
+      "snapshots_and_metrics_verified": true,
+      "live_calls": 0
+    },
+    "./scripts/reproduce_cn_research.sh --from-originals": {
+      "heldout_originals": 24,
+      "source_inventory": 48,
+      "legacy_reports": 8,
+      "deterministic_controls": 24,
+      "matched_replayed_filings": 24,
+      "live_calls": 0
+    },
+    "quant-doc2db benchmark run --replay-only (frozen CN cohort)": {
+      "complete_filings": 24,
+      "identical_filing_outputs": 24,
+      "cached_calls": 24,
+      "live_calls": 0
+    }
+  },
+  "business_accepted": false,
+  "independent_human_reviews": 0
+}

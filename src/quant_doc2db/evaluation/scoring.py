@@ -53,7 +53,11 @@ def score_output(
     )
     for item in report.normalized_items:
         obs = observations[item.item_id]
-        if item.metric_id != "revenue" or obs.value_status not in {"observed", "not_applicable"}:
+        if item.metric_id not in {
+            g.get("metric_id", "revenue") for g in gold.values()
+        } or obs.value_status not in {"observed", "not_applicable", "not_reported"}:
+            continue
+        if obs.value_status == "not_reported" and not (obs.span_evidence or obs.cell_evidence):
             continue
         predicted += 1
         is_grounded = grounds.get(item.item_id, False)
@@ -63,6 +67,7 @@ def score_output(
             key
             for key, g in gold.items()
             if key not in used
+            and g.get("metric_id", "revenue") == item.metric_id
             and g["semantic_role"] == item.semantic_role
             and (
                 not g.get("evidence_row_marker")
@@ -77,6 +82,14 @@ def score_output(
             and (
                 (g["value_status"] == "not_applicable" and item.value_status == "not_applicable")
                 or aliases.intersection(identity(a) for a in g["aliases"])
+                # Multi-metric corpora store the original column caption separately
+                # from the legacy caption-with-row-suffix aliases. Metric identity
+                # is already required above; never equate different profit concepts.
+                or (
+                    item.metric_id != "revenue"
+                    and g.get("member") is not None
+                    and identity(str(g["member"])) in aliases
+                )
             )
         ]
         if len(matches) != 1 or not context_ok:
@@ -86,7 +99,7 @@ def score_output(
         used.add(key)
         expected = gold[key]
         value_ok = item.value_status == expected["value_status"] and (
-            item.value_status == "not_applicable"
+            item.value_status in {"not_applicable", "not_reported"}
             or item.normalized_value == Decimal(expected["value"])
         )
         if value_ok:

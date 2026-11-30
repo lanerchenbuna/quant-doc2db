@@ -1,0 +1,3498 @@
+{
+  "schema_version": "benchmark_corpus.v2",
+  "evaluation_partition": "heldout",
+  "reader": "agent",
+  "independent_human_reviews": 0,
+  "transcript": "PDFium full physical page, get_text_bounded, CRLF to LF, zero-based Unicode offsets",
+  "documents": [
+    {
+      "document_id": "cn_000716_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:000716",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "食品制造业",
+      "source_sha256": "9bbd0ba6346b96b1197bde153391934fd72dbc681c02a71be531c842b3e8daed",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223279440.PDF",
+      "source_path": "artifacts/cn-research/originals/1223279440.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "食品业",
+          "aliases": [
+            "食品业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "1,793,140,500.79",
+          "raw_unit": "元",
+          "value": "1793140500.79",
+          "source_span": {
+            "document_version_id": "e4ee8208-0697-503c-a6c4-c8531c61ca9a",
+            "physical_page": 215,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 70,
+            "char_end": 137,
+            "verbatim_quote": "营业收入 1,793,140,500.79 699,379,566.36 28,009,042.46 2,464,511,024.69"
+          },
+          "header_span": {
+            "document_version_id": "e4ee8208-0697-503c-a6c4-c8531c61ca9a",
+            "physical_page": 215,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 50,
+            "char_end": 69,
+            "verbatim_quote": "项目 食品业 电商业 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f002",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "电商业",
+          "aliases": [
+            "电商业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "699,379,566.36",
+          "raw_unit": "元",
+          "value": "699379566.36",
+          "source_span": {
+            "document_version_id": "e4ee8208-0697-503c-a6c4-c8531c61ca9a",
+            "physical_page": 215,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 70,
+            "char_end": 137,
+            "verbatim_quote": "营业收入 1,793,140,500.79 699,379,566.36 28,009,042.46 2,464,511,024.69"
+          },
+          "header_span": {
+            "document_version_id": "e4ee8208-0697-503c-a6c4-c8531c61ca9a",
+            "physical_page": 215,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 50,
+            "char_end": 69,
+            "verbatim_quote": "项目 食品业 电商业 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f003",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "member": "分部间抵销",
+          "aliases": [
+            "分部间抵销"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "28,009,042.46",
+          "raw_unit": "元",
+          "value": "-28009042.46",
+          "source_span": {
+            "document_version_id": "e4ee8208-0697-503c-a6c4-c8531c61ca9a",
+            "physical_page": 215,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 70,
+            "char_end": 137,
+            "verbatim_quote": "营业收入 1,793,140,500.79 699,379,566.36 28,009,042.46 2,464,511,024.69"
+          },
+          "header_span": {
+            "document_version_id": "e4ee8208-0697-503c-a6c4-c8531c61ca9a",
+            "physical_page": 215,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 50,
+            "char_end": 69,
+            "verbatim_quote": "项目 食品业 电商业 分部间抵销 合计"
+          },
+          "signed_as": "deduction"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_000716_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:000716",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "食品制造业",
+      "source_sha256": "af210936808c12945c772e94fcb8c17591558eaa21f5d179c0535ae8fd277854",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225216958.PDF",
+      "source_path": "artifacts/cn-research/originals/1225216958.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "食品业",
+          "aliases": [
+            "食品业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "1,509,344,545.68",
+          "raw_unit": "元",
+          "value": "1509344545.68",
+          "source_span": {
+            "document_version_id": "f70c4b5a-5d71-5686-981c-4b468917d54a",
+            "physical_page": 241,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 406,
+            "char_end": 473,
+            "verbatim_quote": "营业收入 1,509,344,545.68 797,417,421.00 50,414,908.58 2,256,347,058.10"
+          },
+          "header_span": {
+            "document_version_id": "f70c4b5a-5d71-5686-981c-4b468917d54a",
+            "physical_page": 241,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 386,
+            "char_end": 405,
+            "verbatim_quote": "项目 食品业 电商业 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f002",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "电商业",
+          "aliases": [
+            "电商业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "797,417,421.00",
+          "raw_unit": "元",
+          "value": "797417421.00",
+          "source_span": {
+            "document_version_id": "f70c4b5a-5d71-5686-981c-4b468917d54a",
+            "physical_page": 241,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 406,
+            "char_end": 473,
+            "verbatim_quote": "营业收入 1,509,344,545.68 797,417,421.00 50,414,908.58 2,256,347,058.10"
+          },
+          "header_span": {
+            "document_version_id": "f70c4b5a-5d71-5686-981c-4b468917d54a",
+            "physical_page": 241,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 386,
+            "char_end": 405,
+            "verbatim_quote": "项目 食品业 电商业 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f003",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "member": "分部间抵销",
+          "aliases": [
+            "分部间抵销"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "50,414,908.58",
+          "raw_unit": "元",
+          "value": "-50414908.58",
+          "source_span": {
+            "document_version_id": "f70c4b5a-5d71-5686-981c-4b468917d54a",
+            "physical_page": 241,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 406,
+            "char_end": 473,
+            "verbatim_quote": "营业收入 1,509,344,545.68 797,417,421.00 50,414,908.58 2,256,347,058.10"
+          },
+          "header_span": {
+            "document_version_id": "f70c4b5a-5d71-5686-981c-4b468917d54a",
+            "physical_page": 241,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 386,
+            "char_end": 405,
+            "verbatim_quote": "项目 食品业 电商业 分部间抵销 合计"
+          },
+          "signed_as": "deduction"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_001215_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:001215",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "食品制造业",
+      "source_sha256": "6ee6725a0dfa433d2b0f172c9324354b88fba6d8b4357dd7fdc12a622eb29d7d",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223329187.PDF",
+      "source_path": "artifacts/cn-research/originals/1223329187.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "报告分部",
+          "aliases": [
+            "报告分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "8d1cb6b9-a541-5f4b-a609-293b926eab3f",
+            "physical_page": 143,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 32,
+            "char_end": 48,
+            "verbatim_quote": "十八、母公司财务报表主要项目注释"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_001215_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:001215",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "食品制造业",
+      "source_sha256": "356412cd84804f1b64b9a3f45f8f7d7c66a0883df58fe43bbc94905734ab5604",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178817.PDF",
+      "source_path": "artifacts/cn-research/originals/1225178817.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "单一经营分部",
+          "aliases": [
+            "单一经营分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_applicable",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "50da5f50-4099-5351-87ca-7794a8012a86",
+            "physical_page": 141,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 180,
+            "char_end": 218,
+            "verbatim_quote": "系以速冻食品供应及相关业务整体运营为基础，亦是本集团内部报告的唯一经营分部。"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_600305_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:600305",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "食品制造业",
+      "source_sha256": "11fc1afe0f2e295a95e7d1247e258d6b862e79e090f2ed231bd9c38f5ebc3e5e",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-22/1223193060.PDF",
+      "source_path": "artifacts/cn-research/originals/1223193060.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "报告分部",
+          "aliases": [
+            "报告分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "93b33b85-fa35-58ba-a735-fa6d7481fd9e",
+            "physical_page": 229,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 559,
+            "char_end": 576,
+            "verbatim_quote": "十九、 母公司财务报表主要项目注释"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_600305_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:600305",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "食品制造业",
+      "source_sha256": "e3f51d6521de8b340cb98b774b6b255e5397e565ea3a3599f1e7f5bfe22ecd91",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103121.PDF",
+      "source_path": "artifacts/cn-research/originals/1225103121.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "报告分部",
+          "aliases": [
+            "报告分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "bbd4225a-ade9-5c27-9bc5-49a62af61c2a",
+            "physical_page": 281,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 127,
+            "char_end": 145,
+            "verbatim_quote": "报告分部的财务信息\n□适用 √不适用"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_605180_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:605180",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "纺织业",
+      "source_sha256": "a884ea39ac3b08cbb36fedbe7fb5baede363a911e693b7b1ff46fc71c508b0bc",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223281267.PDF",
+      "source_path": "artifacts/cn-research/originals/1223281267.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "单一经营分部",
+          "aliases": [
+            "单一经营分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_applicable",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "d73b81fc-8d14-5f3a-a667-4e0a41a5a7f0",
+            "physical_page": 190,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 274,
+            "char_end": 289,
+            "verbatim_quote": "因此，本公司无需披露分部信息。"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_605180_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:605180",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "纺织业",
+      "source_sha256": "22eeb3403ab70d5b4cd761eab604e8b4dba78562737bd93f29276ffe82474b05",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225225340.PDF",
+      "source_path": "artifacts/cn-research/originals/1225225340.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "产业用纺织品",
+          "aliases": [
+            "产业用纺织品"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "299,309,713.60",
+          "raw_unit": "元",
+          "value": "299309713.60",
+          "source_span": {
+            "document_version_id": "b5860f0e-63fe-5d54-849a-fce29bc63d5b",
+            "physical_page": 187,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 88,
+            "char_end": 136,
+            "verbatim_quote": "营业收入 299,309,713.60 49,741,405.33 349,051,118.93"
+          },
+          "header_span": {
+            "document_version_id": "b5860f0e-63fe-5d54-849a-fce29bc63d5b",
+            "physical_page": 187,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 68,
+            "char_end": 87,
+            "verbatim_quote": "项目 产业用纺织品 塑料薄膜制品 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f002",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "塑料薄膜制品",
+          "aliases": [
+            "塑料薄膜制品"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "49,741,405.33",
+          "raw_unit": "元",
+          "value": "49741405.33",
+          "source_span": {
+            "document_version_id": "b5860f0e-63fe-5d54-849a-fce29bc63d5b",
+            "physical_page": 187,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 88,
+            "char_end": 136,
+            "verbatim_quote": "营业收入 299,309,713.60 49,741,405.33 349,051,118.93"
+          },
+          "header_span": {
+            "document_version_id": "b5860f0e-63fe-5d54-849a-fce29bc63d5b",
+            "physical_page": 187,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 68,
+            "char_end": 87,
+            "verbatim_quote": "项目 产业用纺织品 塑料薄膜制品 合计"
+          },
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_603073_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:603073",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "纺织业",
+      "source_sha256": "5f1d8b99ba56250bb1722ed50f9e8794f71677db32a874240b1e20db47dcf91c",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223368630.PDF",
+      "source_path": "artifacts/cn-research/originals/1223368630.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "单一经营分部",
+          "aliases": [
+            "单一经营分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_applicable",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "7eeeb864-d17e-5adb-a045-10e3c1aeffb2",
+            "physical_page": 190,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 320,
+            "char_end": 360,
+            "verbatim_quote": "公司将此业务视作为一个整体实施管理、评估经营成果。因此，本公司无需披露分部信息。"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_603073_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:603073",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "纺织业",
+      "source_sha256": "389794b51ed39d20c1722c7d3d1d0962af7ba5666d6cff3242304eb1e82b7f78",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208824.PDF",
+      "source_path": "artifacts/cn-research/originals/1225208824.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "单一经营分部",
+          "aliases": [
+            "单一经营分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_applicable",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "f5b13fa9-79aa-5d48-8ac3-a4f50ed599fe",
+            "physical_page": 181,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 147,
+            "char_end": 187,
+            "verbatim_quote": "公司将此业务视作为一个整体实施管理、评估经营成果。因此，本公司无需披露分部信息。"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_605080_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:605080",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "纺织业",
+      "source_sha256": "4dade34c6835bf535c83c78f3b34d734c1177cb3ca58dd4d2a95337366d57607",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223380347.PDF",
+      "source_path": "artifacts/cn-research/originals/1223380347.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "报告分部",
+          "aliases": [
+            "报告分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "c140e2dd-e4fa-5364-86c7-6d5005593b54",
+            "physical_page": 211,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 160,
+            "char_end": 178,
+            "verbatim_quote": "报告分部的财务信息\n□适用 √不适用"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_605080_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:605080",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "纺织业",
+      "source_sha256": "e80770d4fc667716bf0e436dffe117a79d703af1cf3953f9ac0972abf41f0082",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225219388.PDF",
+      "source_path": "artifacts/cn-research/originals/1225219388.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "报告分部",
+          "aliases": [
+            "报告分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "9f0f29f0-9250-5d03-9dcd-abb203035ccc",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 450,
+            "char_end": 468,
+            "verbatim_quote": "报告分部的财务信息\n□适用 √不适用"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_600103_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:600103",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "造纸和纸制品业",
+      "source_sha256": "19d8f6bb51ff9756d972dba87e3402a24977db3f742274b9df218b173ae6df0d",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-15/1223095227.PDF",
+      "source_path": "artifacts/cn-research/originals/1223095227.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "纸浆行业",
+          "aliases": [
+            "纸浆行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "182,296.23",
+          "raw_unit": "万元",
+          "value": "1822962300.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 504,
+            "char_end": 612,
+            "verbatim_quote": "营业收入 182,296.23 34,482.92 31,022.67 13,719.66 1,848.02 16,194.02 4,969.35 8.55 5,360.91 29,862.65 260,039.68"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f002",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "纸制品加工行业",
+          "aliases": [
+            "纸制品加工行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "34,482.92",
+          "raw_unit": "万元",
+          "value": "344829200.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 504,
+            "char_end": 612,
+            "verbatim_quote": "营业收入 182,296.23 34,482.92 31,022.67 13,719.66 1,848.02 16,194.02 4,969.35 8.55 5,360.91 29,862.65 260,039.68"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f003",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "医药行业",
+          "aliases": [
+            "医药行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "31,022.67",
+          "raw_unit": "万元",
+          "value": "310226700.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 504,
+            "char_end": 612,
+            "verbatim_quote": "营业收入 182,296.23 34,482.92 31,022.67 13,719.66 1,848.02 16,194.02 4,969.35 8.55 5,360.91 29,862.65 260,039.68"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f004",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "光电子行业",
+          "aliases": [
+            "光电子行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "13,719.66",
+          "raw_unit": "万元",
+          "value": "137196600.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 504,
+            "char_end": 612,
+            "verbatim_quote": "营业收入 182,296.23 34,482.92 31,022.67 13,719.66 1,848.02 16,194.02 4,969.35 8.55 5,360.91 29,862.65 260,039.68"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f005",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "营林行业",
+          "aliases": [
+            "营林行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "1,848.02",
+          "raw_unit": "万元",
+          "value": "18480200.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 504,
+            "char_end": 612,
+            "verbatim_quote": "营业收入 182,296.23 34,482.92 31,022.67 13,719.66 1,848.02 16,194.02 4,969.35 8.55 5,360.91 29,862.65 260,039.68"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f006",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "商贸行业",
+          "aliases": [
+            "商贸行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "16,194.02",
+          "raw_unit": "万元",
+          "value": "161940200.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 504,
+            "char_end": 612,
+            "verbatim_quote": "营业收入 182,296.23 34,482.92 31,022.67 13,719.66 1,848.02 16,194.02 4,969.35 8.55 5,360.91 29,862.65 260,039.68"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f007",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "机电维修安装行业",
+          "aliases": [
+            "机电维修安装行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "4,969.35",
+          "raw_unit": "万元",
+          "value": "49693500.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 504,
+            "char_end": 612,
+            "verbatim_quote": "营业收入 182,296.23 34,482.92 31,022.67 13,719.66 1,848.02 16,194.02 4,969.35 8.55 5,360.91 29,862.65 260,039.68"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f008",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "研究及技术服务行业",
+          "aliases": [
+            "研究及技术服务行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "8.55",
+          "raw_unit": "万元",
+          "value": "85500.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 504,
+            "char_end": 612,
+            "verbatim_quote": "营业收入 182,296.23 34,482.92 31,022.67 13,719.66 1,848.02 16,194.02 4,969.35 8.55 5,360.91 29,862.65 260,039.68"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f009",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "环保行业",
+          "aliases": [
+            "环保行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "5,360.91",
+          "raw_unit": "万元",
+          "value": "53609100.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 504,
+            "char_end": 612,
+            "verbatim_quote": "营业收入 182,296.23 34,482.92 31,022.67 13,719.66 1,848.02 16,194.02 4,969.35 8.55 5,360.91 29,862.65 260,039.68"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f010",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "member": "分部间抵销",
+          "aliases": [
+            "分部间抵销"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "29,862.65",
+          "raw_unit": "万元",
+          "value": "-298626500.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 504,
+            "char_end": 612,
+            "verbatim_quote": "营业收入 182,296.23 34,482.92 31,022.67 13,719.66 1,848.02 16,194.02 4,969.35 8.55 5,360.91 29,862.65 260,039.68"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "deduction"
+        },
+        {
+          "field_id": "f011",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "纸浆行业",
+          "aliases": [
+            "纸浆行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "10,658.63",
+          "raw_unit": "万元",
+          "value": "106586300.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 723,
+            "char_end": 816,
+            "verbatim_quote": "营业利润 10,658.63 -1,116.62 4,815.42 -1,202.88 186.80 139.95 91.39 -94.61 80.65 773.83 12,784.90"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f012",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "纸制品加工行业",
+          "aliases": [
+            "纸制品加工行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "-1,116.62",
+          "raw_unit": "万元",
+          "value": "-11166200.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 723,
+            "char_end": 816,
+            "verbatim_quote": "营业利润 10,658.63 -1,116.62 4,815.42 -1,202.88 186.80 139.95 91.39 -94.61 80.65 773.83 12,784.90"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f013",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "医药行业",
+          "aliases": [
+            "医药行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "4,815.42",
+          "raw_unit": "万元",
+          "value": "48154200.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 723,
+            "char_end": 816,
+            "verbatim_quote": "营业利润 10,658.63 -1,116.62 4,815.42 -1,202.88 186.80 139.95 91.39 -94.61 80.65 773.83 12,784.90"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f014",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "光电子行业",
+          "aliases": [
+            "光电子行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "-1,202.88",
+          "raw_unit": "万元",
+          "value": "-12028800.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 723,
+            "char_end": 816,
+            "verbatim_quote": "营业利润 10,658.63 -1,116.62 4,815.42 -1,202.88 186.80 139.95 91.39 -94.61 80.65 773.83 12,784.90"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f015",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "营林行业",
+          "aliases": [
+            "营林行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "186.80",
+          "raw_unit": "万元",
+          "value": "1868000.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 723,
+            "char_end": 816,
+            "verbatim_quote": "营业利润 10,658.63 -1,116.62 4,815.42 -1,202.88 186.80 139.95 91.39 -94.61 80.65 773.83 12,784.90"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f016",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "商贸行业",
+          "aliases": [
+            "商贸行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "139.95",
+          "raw_unit": "万元",
+          "value": "1399500.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 723,
+            "char_end": 816,
+            "verbatim_quote": "营业利润 10,658.63 -1,116.62 4,815.42 -1,202.88 186.80 139.95 91.39 -94.61 80.65 773.83 12,784.90"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f017",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "机电维修安装行业",
+          "aliases": [
+            "机电维修安装行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "91.39",
+          "raw_unit": "万元",
+          "value": "913900.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 723,
+            "char_end": 816,
+            "verbatim_quote": "营业利润 10,658.63 -1,116.62 4,815.42 -1,202.88 186.80 139.95 91.39 -94.61 80.65 773.83 12,784.90"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f018",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "研究及技术服务行业",
+          "aliases": [
+            "研究及技术服务行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "-94.61",
+          "raw_unit": "万元",
+          "value": "-946100.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 723,
+            "char_end": 816,
+            "verbatim_quote": "营业利润 10,658.63 -1,116.62 4,815.42 -1,202.88 186.80 139.95 91.39 -94.61 80.65 773.83 12,784.90"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f019",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "环保行业",
+          "aliases": [
+            "环保行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "80.65",
+          "raw_unit": "万元",
+          "value": "806500.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 723,
+            "char_end": 816,
+            "verbatim_quote": "营业利润 10,658.63 -1,116.62 4,815.42 -1,202.88 186.80 139.95 91.39 -94.61 80.65 773.83 12,784.90"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f020",
+          "metric_id": "operating_profit",
+          "semantic_role": "inter_segment_elimination",
+          "member": "分部间抵销",
+          "aliases": [
+            "分部间抵销（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "773.83",
+          "raw_unit": "万元",
+          "value": "-7738300.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 723,
+            "char_end": 816,
+            "verbatim_quote": "营业利润 10,658.63 -1,116.62 4,815.42 -1,202.88 186.80 139.95 91.39 -94.61 80.65 773.83 12,784.90"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "deduction"
+        },
+        {
+          "field_id": "f021",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "纸浆行业",
+          "aliases": [
+            "纸浆行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "7,440.13",
+          "raw_unit": "万元",
+          "value": "74401300.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 817,
+            "char_end": 905,
+            "verbatim_quote": "净利润 7,440.13 -1,125.47 4,241.66 -820.52 188.46 130.46 92.57 -94.61 80.88 776.71 9,356.85"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f022",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "纸制品加工行业",
+          "aliases": [
+            "纸制品加工行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "-1,125.47",
+          "raw_unit": "万元",
+          "value": "-11254700.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 817,
+            "char_end": 905,
+            "verbatim_quote": "净利润 7,440.13 -1,125.47 4,241.66 -820.52 188.46 130.46 92.57 -94.61 80.88 776.71 9,356.85"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f023",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "医药行业",
+          "aliases": [
+            "医药行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "4,241.66",
+          "raw_unit": "万元",
+          "value": "42416600.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 817,
+            "char_end": 905,
+            "verbatim_quote": "净利润 7,440.13 -1,125.47 4,241.66 -820.52 188.46 130.46 92.57 -94.61 80.88 776.71 9,356.85"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f024",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "光电子行业",
+          "aliases": [
+            "光电子行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "-820.52",
+          "raw_unit": "万元",
+          "value": "-8205200.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 817,
+            "char_end": 905,
+            "verbatim_quote": "净利润 7,440.13 -1,125.47 4,241.66 -820.52 188.46 130.46 92.57 -94.61 80.88 776.71 9,356.85"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f025",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "营林行业",
+          "aliases": [
+            "营林行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "188.46",
+          "raw_unit": "万元",
+          "value": "1884600.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 817,
+            "char_end": 905,
+            "verbatim_quote": "净利润 7,440.13 -1,125.47 4,241.66 -820.52 188.46 130.46 92.57 -94.61 80.88 776.71 9,356.85"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f026",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "商贸行业",
+          "aliases": [
+            "商贸行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "130.46",
+          "raw_unit": "万元",
+          "value": "1304600.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 817,
+            "char_end": 905,
+            "verbatim_quote": "净利润 7,440.13 -1,125.47 4,241.66 -820.52 188.46 130.46 92.57 -94.61 80.88 776.71 9,356.85"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f027",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "机电维修安装行业",
+          "aliases": [
+            "机电维修安装行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "92.57",
+          "raw_unit": "万元",
+          "value": "925700.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 817,
+            "char_end": 905,
+            "verbatim_quote": "净利润 7,440.13 -1,125.47 4,241.66 -820.52 188.46 130.46 92.57 -94.61 80.88 776.71 9,356.85"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f028",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "研究及技术服务行业",
+          "aliases": [
+            "研究及技术服务行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "-94.61",
+          "raw_unit": "万元",
+          "value": "-946100.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 817,
+            "char_end": 905,
+            "verbatim_quote": "净利润 7,440.13 -1,125.47 4,241.66 -820.52 188.46 130.46 92.57 -94.61 80.88 776.71 9,356.85"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f029",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "环保行业",
+          "aliases": [
+            "环保行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "80.88",
+          "raw_unit": "万元",
+          "value": "808800.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 817,
+            "char_end": 905,
+            "verbatim_quote": "净利润 7,440.13 -1,125.47 4,241.66 -820.52 188.46 130.46 92.57 -94.61 80.88 776.71 9,356.85"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f030",
+          "metric_id": "net_profit",
+          "semantic_role": "inter_segment_elimination",
+          "member": "分部间抵销",
+          "aliases": [
+            "分部间抵销（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "776.71",
+          "raw_unit": "万元",
+          "value": "-7767100.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 817,
+            "char_end": 905,
+            "verbatim_quote": "净利润 7,440.13 -1,125.47 4,241.66 -820.52 188.46 130.46 92.57 -94.61 80.88 776.71 9,356.85"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "deduction"
+        },
+        {
+          "field_id": "f031",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "商贸行业",
+          "aliases": [
+            "商贸行业（分部间交易收入）"
+          ],
+          "basis": "分部间交易收入",
+          "value_status": "observed",
+          "raw_value": "12,985.01",
+          "raw_unit": "万元",
+          "value": "129850100.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 930,
+            "char_end": 965,
+            "verbatim_quote": "剔除内部交易 12,985.01 万元后金额为 3,209.01 万元"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f032",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "商贸行业",
+          "aliases": [
+            "商贸行业（对外交易收入）"
+          ],
+          "basis": "对外交易收入",
+          "value_status": "observed",
+          "raw_value": "3,209.01",
+          "raw_unit": "万元",
+          "value": "32090100.00",
+          "source_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 930,
+            "char_end": 965,
+            "verbatim_quote": "剔除内部交易 12,985.01 万元后金额为 3,209.01 万元"
+          },
+          "header_span": {
+            "document_version_id": "957ef702-d754-566f-bfe5-0020570f0aca",
+            "physical_page": 225,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 187,
+            "char_end": 287,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目\n纸浆行\n业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电\n维修\n安装\n行业\n研究\n及技\n术服\n务行\n业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_600103_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:600103",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "造纸和纸制品业",
+      "source_sha256": "6865d58c27331e60d4db83632076baa3cf237769994df6c2aa6dfe51e97fc63c",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225099218.PDF",
+      "source_path": "artifacts/cn-research/originals/1225099218.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "纸浆行业",
+          "aliases": [
+            "纸浆行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "165,017.91",
+          "raw_unit": "万元",
+          "value": "1650179100.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 141,
+            "char_end": 243,
+            "verbatim_quote": "营业收入 165,017.91 29,403.23 30,377.59 20,695.02 3,066.77 9,263.96 6,991.46 6,379.51 29,296.43 241,899.02"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f002",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "纸制品加工行业",
+          "aliases": [
+            "纸制品加工行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "29,403.23",
+          "raw_unit": "万元",
+          "value": "294032300.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 141,
+            "char_end": 243,
+            "verbatim_quote": "营业收入 165,017.91 29,403.23 30,377.59 20,695.02 3,066.77 9,263.96 6,991.46 6,379.51 29,296.43 241,899.02"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f003",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "医药行业",
+          "aliases": [
+            "医药行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "30,377.59",
+          "raw_unit": "万元",
+          "value": "303775900.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 141,
+            "char_end": 243,
+            "verbatim_quote": "营业收入 165,017.91 29,403.23 30,377.59 20,695.02 3,066.77 9,263.96 6,991.46 6,379.51 29,296.43 241,899.02"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f004",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "光电子行业",
+          "aliases": [
+            "光电子行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "20,695.02",
+          "raw_unit": "万元",
+          "value": "206950200.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 141,
+            "char_end": 243,
+            "verbatim_quote": "营业收入 165,017.91 29,403.23 30,377.59 20,695.02 3,066.77 9,263.96 6,991.46 6,379.51 29,296.43 241,899.02"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f005",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "营林行业",
+          "aliases": [
+            "营林行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "3,066.77",
+          "raw_unit": "万元",
+          "value": "30667700.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 141,
+            "char_end": 243,
+            "verbatim_quote": "营业收入 165,017.91 29,403.23 30,377.59 20,695.02 3,066.77 9,263.96 6,991.46 6,379.51 29,296.43 241,899.02"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f006",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "商贸行业",
+          "aliases": [
+            "商贸行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "9,263.96",
+          "raw_unit": "万元",
+          "value": "92639600.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 141,
+            "char_end": 243,
+            "verbatim_quote": "营业收入 165,017.91 29,403.23 30,377.59 20,695.02 3,066.77 9,263.96 6,991.46 6,379.51 29,296.43 241,899.02"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f007",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "机电维修安装行业",
+          "aliases": [
+            "机电维修安装行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "6,991.46",
+          "raw_unit": "万元",
+          "value": "69914600.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 141,
+            "char_end": 243,
+            "verbatim_quote": "营业收入 165,017.91 29,403.23 30,377.59 20,695.02 3,066.77 9,263.96 6,991.46 6,379.51 29,296.43 241,899.02"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f008",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "研究及技术服务行业",
+          "aliases": [
+            "研究及技术服务行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": "万元",
+          "value": null,
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 141,
+            "char_end": 243,
+            "verbatim_quote": "营业收入 165,017.91 29,403.23 30,377.59 20,695.02 3,066.77 9,263.96 6,991.46 6,379.51 29,296.43 241,899.02"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f009",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "环保行业",
+          "aliases": [
+            "环保行业"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "6,379.51",
+          "raw_unit": "万元",
+          "value": "63795100.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 141,
+            "char_end": 243,
+            "verbatim_quote": "营业收入 165,017.91 29,403.23 30,377.59 20,695.02 3,066.77 9,263.96 6,991.46 6,379.51 29,296.43 241,899.02"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f010",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "member": "分部间抵销",
+          "aliases": [
+            "分部间抵销"
+          ],
+          "basis": "营业收入",
+          "value_status": "observed",
+          "raw_value": "29,296.43",
+          "raw_unit": "万元",
+          "value": "-292964300.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 141,
+            "char_end": 243,
+            "verbatim_quote": "营业收入 165,017.91 29,403.23 30,377.59 20,695.02 3,066.77 9,263.96 6,991.46 6,379.51 29,296.43 241,899.02"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "deduction"
+        },
+        {
+          "field_id": "f011",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "纸浆行业",
+          "aliases": [
+            "纸浆行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "4,325.76",
+          "raw_unit": "万元",
+          "value": "43257600.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 436,
+            "verbatim_quote": "营业利润 4,325.76 -1,298.02 5,649.10 527.50 581.84 216.15 90.26 -69.99 -11.60 823.96 9,187.04"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f012",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "纸制品加工行业",
+          "aliases": [
+            "纸制品加工行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "-1,298.02",
+          "raw_unit": "万元",
+          "value": "-12980200.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 436,
+            "verbatim_quote": "营业利润 4,325.76 -1,298.02 5,649.10 527.50 581.84 216.15 90.26 -69.99 -11.60 823.96 9,187.04"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f013",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "医药行业",
+          "aliases": [
+            "医药行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "5,649.10",
+          "raw_unit": "万元",
+          "value": "56491000.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 436,
+            "verbatim_quote": "营业利润 4,325.76 -1,298.02 5,649.10 527.50 581.84 216.15 90.26 -69.99 -11.60 823.96 9,187.04"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f014",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "光电子行业",
+          "aliases": [
+            "光电子行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "527.50",
+          "raw_unit": "万元",
+          "value": "5275000.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 436,
+            "verbatim_quote": "营业利润 4,325.76 -1,298.02 5,649.10 527.50 581.84 216.15 90.26 -69.99 -11.60 823.96 9,187.04"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f015",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "营林行业",
+          "aliases": [
+            "营林行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "581.84",
+          "raw_unit": "万元",
+          "value": "5818400.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 436,
+            "verbatim_quote": "营业利润 4,325.76 -1,298.02 5,649.10 527.50 581.84 216.15 90.26 -69.99 -11.60 823.96 9,187.04"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f016",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "商贸行业",
+          "aliases": [
+            "商贸行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "216.15",
+          "raw_unit": "万元",
+          "value": "2161500.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 436,
+            "verbatim_quote": "营业利润 4,325.76 -1,298.02 5,649.10 527.50 581.84 216.15 90.26 -69.99 -11.60 823.96 9,187.04"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f017",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "机电维修安装行业",
+          "aliases": [
+            "机电维修安装行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "90.26",
+          "raw_unit": "万元",
+          "value": "902600.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 436,
+            "verbatim_quote": "营业利润 4,325.76 -1,298.02 5,649.10 527.50 581.84 216.15 90.26 -69.99 -11.60 823.96 9,187.04"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f018",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "研究及技术服务行业",
+          "aliases": [
+            "研究及技术服务行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "-69.99",
+          "raw_unit": "万元",
+          "value": "-699900.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 436,
+            "verbatim_quote": "营业利润 4,325.76 -1,298.02 5,649.10 527.50 581.84 216.15 90.26 -69.99 -11.60 823.96 9,187.04"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f019",
+          "metric_id": "operating_profit",
+          "semantic_role": "operating_segment",
+          "member": "环保行业",
+          "aliases": [
+            "环保行业（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "-11.60",
+          "raw_unit": "万元",
+          "value": "-116000.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 436,
+            "verbatim_quote": "营业利润 4,325.76 -1,298.02 5,649.10 527.50 581.84 216.15 90.26 -69.99 -11.60 823.96 9,187.04"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f020",
+          "metric_id": "operating_profit",
+          "semantic_role": "inter_segment_elimination",
+          "member": "分部间抵销",
+          "aliases": [
+            "分部间抵销（营业利润）"
+          ],
+          "basis": "营业利润",
+          "value_status": "observed",
+          "raw_value": "823.96",
+          "raw_unit": "万元",
+          "value": "-8239600.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 347,
+            "char_end": 436,
+            "verbatim_quote": "营业利润 4,325.76 -1,298.02 5,649.10 527.50 581.84 216.15 90.26 -69.99 -11.60 823.96 9,187.04"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "deduction"
+        },
+        {
+          "field_id": "f021",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "纸浆行业",
+          "aliases": [
+            "纸浆行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "3,004.19",
+          "raw_unit": "万元",
+          "value": "30041900.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 437,
+            "char_end": 524,
+            "verbatim_quote": "净利润 3,004.19 -1,298.21 4,992.95 677.30 564.62 202.01 94.44 -70.01 -9.54 824.87 7,332.88"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f022",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "纸制品加工行业",
+          "aliases": [
+            "纸制品加工行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "-1,298.21",
+          "raw_unit": "万元",
+          "value": "-12982100.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 437,
+            "char_end": 524,
+            "verbatim_quote": "净利润 3,004.19 -1,298.21 4,992.95 677.30 564.62 202.01 94.44 -70.01 -9.54 824.87 7,332.88"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f023",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "医药行业",
+          "aliases": [
+            "医药行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "4,992.95",
+          "raw_unit": "万元",
+          "value": "49929500.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 437,
+            "char_end": 524,
+            "verbatim_quote": "净利润 3,004.19 -1,298.21 4,992.95 677.30 564.62 202.01 94.44 -70.01 -9.54 824.87 7,332.88"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f024",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "光电子行业",
+          "aliases": [
+            "光电子行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "677.30",
+          "raw_unit": "万元",
+          "value": "6773000.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 437,
+            "char_end": 524,
+            "verbatim_quote": "净利润 3,004.19 -1,298.21 4,992.95 677.30 564.62 202.01 94.44 -70.01 -9.54 824.87 7,332.88"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f025",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "营林行业",
+          "aliases": [
+            "营林行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "564.62",
+          "raw_unit": "万元",
+          "value": "5646200.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 437,
+            "char_end": 524,
+            "verbatim_quote": "净利润 3,004.19 -1,298.21 4,992.95 677.30 564.62 202.01 94.44 -70.01 -9.54 824.87 7,332.88"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f026",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "商贸行业",
+          "aliases": [
+            "商贸行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "202.01",
+          "raw_unit": "万元",
+          "value": "2020100.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 437,
+            "char_end": 524,
+            "verbatim_quote": "净利润 3,004.19 -1,298.21 4,992.95 677.30 564.62 202.01 94.44 -70.01 -9.54 824.87 7,332.88"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f027",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "机电维修安装行业",
+          "aliases": [
+            "机电维修安装行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "94.44",
+          "raw_unit": "万元",
+          "value": "944400.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 437,
+            "char_end": 524,
+            "verbatim_quote": "净利润 3,004.19 -1,298.21 4,992.95 677.30 564.62 202.01 94.44 -70.01 -9.54 824.87 7,332.88"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f028",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "研究及技术服务行业",
+          "aliases": [
+            "研究及技术服务行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "-70.01",
+          "raw_unit": "万元",
+          "value": "-700100.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 437,
+            "char_end": 524,
+            "verbatim_quote": "净利润 3,004.19 -1,298.21 4,992.95 677.30 564.62 202.01 94.44 -70.01 -9.54 824.87 7,332.88"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f029",
+          "metric_id": "net_profit",
+          "semantic_role": "operating_segment",
+          "member": "环保行业",
+          "aliases": [
+            "环保行业（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "-9.54",
+          "raw_unit": "万元",
+          "value": "-95400.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 437,
+            "char_end": 524,
+            "verbatim_quote": "净利润 3,004.19 -1,298.21 4,992.95 677.30 564.62 202.01 94.44 -70.01 -9.54 824.87 7,332.88"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f030",
+          "metric_id": "net_profit",
+          "semantic_role": "inter_segment_elimination",
+          "member": "分部间抵销",
+          "aliases": [
+            "分部间抵销（净利润）"
+          ],
+          "basis": "净利润",
+          "value_status": "observed",
+          "raw_value": "824.87",
+          "raw_unit": "万元",
+          "value": "-8248700.00",
+          "source_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 437,
+            "char_end": 524,
+            "verbatim_quote": "净利润 3,004.19 -1,298.21 4,992.95 677.30 564.62 202.01 94.44 -70.01 -9.54 824.87 7,332.88"
+          },
+          "header_span": {
+            "document_version_id": "aa19eedd-222d-5fb2-bcfb-4ec51dd868fe",
+            "physical_page": 209,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 617,
+            "char_end": 713,
+            "verbatim_quote": "单位：万元 币种：人民币\n项目 纸浆行业\n纸制品\n加工行\n业\n医药行\n业\n光电子\n行业\n营林行\n业\n商贸行\n业\n机电维\n修安装\n行业\n研究及\n技术服\n务行业\n环保行\n业\n减：分部\n间抵销\n合计"
+          },
+          "signed_as": "deduction"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_301501_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:301501",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "造纸和纸制品业",
+      "source_sha256": "082bb887745d1707c2c2f38da4c986f212abd0cd3b244d32e30e780ef90dad67",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223271574.PDF",
+      "source_path": "artifacts/cn-research/originals/1223271574.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "报告分部",
+          "aliases": [
+            "报告分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "b4b2c642-df98-57fd-a9a0-b725e71eb027",
+            "physical_page": 233,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 327,
+            "char_end": 353,
+            "verbatim_quote": "报告分部的财务信息\n单位：元\n项目 分部间抵销 合计"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_301501_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:301501",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "造纸和纸制品业",
+      "source_sha256": "ba7363a563588662ca56f0c6d3c77c04fcc23087bdadc2019801dadcdf518208",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225292690.pdf",
+      "source_path": "artifacts/cn-research/originals/1225292690.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "报告分部",
+          "aliases": [
+            "报告分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "044e4b14-50c2-557b-ad63-94994e3e8b77",
+            "physical_page": 231,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 62,
+            "char_end": 88,
+            "verbatim_quote": "报告分部的财务信息\n单位：元\n项目 分部间抵销 合计"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_605009_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:605009",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "造纸和纸制品业",
+      "source_sha256": "42bc0ec70761cfce78aca9d00bd92788f65f1a063db9aee5bbd1e6a576d949d5",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-15/1223094654.PDF",
+      "source_path": "artifacts/cn-research/originals/1223094654.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "单一经营分部",
+          "aliases": [
+            "单一经营分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_applicable",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "8267453f-9671-5af2-8790-64af864b426f",
+            "physical_page": 194,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 180,
+            "char_end": 195,
+            "verbatim_quote": "因此，本公司无需披露分部信息。"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_605009_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:605009",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "造纸和纸制品业",
+      "source_sha256": "a9429c4b8a0d5e1a64f39796157d322cfec0413833b190eea091d4e9080e4684",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225206454.PDF",
+      "source_path": "artifacts/cn-research/originals/1225206454.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "单一经营分部",
+          "aliases": [
+            "单一经营分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_applicable",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "294dc99b-af60-5413-95c4-c1a8c62b566b",
+            "physical_page": 192,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 293,
+            "char_end": 308,
+            "verbatim_quote": "因此，本公司无需披露分部信息。"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_001376_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:001376",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "电力、热力生产和供应业",
+      "source_sha256": "8fe23173c5beec74168703dafdf67ee0cbfbd7601214e0fd9316e0a542bde6be",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-11/1222758737.PDF",
+      "source_path": "artifacts/cn-research/originals/1222758737.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "报告分部",
+          "aliases": [
+            "报告分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "5ef600bd-9d4b-5406-abee-8502c29d8d7d",
+            "physical_page": 188,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 379,
+            "char_end": 395,
+            "verbatim_quote": "十七、其他重要事项\n1、其他\n无"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_001376_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:001376",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "电力、热力生产和供应业",
+      "source_sha256": "9cd1dd0ce86c691c7481c6d6707eafe92e5c6554bd5e34ee564847c6bb0ca5a4",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225212237.PDF",
+      "source_path": "artifacts/cn-research/originals/1225212237.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "报告分部",
+          "aliases": [
+            "报告分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "c816cca0-b437-5a41-89ff-66875b48d590",
+            "physical_page": 184,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 99,
+            "char_end": 115,
+            "verbatim_quote": "十七、其他重要事项\n1、其他\n无"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_600886_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:600886",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "电力、热力生产和供应业",
+      "source_sha256": "fb8a163348c5612cd1bdb6d5d391e018f81162ca46255f1d9c3eac9c81efe62e",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223414927.PDF",
+      "source_path": "artifacts/cn-research/originals/1223414927.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "报告分部",
+          "aliases": [
+            "报告分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "1f7d434a-714f-5141-8953-796d5d44c1f7",
+            "physical_page": 210,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 37,
+            "char_end": 50,
+            "verbatim_quote": "十八、其他重要事项：不适用"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_600886_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:600886",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "电力、热力生产和供应业",
+      "source_sha256": "8cc44c8a32470dd90401b9c5292e753385795ff208e0d59c2d3726a818edcd27",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225257700.PDF",
+      "source_path": "artifacts/cn-research/originals/1225257700.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "报告分部",
+          "aliases": [
+            "报告分部"
+          ],
+          "basis": "披露状态",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": null,
+          "value": null,
+          "source_span": {
+            "document_version_id": "34aef77e-b874-5b3c-a6e5-792d7f3bca97",
+            "physical_page": 216,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 480,
+            "char_end": 507,
+            "verbatim_quote": "5、终止经营：不适用\n十九、母公司财务报表主要项目注释"
+          },
+          "header_span": null,
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_002479_2024",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:002479",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "电力、热力生产和供应业",
+      "source_sha256": "50f5a1465486ca6dd8f55b1378c27c26ee356c7ccedb4e959c6f6d4de27d514b",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-15/1223096114.PDF",
+      "source_path": "artifacts/cn-research/originals/1223096114.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "清洁电能",
+          "aliases": [
+            "清洁电能"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "535,415,294.27",
+          "raw_unit": "元",
+          "value": "535415294.27",
+          "source_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 47,
+            "char_end": 62,
+            "verbatim_quote": "535,415,\n294.27"
+          },
+          "header_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 185,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 952,
+            "char_end": 1016,
+            "verbatim_quote": "项目 清洁电\n能\n清洁热\n能\n有色金\n属资源\n化机杨\n木浆\n食品级\n卡纸\n煤炭销\n售\nEPC 总\n包工程 其他 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f002",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "清洁热能",
+          "aliases": [
+            "清洁热能"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "2,125,945,005.49",
+          "raw_unit": "元",
+          "value": "2125945005.49",
+          "source_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 63,
+            "char_end": 80,
+            "verbatim_quote": "2,125,94\n5,005.49"
+          },
+          "header_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 185,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 952,
+            "char_end": 1016,
+            "verbatim_quote": "项目 清洁电\n能\n清洁热\n能\n有色金\n属资源\n化机杨\n木浆\n食品级\n卡纸\n煤炭销\n售\nEPC 总\n包工程 其他 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f003",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "有色金属资源综合利用",
+          "aliases": [
+            "有色金属资源综合利用"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "2,097,883,765.62",
+          "raw_unit": "元",
+          "value": "2097883765.62",
+          "source_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 81,
+            "char_end": 98,
+            "verbatim_quote": "2,097,88\n3,765.62"
+          },
+          "header_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 185,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 952,
+            "char_end": 1016,
+            "verbatim_quote": "项目 清洁电\n能\n清洁热\n能\n有色金\n属资源\n化机杨\n木浆\n食品级\n卡纸\n煤炭销\n售\nEPC 总\n包工程 其他 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f004",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "化机杨木浆",
+          "aliases": [
+            "化机杨木浆"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "161,677,324.17",
+          "raw_unit": "元",
+          "value": "161677324.17",
+          "source_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 99,
+            "char_end": 114,
+            "verbatim_quote": "161,677,\n324.17"
+          },
+          "header_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 185,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 952,
+            "char_end": 1016,
+            "verbatim_quote": "项目 清洁电\n能\n清洁热\n能\n有色金\n属资源\n化机杨\n木浆\n食品级\n卡纸\n煤炭销\n售\nEPC 总\n包工程 其他 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f005",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "食品级卡纸",
+          "aliases": [
+            "食品级卡纸"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "69,368,407.46",
+          "raw_unit": "元",
+          "value": "69368407.46",
+          "source_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 115,
+            "char_end": 129,
+            "verbatim_quote": "69,368,4\n07.46"
+          },
+          "header_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 185,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 952,
+            "char_end": 1016,
+            "verbatim_quote": "项目 清洁电\n能\n清洁热\n能\n有色金\n属资源\n化机杨\n木浆\n食品级\n卡纸\n煤炭销\n售\nEPC 总\n包工程 其他 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f006",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "煤炭销售",
+          "aliases": [
+            "煤炭销售"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "47,242,264.95",
+          "raw_unit": "元",
+          "value": "47242264.95",
+          "source_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 130,
+            "char_end": 144,
+            "verbatim_quote": "47,242,2\n64.95"
+          },
+          "header_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 185,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 952,
+            "char_end": 1016,
+            "verbatim_quote": "项目 清洁电\n能\n清洁热\n能\n有色金\n属资源\n化机杨\n木浆\n食品级\n卡纸\n煤炭销\n售\nEPC 总\n包工程 其他 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f007",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "EPC总包工程",
+          "aliases": [
+            "EPC总包工程"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "124,194,941.59",
+          "raw_unit": "元",
+          "value": "124194941.59",
+          "source_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 145,
+            "char_end": 160,
+            "verbatim_quote": "124,194,\n941.59"
+          },
+          "header_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 185,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 952,
+            "char_end": 1016,
+            "verbatim_quote": "项目 清洁电\n能\n清洁热\n能\n有色金\n属资源\n化机杨\n木浆\n食品级\n卡纸\n煤炭销\n售\nEPC 总\n包工程 其他 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f008",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "其他",
+          "aliases": [
+            "其他"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "13,125,914.82",
+          "raw_unit": "元",
+          "value": "13125914.82",
+          "source_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 161,
+            "char_end": 175,
+            "verbatim_quote": "13,125,9\n14.82"
+          },
+          "header_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 185,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 952,
+            "char_end": 1016,
+            "verbatim_quote": "项目 清洁电\n能\n清洁热\n能\n有色金\n属资源\n化机杨\n木浆\n食品级\n卡纸\n煤炭销\n售\nEPC 总\n包工程 其他 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f009",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "member": "分部间抵销",
+          "aliases": [
+            "分部间抵销"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": "元",
+          "value": null,
+          "source_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 39,
+            "char_end": 193,
+            "verbatim_quote": "主营业\n务收入\n535,415,\n294.27\n2,125,94\n5,005.49\n2,097,88\n3,765.62\n161,677,\n324.17\n69,368,4\n07.46\n47,242,2\n64.95\n124,194,\n941.59\n13,125,9\n14.82\n5,174,85\n2,918.37"
+          },
+          "header_span": {
+            "document_version_id": "706c59ec-afbf-54b8-9e11-5e8871a77081",
+            "physical_page": 185,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 952,
+            "char_end": 1016,
+            "verbatim_quote": "项目 清洁电\n能\n清洁热\n能\n有色金\n属资源\n化机杨\n木浆\n食品级\n卡纸\n煤炭销\n售\nEPC 总\n包工程 其他 分部间抵销 合计"
+          },
+          "signed_as": "as_printed"
+        }
+      ]
+    },
+    {
+      "document_id": "cn_002479_2025",
+      "market": "CN_A_SHARE_PDF",
+      "label_quality": "agent_original_page_blind_silver",
+      "issuer_id": "CN:002479",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "industry": "电力、热力生产和供应业",
+      "source_sha256": "360af15d0da836a8cdd03402ab031ece226a9bc9651fa234d391d1e8f1bc2541",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104629.PDF",
+      "source_path": "artifacts/cn-research/originals/1225104629.pdf",
+      "gold": [
+        {
+          "field_id": "f001",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "清洁电能",
+          "aliases": [
+            "清洁电能"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "504,177,138.54",
+          "raw_unit": "元",
+          "value": "504177138.54",
+          "source_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 446,
+            "char_end": 461,
+            "verbatim_quote": "504,177,1\n38.54"
+          },
+          "header_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 376,
+            "char_end": 437,
+            "verbatim_quote": "项目 清洁电能 清洁热能\n有色金属\n资源综合\n利用\n木浆及纸\n制品\n煤炭销售\nEPC 总\n包工程\n其他\n分部间抵\n销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f002",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "清洁热能",
+          "aliases": [
+            "清洁热能"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "2,011,762,051.16",
+          "raw_unit": "元",
+          "value": "2011762051.16",
+          "source_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 462,
+            "char_end": 479,
+            "verbatim_quote": "2,011,762\n,051.16"
+          },
+          "header_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 376,
+            "char_end": 437,
+            "verbatim_quote": "项目 清洁电能 清洁热能\n有色金属\n资源综合\n利用\n木浆及纸\n制品\n煤炭销售\nEPC 总\n包工程\n其他\n分部间抵\n销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f003",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "有色金属资源综合利用",
+          "aliases": [
+            "有色金属资源综合利用"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "2,597,267,145.85",
+          "raw_unit": "元",
+          "value": "2597267145.85",
+          "source_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 480,
+            "char_end": 497,
+            "verbatim_quote": "2,597,267\n,145.85"
+          },
+          "header_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 376,
+            "char_end": 437,
+            "verbatim_quote": "项目 清洁电能 清洁热能\n有色金属\n资源综合\n利用\n木浆及纸\n制品\n煤炭销售\nEPC 总\n包工程\n其他\n分部间抵\n销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f004",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "木浆及纸制品",
+          "aliases": [
+            "木浆及纸制品"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "116,815,652.57",
+          "raw_unit": "元",
+          "value": "116815652.57",
+          "source_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 498,
+            "char_end": 513,
+            "verbatim_quote": "116,815,6\n52.57"
+          },
+          "header_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 376,
+            "char_end": 437,
+            "verbatim_quote": "项目 清洁电能 清洁热能\n有色金属\n资源综合\n利用\n木浆及纸\n制品\n煤炭销售\nEPC 总\n包工程\n其他\n分部间抵\n销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f005",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "煤炭销售",
+          "aliases": [
+            "煤炭销售"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "48,494,813.26",
+          "raw_unit": "元",
+          "value": "48494813.26",
+          "source_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 514,
+            "char_end": 528,
+            "verbatim_quote": "48,494,81\n3.26"
+          },
+          "header_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 376,
+            "char_end": 437,
+            "verbatim_quote": "项目 清洁电能 清洁热能\n有色金属\n资源综合\n利用\n木浆及纸\n制品\n煤炭销售\nEPC 总\n包工程\n其他\n分部间抵\n销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f006",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "EPC总包工程",
+          "aliases": [
+            "EPC总包工程"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "22,725,055.78",
+          "raw_unit": "元",
+          "value": "22725055.78",
+          "source_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 529,
+            "char_end": 543,
+            "verbatim_quote": "22,725,05\n5.78"
+          },
+          "header_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 376,
+            "char_end": 437,
+            "verbatim_quote": "项目 清洁电能 清洁热能\n有色金属\n资源综合\n利用\n木浆及纸\n制品\n煤炭销售\nEPC 总\n包工程\n其他\n分部间抵\n销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f007",
+          "metric_id": "revenue",
+          "semantic_role": "operating_segment",
+          "member": "其他",
+          "aliases": [
+            "其他"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "observed",
+          "raw_value": "11,223,843.05",
+          "raw_unit": "元",
+          "value": "11223843.05",
+          "source_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 544,
+            "char_end": 558,
+            "verbatim_quote": "11,223,84\n3.05"
+          },
+          "header_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 376,
+            "char_end": 437,
+            "verbatim_quote": "项目 清洁电能 清洁热能\n有色金属\n资源综合\n利用\n木浆及纸\n制品\n煤炭销售\nEPC 总\n包工程\n其他\n分部间抵\n销\n合计"
+          },
+          "signed_as": "as_printed"
+        },
+        {
+          "field_id": "f008",
+          "metric_id": "revenue",
+          "semantic_role": "inter_segment_elimination",
+          "member": "分部间抵销",
+          "aliases": [
+            "分部间抵销"
+          ],
+          "basis": "主营业务收入",
+          "value_status": "not_reported",
+          "raw_value": null,
+          "raw_unit": "元",
+          "value": null,
+          "source_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 438,
+            "char_end": 576,
+            "verbatim_quote": "主营业务\n收入\n504,177,1\n38.54\n2,011,762\n,051.16\n2,597,267\n,145.85\n116,815,6\n52.57\n48,494,81\n3.26\n22,725,05\n5.78\n11,223,84\n3.05\n5,312,465\n,700.21"
+          },
+          "header_span": {
+            "document_version_id": "c6b6e327-3533-57cb-96d3-707f73fd2876",
+            "physical_page": 186,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 376,
+            "char_end": 437,
+            "verbatim_quote": "项目 清洁电能 清洁热能\n有色金属\n资源综合\n利用\n木浆及纸\n制品\n煤炭销售\nEPC 总\n包工程\n其他\n分部间抵\n销\n合计"
+          },
+          "signed_as": "as_printed"
+        }
+      ]
+    }
+  ]
+}

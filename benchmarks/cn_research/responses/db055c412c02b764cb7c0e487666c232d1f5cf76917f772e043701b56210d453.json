@@ -1,0 +1,11 @@
+{
+  "request_sha256": "db055c412c02b764cb7c0e487666c232d1f5cf76917f772e043701b56210d453",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"元 币种：人民币\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"产业用纺织品\",\n      \"value_status\": \"not_applicable\",\n      \"quote_hint\": \"本公司主要业务为生产和销售柔性材料和气密材料产品。公司将此业务视作为一个整体实施管理、评估经营成果。因此，本公司无需披露分部信息。\",\n      \"raw_value\": null,\n      \"sign_convention\": \"as_printed\",\n      \"physical_page\": 190,\n      \"section_id\": \"note_segments_p190\"\n    }\n  ],\n  \"claims\": [\n    {\n      \"category\": \"segment_basis_note\",\n      \"subject\": \"reporting segments\",\n      \"direction\": \"scope_change\",\n      \"claim_text\": \"Company operates as a single operating segment; no reportable segments disclosed.\",\n      \"quote_hint\": \"本公司主要业务为生产和销售柔性材料和气密材料产品。公司将此业务视作为一个整体实施管理、评估经营成果。因此，本公司无需披露分部信息。\",\n      \"physical_page\": 190,\n      \"section_id\": \"note_segments_p190\",\n      \"referenced_metrics\": [\"revenue\"]\n    }\n  ]\n}",
+    "prompt_tokens": 6287,
+    "completion_tokens": 282,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "4cf537f2e8c2df10f017d8ad7f325e083db5e55e1835216a071880c7fa06c9ed"
+}

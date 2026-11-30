@@ -1,0 +1,11 @@
+{
+  "request_sha256": "dd80c3b0f582ab755ad8534e4fc0b7402ec2213024f5e27c2c1f5f7427de5017",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": null,\n  \"observations\": [],\n  \"claims\": []\n}",
+    "prompt_tokens": 933,
+    "completion_tokens": 19,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "e9d37e7a74fc6d36a3b91bb9b263a9617208b50124d1c14f5eb2593f3fbe0fea"
+}

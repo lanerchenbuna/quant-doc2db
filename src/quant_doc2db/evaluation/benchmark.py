@@ -196,6 +196,7 @@ def run_three_arm_benchmark(
     replay_only: bool = False,
     document_ids: list[str] | None = None,
     corpus_dir: Path | None = None,
+    include_final_receipt: bool = False,
 ) -> dict[str, Any]:
     if provider == "openai" and not (base_url and model_name):
         raise ValueError("MODEL_AND_ENDPOINT_REQUIRED")
@@ -312,8 +313,12 @@ def run_three_arm_benchmark(
                         model_name=model_name,
                         api_key_env=api_key_env,
                         data_egress_policy=data_egress_policy,
-                        timeout_seconds=120,
-                        max_tokens=6000,
+                        timeout_seconds=240
+                        if any(s.startswith("pdf_segment_grid_") for _, s in sections)
+                        else 120,
+                        max_tokens=12000
+                        if any(s.startswith("pdf_segment_grid_") for _, s in sections)
+                        else 6000,
                         enable_thinking=False if model_name.startswith("qwen") else None,
                     ),
                     cache_dir,
@@ -466,7 +471,14 @@ def run_three_arm_benchmark(
                 n.model_dump(mode="json")
                 for n in final_report.normalized_items
                 if n.metric_id == "revenue"
+                or (geometry_ir and geometry_ir.parser_name == "segment_ruled_grid")
             ]
+            if include_final_receipt:
+                row["verified_payload"] = {
+                    "bundle": final.model_dump(mode="json"),
+                    "report": final_report.model_dump(mode="json"),
+                    "anchors": entity_anchors.model_dump(mode="json"),
+                }
             newly_correct = sorted(scores[2].correct - scores[1].correct)
             lost_correct = sorted(scores[1].correct - scores[2].correct)
             fixed += len(newly_correct)
@@ -609,8 +621,10 @@ def run_three_arm_benchmark(
             "filings": len(corpus),
             "selected_filings": total_selected,
             "requested_document_ids": document_ids,
-            "selection": metadata["selection"],
-            "cn_labels": metadata["cn_labels"],
+            "selection": metadata.get(
+                "selection", metadata.get("evaluation_partition", "unspecified")
+            ),
+            "cn_labels": metadata.get("cn_labels", sorted({e["label_quality"] for e in corpus})),
         },
         "completed_without_errors": all(r["error"] is None for r in rows),
         "live_calls": sum(not a["cached"] for a in calls),

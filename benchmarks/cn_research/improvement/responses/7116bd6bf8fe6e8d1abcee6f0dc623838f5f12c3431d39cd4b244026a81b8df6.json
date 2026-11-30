@@ -1,0 +1,11 @@
+{
+  "request_sha256": "7116bd6bf8fe6e8d1abcee6f0dc623838f5f12c3431d39cd4b244026a81b8df6",
+  "response": {
+    "raw_response_text": "{\"raw_unit\":\"元 币种：人民币\",\"observations\":[],\"claims\":[]}",
+    "prompt_tokens": 1150,
+    "completion_tokens": 18,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "61490487e15eac6a0aba35260f861b5611eb2210f7293a3a3fd8c325e35f6445"
+}

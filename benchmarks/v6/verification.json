@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-29",
+  "package_version": "0.2.5",
+  "active_feature": "W5.3c",
+  "frozen_receipts": 43,
+  "m3_achieved": false,
+  "fingerprints": {
+    "summary.json": "426a6cdff78e7ccd4dfa5370f593bc3ca90a4c94fdcb8780abf625153e05e23c",
+    "protocol.json": "e62cc181212b997e79658a96f70128c3e741a6d2046e2b23afedc07baaeb62cd",
+    "confirmation/protocol.json": "1b27789d7b37be256e60eb6a0abd764af1497bdfd451a976d026ba56bc98061e",
+    "qualification/protocol.json": "f2a16353e15e03e9b2a016aa11591b34cbf9827720dd7090a8f20e7f21a44a51",
+    "qualification/caption-erratum.json": "ae129d139f103f27e1fa85ca11eeb79ceb9b93fdf87c13c5b97c17118a0b23f3",
+    "qualification/schedule-control.json": "02fe3fee59e2eced4a8a307e3f5d28438d99c9ae629295653ad453a0a6c8ab2d"
+  },
+  "commands": {
+    "./init.sh": {
+      "pytest_passed": 445,
+      "pytest_skipped": 45,
+      "strict_mypy_files": 169,
+      "schemas": 25,
+      "ruff": "passed",
+      "quickstart": "passed"
+    },
+    "./scripts/reproduce_benchmark.sh": {
+      "matched_filing_model_evaluations": 70,
+      "live_model_requests": 0
+    },
+    "./scripts/reproduce_benchmark.sh --release-check": {
+      "matched_filing_model_evaluations": 100,
+      "live_model_requests": 0
+    },
+    "./scripts/reproduce_benchmark.sh --include-cn --release-check": {
+      "matched_filing_model_evaluations": 220,
+      "live_model_requests": 0
+    },
+    "./scripts/reproduce_benchmark.sh --include-cn": {
+      "matched_filing_model_evaluations": 350,
+      "live_model_requests": 0,
+      "execution_note": "The suite printed its final equality check for all 350 pairs. A duplicate invocation that started afterward in the same shell was interrupted. The public default and checkout invocations exited successfully."
+    },
+    "./scripts/reproduce_benchmark.sh --v5": {
+      "matched_filing_model_evaluations": 114,
+      "live_model_requests": 0
+    },
+    "./scripts/check_database.sh": {
+      "postgresql": "17.12",
+      "passed": 45,
+      "disposable_container_removed": true
+    },
+    "./scripts/check_clean_install.sh": {
+      "sdist_to_wheel_outside_source_tree": "passed",
+      "installed_version": "0.2.5"
+    },
+    "validate-harness.mjs --target .": {
+      "score": "100/100"
+    },
+    "scripts/fetch_benchmark.py --corpus-dir benchmarks/v6/<cohort>": {
+      "conditions": "All three cohorts, empty originals directory with only the four verified shards available. SEC_EDGAR_USER_AGENT and model API credentials removed from the process environment.",
+      "anonymous_originals_restored_by_hash": 30
+    },
+    "scripts/compare_issuer_schedule.py": {
+      "corpus": "qualification",
+      "recomputed_from_originals": true,
+      "model_requests": 0
+    }
+  },
+  "scope": "The local full-market runs used privately held CN response files and originals. The public archive runs require no API key or EDGAR contact identity. SEC labels are same-agent issuer-source blind labels. Independent human coverage is zero."
+}

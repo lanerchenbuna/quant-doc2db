@@ -1,0 +1,5 @@
+{
+  "baseline_code_sha256": "37aec93a46c6e4dda9578a99b948ca7ad8341672e7979952b01486e2eddb3459",
+  "checkout_code_sha256": "d01b1671e3511eeb8e341198eb9c161b3184044c8b39df83eb27003371412293",
+  "change": "Final SDK uses the same long-grid token and timeout limits as benchmark; all scores, gates, evidence and model replies still require exact replay."
+}

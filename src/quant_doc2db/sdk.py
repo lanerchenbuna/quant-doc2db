@@ -501,11 +501,15 @@ def extract_filing(
         )
         if use_api:
             assert base_url is not None and model_name is not None
+            source_grid = any(s.startswith("pdf_segment_grid_") for _, s in det_sections)
             backend = OpenAICompatibleJSONBackend(
                 endpoint_url=base_url,
                 model_name=model_name,
                 data_egress_policy=data_egress_policy,
                 api_key_env=api_key_env,
+                timeout_seconds=240 if source_grid else 60,
+                max_tokens=12000 if source_grid else None,
+                enable_thinking=False if source_grid and model_name.startswith("qwen") else None,
             )
             bundle, audit = GroundedExtractor(
                 backend, prompt_template=pdf_segment_prompt(det_sections)

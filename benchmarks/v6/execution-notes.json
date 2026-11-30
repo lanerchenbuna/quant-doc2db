@@ -1,0 +1,5 @@
+{
+  "first_archive_run": "Two simultaneous study versions requested the same text response before it existed. One filing in each process reported FileExistsError. Both studies were rerun against the canonical complete cache. The baseline retained its six parser failures. The repaired text cache now publishes atomically and reads back the winning response.",
+  "cost_basis": "Provider token counts for responses used by each arm, multiplied by the study's pinned unit rates. Concurrent duplicate requests in the first archive attempt could have incurred additional provider charges outside the canonical replay. No invoice was available. The qualification comparison used different extraction models and the atomic cache.",
+  "label_quality": "All new SEC labels were transcribed by the implementing agent from the issuer's primary documents. No independent human labels were represented."
+}

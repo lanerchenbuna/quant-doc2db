@@ -1,0 +1,64 @@
+{
+  "schema_version": "cn_pipeline_improvement.v1",
+  "date": "2026-11-30",
+  "active_feature": "CN4",
+  "development_documents": [
+    "cn_600429_2024",
+    "cn_600429_2025",
+    "cn_600381_2024",
+    "cn_600381_2025",
+    "cn_002732_2024",
+    "cn_002732_2025",
+    "cn_002293_2024",
+    "cn_002293_2025",
+    "cn_000850_2024",
+    "cn_000850_2025",
+    "cn_002144_2024",
+    "cn_002144_2025",
+    "cn_002228_2024",
+    "cn_002228_2025",
+    "cn_301009_2024",
+    "cn_301009_2025",
+    "cn_600308_2024",
+    "cn_600308_2025",
+    "cn_300335_2024",
+    "cn_300335_2025",
+    "cn_002039_2024",
+    "cn_002039_2025",
+    "cn_600149_2024",
+    "cn_600149_2025"
+  ],
+  "regression_manifest": "benchmarks/cn_research/holdout/manifest.json",
+  "regression_manifest_sha256": "5c7a0f9c7f8006da508e33204af29af2a5386d6710984fc73190fd7b50615725",
+  "evaluation_partition": "previous_holdout_now_unblinded_regression",
+  "independent_human_reviews": 0,
+  "scope": [
+    "authoritative_segment_note_routing",
+    "ruled_cell_geometry",
+    "metric_specific_profit_extraction",
+    "source_coverage_bounded_repair"
+  ],
+  "constraints": [
+    "no issuer-specific parser branches",
+    "no gold in extraction or repair",
+    "all 104 original regression targets retained",
+    "preserve original snapshots",
+    "no claim of new holdout generalization"
+  ],
+  "model": "qwen-plus",
+  "vision_model": "qwen3-vl-plus",
+  "max_repair_attempts": 4,
+  "comparative_usd_per_million_tokens": {
+    "input": "0.115",
+    "output": "0.287",
+    "vision_input": "0.143",
+    "vision_output": "1.434"
+  },
+  "controls": [
+    "native PDF deterministic extraction under same source evidence and gate",
+    "Qwen extraction without repair",
+    "Qwen full gate with bounded crop judge"
+  ],
+  "fresh_model_calls_ceiling": 100,
+  "interpretation": "No artificial removal of initial fields to create repair gains; synthetic negative tests reported separately."
+}

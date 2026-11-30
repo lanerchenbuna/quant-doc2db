@@ -7,6 +7,7 @@ segment footnotes, ready for reconciliation against `PdfIncomeAnchorExtractor` c
 
 from __future__ import annotations
 
+import hashlib
 import logging
 import re
 from datetime import date
@@ -157,6 +158,17 @@ class PdfSegmentNoteExtractor:
         fallback_raw_unit: str = "人民币元",
         naive_sign_mode: bool = False,
     ) -> tuple[DimensionalFactBundle, dict[tuple[int, str], str]]:
+        from quant_doc2db.extraction.pdf_schedule import read_schedule
+
+        schedule = read_schedule(
+            pdf_path,
+            hashlib.sha256(pdf_path.read_bytes()).hexdigest(),
+            document_version_id,
+            issuer_id,
+            period_end,
+        )
+        if schedule is not None:
+            return schedule.bundle, dict(schedule.sections)
         pdfminer_logger = logging.getLogger("pdfminer")
         prev_lvl = pdfminer_logger.level
         pdfminer_logger.setLevel(logging.ERROR)
@@ -482,7 +494,7 @@ class PdfSegmentNoteExtractor:
                         metric_id="revenue",
                         semantic_role="operating_segment",
                         member_key="segment_schedule_absent",
-                        member_label="未披露分部报表",
+                        member_label="报告分部",
                         value_status="not_reported",
                         raw_value=None,
                         sign_convention="as_printed",

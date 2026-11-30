@@ -1,0 +1,28 @@
+{
+  "new_issuers": 24,
+  "annual_originals": 48,
+  "development": 12,
+  "holdout": 12,
+  "catalogue_rows": 1071,
+  "catalogue_dispositions": {
+    "candidate": 497,
+    "not_initial_full_annual": 522,
+    "outside_sh_sz_a": 49,
+    "duplicate_annual_announcement": 3
+  },
+  "incomplete_issuer_pairs": 9,
+  "legacy_reports": 8,
+  "legacy_matched": 37,
+  "legacy_expanded_fields": 96,
+  "holdout_reports": 24,
+  "holdout_targets": 104,
+  "by_metric_status": {
+    "revenue/observed": 44,
+    "revenue/not_reported": 14,
+    "revenue/not_applicable": 6,
+    "operating_profit/observed": 20,
+    "net_profit/observed": 20
+  },
+  "independent_human_reviews": 0,
+  "read_from_originals": true
+}

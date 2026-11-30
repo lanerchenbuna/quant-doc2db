@@ -357,6 +357,10 @@ class GeneralizedVerifier:
                 c.raw_text for c in obs.cell_evidence
             ]
             compact = _compact_lower(" ".join(texts))
+            from quant_doc2db.extraction.pdf_schedule import single_segment
+
+            if single_segment(" ".join(texts)):
+                continue
             from quant_doc2db.extraction.single_segment import DECLARATION
 
             if (
@@ -667,6 +671,45 @@ class GeneralizedVerifier:
             rule_checks.append(r_check)
             if r_check.state in {"FAIL", "UNKNOWN"}:
                 reasons.append(r_check.reason_code)
+
+        if ir is not None and ir.parser_name == "segment_ruled_grid":
+            from quant_doc2db.extraction.pdf_schedule import coverage_checks
+
+            for check in coverage_checks(bundle, ir):
+                rule_checks.append(check)
+                if check.state != "PASS":
+                    reasons.append(check.reason_code)
+            # These native source grids explicitly distinguish all profit concepts.
+            # A readable profit cell alone must not bypass the consolidated statement.
+            for metric, anchor_metric in (
+                ("operating_profit", "consolidated_operating_income"),
+                ("net_profit", "consolidated_net_profit"),
+                ("profit_before_tax", "consolidated_profit_before_tax"),
+            ):
+                if not any(c.rid == f"pdf_source_coverage_{metric}" for c in rule_checks):
+                    continue
+                check = self._evaluate_rule(
+                    CompiledSegmentRule(
+                        rid=f"pdf_{metric}_reconciles_anchor",
+                        kind="sum_roles_eq_anchor",
+                        metric_id=metric,
+                        description="Typed native PDF profit to consolidated statement",
+                        roles=(
+                            "operating_segment",
+                            "inter_segment_elimination",
+                            "corporate_unallocated",
+                        ),
+                        anchor_metric_id=anchor_metric,
+                        exceeds_reason_code="PDF_PROFIT_SUM_EXCEEDS_ANCHOR",
+                        below_reason_code="PDF_PROFIT_SUM_BELOW_ANCHOR",
+                    ),
+                    bundle,
+                    normalized_items,
+                    anchors,
+                )
+                rule_checks.append(check)
+                if check.state in {"FAIL", "UNKNOWN"}:
+                    reasons.append(check.reason_code)
 
         for iss in bundle.issues:
             if not iss.code.startswith("INFO_"):

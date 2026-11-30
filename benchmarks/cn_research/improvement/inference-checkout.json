@@ -1,0 +1,5 @@
+{
+  "baseline_code_sha256": "37aec93a46c6e4dda9578a99b948ca7ad8341672e7979952b01486e2eddb3459",
+  "checkout_code_sha256": "467352d95b366ec355929bb19d32572df115fd8e54970a83b9d94298b7822bf1",
+  "change": "Native A-share source cells, metric-specific profit gates and bounded source-coverage recovery. SEC score, prompt, evidence and cache comparisons remain exact."
+}

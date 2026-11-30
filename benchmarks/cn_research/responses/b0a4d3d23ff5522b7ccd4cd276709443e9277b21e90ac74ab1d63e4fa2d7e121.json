@@ -1,0 +1,11 @@
+{
+  "request_sha256": "b0a4d3d23ff5522b7ccd4cd276709443e9277b21e90ac74ab1d63e4fa2d7e121",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"元\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"速冻食品供应及相关业务\",\n      \"value_status\": \"not_applicable\",\n      \"quote_hint\": \"由于本集团分配资源及评价业绩系以速冻食品供应及相关业务整体运营为基础，亦是本集团内部报告的唯一经营分部。\",\n      \"raw_value\": null,\n      \"sign_convention\": \"as_printed\",\n      \"physical_page\": 141,\n      \"section_id\": \"note_segments_p141\"\n    }\n  ],\n  \"claims\": [\n    {\n      \"category\": \"segment_basis_note\",\n      \"subject\": \"reportable segments\",\n      \"direction\": \"neutral\",\n      \"claim_text\": \"The Group has only one reportable operating segment — 'frozen food supply and related business' — as determined by internal management structure, resource allocation, and performance evaluation criteria.\",\n      \"quote_hint\": \"由于本集团分配资源及评价业绩系以速冻食品供应及相关业务整体运营为基础，亦是本集团内部报告的唯一经营分部。\",\n      \"physical_page\": 141,\n      \"section_id\": \"note_segments_p141\",\n      \"referenced_metrics\": [\"revenue\"]\n    }\n  ]\n}",
+    "prompt_tokens": 3025,
+    "completion_tokens": 290,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "7c3d099c6610851eb47efba6c7439e2aed2e019b4de371e68b417727e824e846"
+}

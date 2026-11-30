@@ -590,6 +590,22 @@ class GeneralizedRepairEngine:
                 new_failures = {c.rid for c in nxt_r.rule_checks if c.state == "FAIL"} - {
                     c.rid for c in curr_r.rule_checks if c.state == "FAIL"
                 }
+                if option.action == "RECOVER_MISSING_COMPONENT" and option.check.rid.startswith(
+                    "pdf_source_coverage_"
+                ):
+                    # A partial sum can accidentally fall within anchor rounding.
+                    # Recovering the next actual cell must not stop at that accident.
+                    # Only source completeness improves; retain any failing total,
+                    # and require all anchors for PASS. Other metrics cannot regress.
+                    new_failures -= {
+                        c.rid
+                        for c in nxt_r.rule_checks
+                        if c.metric_id == option.item.metric_id
+                        and (
+                            c.rid == "seg_profit_reconciles_anchor"
+                            or c.rid == f"pdf_{c.metric_id}_reconciles_anchor"
+                        )
+                    }
                 role_resolved = (
                     option.action == "RECLASSIFY_ROLE" and target.reason_code == "ROLE_NOT_PRESENT"
                 )

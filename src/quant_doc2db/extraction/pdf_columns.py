@@ -19,6 +19,19 @@ from quant_doc2db.extraction.grounding import MultiPassTextGrounder
 def bind_pdf_columns(
     bundle: DimensionalFactBundle, path: Path, sections: dict[tuple[int, str], str]
 ) -> tuple[DimensionalFactBundle, DocumentIR]:
+    if any(s.startswith("pdf_segment_note_") for _, s in sections):
+        from quant_doc2db.extraction.pdf_schedule import bind_schedule, read_schedule
+
+        schedule = read_schedule(
+            path,
+            hashlib.sha256(path.read_bytes()).hexdigest(),
+            bundle.document_version_id,
+            bundle.issuer_id,
+            bundle.period_end,
+        )
+        if schedule is None:
+            raise ValueError("PDF_SCHEDULE_RECONSTRUCTION_FAILED")
+        return bind_schedule(bundle, schedule), schedule.ir
     observations = list(bundle.observations)
     pages = []
     inventory = []

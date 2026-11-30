@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "active_feature": "CN4",
+  "status": "in-progress",
+  "current_source_sha256": "d01b1671e3511eeb8e341198eb9c161b3184044c8b39df83eb27003371412293",
+  "new_archive_sha256": "624270d285acd405682f9d8af54ef0c466c95f7d54690f888261d52f92a13ee4",
+  "original_manifest_sha256": "5c7a0f9c7f8006da508e33204af29af2a5386d6710984fc73190fd7b50615725",
+  "commands": [
+    {
+      "command": "./init.sh",
+      "exit_code": 0,
+      "tests_passed": 463,
+      "tests_skipped": 46,
+      "mypy_files": 184,
+      "log_sha256": "9986b6f241e2dafc067db8c10da848f07c192b7b34e0291e6f3d49b7129c3b4d"
+    },
+    {
+      "command": "CN_RESEARCH_REQUIRE_ORIGINALS=1 ./scripts/check_database.sh",
+      "exit_code": 0,
+      "tests_passed": 46,
+      "postgres": "17.12",
+      "isolated_container_removed": true,
+      "real_amendment_chains": 6,
+      "matched_pit_scenarios": 72
+    },
+    {
+      "command": "./scripts/check_clean_install.sh",
+      "exit_code": 0,
+      "scope": "sdist -> wheel -> isolated environment outside source"
+    },
+    {
+      "command": "./scripts/reproduce_cn_research.sh --improved-from-originals",
+      "exit_code": 0,
+      "original_pdf_comparisons": 48,
+      "live_api_calls": 0,
+      "log_sha256": "e2eb1476add4a70fa4dbd5a9fa8cd34437e3d1c2778490c4d0c0b6fa4068a376"
+    },
+    {
+      "command": ".venv/bin/python scripts/replay_cn_baseline.py",
+      "exit_code": 0,
+      "original_model_comparisons": 24,
+      "original_deterministic_comparisons": 24,
+      "live_api_calls": 0
+    },
+    {
+      "command": "./scripts/reproduce_benchmark.sh",
+      "exit_code": 0,
+      "archived_sec_comparisons": 70,
+      "live_api_calls": 0
+    },
+    {
+      "command": "./scripts/reproduce_benchmark.sh --release-check",
+      "exit_code": 0,
+      "current_sec_comparisons": 100,
+      "live_api_calls": 0,
+      "log_sha256": "3fa9ff1b9c4a3a202638e2ab13e0e726517d053dc4d0302023d1dd8dd3e89a01"
+    },
+    {
+      "command": "./scripts/reproduce_cn_research.sh",
+      "exit_code": 0,
+      "scope": "original 104-target score and hash replay"
+    },
+    {
+      "command": "./scripts/reproduce_cn_research.sh --improved",
+      "exit_code": 0,
+      "scope": "new summaries, cache/crop hashes and full receipt validation"
+    }
+  ],
+  "value_cell_readback": {
+    "observed_amounts_checked": 82,
+    "released_amounts_checked": 38,
+    "mismatches": [],
+    "method": "Independently crop value CellRef rectangles from original PDFs; compare whole bounded numeric strings before normalization."
+  },
+  "harness": "100/100 structural assessment; not business acceptance",
+  "release_qualified": false,
+  "remaining": [
+    "field review 57.69% >20%",
+    "document review 62.50% >20%",
+    "no untouched-issuer validation",
+    "no model accuracy gain over deterministic control",
+    "two narrative trade subcomponents omitted",
+    "independent human review coverage 0"
+  ]
+}

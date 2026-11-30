@@ -1,0 +1,11 @@
+{
+  "request_sha256": "f5322bf1d2b19920639a76d3ffe667fbcfddbe28a2067c78b6929c71929d2816",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"元 币种：人民币\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"产业用纺织品\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"项目 产业用纺织品 塑料薄膜制品 合计\",\n      \"raw_value\": \"299,309,713.60\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"营业收入 299,309,713.60 49,741,405.33 349,051,118.93\",\n      \"physical_page\": 187,\n      \"section_id\": \"note_segments_p187\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"塑料薄膜制品\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"项目 产业用纺织品 塑料薄膜制品 合计\",\n      \"raw_value\": \"49,741,405.33\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"营业收入 299,309,713.60 49,741,405.33 349,051,118.93\",\n      \"physical_page\": 187,\n      \"section_id\": \"note_segments_p187\"\n    }\n  ],\n  \"claims\": [\n    {\n      \"category\": \"segment_basis_note\",\n      \"subject\": \"reporting segments\",\n      \"direction\": \"neutral\",\n      \"claim_text\": \"Company determines reportable segments based on business divisions: industrial textile products and plastic film products; shared assets/liabilities allocated by scale proportion.\",\n      \"quote_hint\": \"公司以内部组织结构、管理要求、内部报告制度等为依据确定报告分部，以业务分部为基础确定报告分部。分别对产业用纺织品业务、塑料薄膜制品业务的经营业绩进行考核。与各分部共同使用的资产、负债按照规模比例在不同的分部之间分配。\",\n      \"physical_page\": 186,\n      \"section_id\": \"note_segments_p186\",\n      \"referenced_metrics\": [\"revenue\"]\n    }\n  ]\n}",
+    "prompt_tokens": 7939,
+    "completion_tokens": 542,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "2ce83ed649f7c3dd27cd1226710d00142c77a8d90d91d342df04503929d5c632"
+}

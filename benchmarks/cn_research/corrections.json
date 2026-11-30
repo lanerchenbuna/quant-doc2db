@@ -1,0 +1,610 @@
+{
+  "schema_version": "cn_correction_chains.v1",
+  "catalog_verified_at": "2026-11-30T03:39:25.479430+00:00",
+  "timestamp_policy": "publication_policy.v1",
+  "chains": [
+    {
+      "code": "300152",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "member": "洁净燃烧及锅炉节能提效经营分部",
+      "metric": "revenue",
+      "basis": "MD&A 分产品，发行人命名的经营分部",
+      "notice": {
+        "code": "300152",
+        "name": "ST新动力",
+        "announcement_id": "1223953079",
+        "title": "关于2024年年度报告的更正公告",
+        "exchange": "SZ",
+        "date": "2025-06-23",
+        "precision": "date",
+        "public_available_at": "2025-06-24T00:00:00+08:00",
+        "announcement_time_ms": 1750608000000,
+        "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=300152&announcementId=1223953079",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2025-06-23/1223953079.PDF",
+        "sha256": "631e3b1532931fade9decd65cae42f95f576a23f7c015ad303c70ec847667928",
+        "catalog_entry_sha256": "0dbb78b8ef37e438e13b371405fa658283efb00ac59e7367b3b2f493c8d6b3bb"
+      },
+      "versions": [
+        {
+          "source": {
+            "code": "300152",
+            "name": "新动力",
+            "announcement_id": "1223390254",
+            "title": "2024年年度报告",
+            "exchange": "SZ",
+            "date": "2025-04-29",
+            "precision": "date",
+            "public_available_at": "2025-04-30T00:00:00+08:00",
+            "announcement_time_ms": 1745856000000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=300152&announcementId=1223390254",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223390254.PDF",
+            "sha256": "37fd41e5cfe8daff17614c2a9fb7185dfc1fc5ad8733690cd10391fd6c06e890",
+            "catalog_entry_sha256": "4c3081cb737be6cd56170796dd2de4cc0e6a392dac2bbbe61c26800a57018e4f"
+          },
+          "raw_value": "190,073,311.00",
+          "raw_unit": "元",
+          "normalized_value": "190073311.00",
+          "evidence": [
+            {
+              "physical_page": 15,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 798,
+              "char_end": 824,
+              "verbatim_quote": "分产品\n洁净燃烧及锅炉 190,073,311.00"
+            },
+            {
+              "physical_page": 15,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 634,
+              "char_end": 638,
+              "verbatim_quote": "单位：元"
+            },
+            {
+              "physical_page": 16,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 30,
+              "char_end": 39,
+              "verbatim_quote": "节能提效经营分\n部"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 1,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 544,
+            "char_end": 580,
+            "verbatim_quote": "分产品\n洁净燃烧及锅炉\n节能提效经营分\n部\n190,073,311.00"
+          },
+          "source_kind": "annual_full_text"
+        },
+        {
+          "source": {
+            "code": "300152",
+            "name": "ST新动力",
+            "announcement_id": "1223953081",
+            "title": "雄安新动力科技股份有限公司2024年年度报告",
+            "exchange": "SZ",
+            "date": "2025-06-23",
+            "precision": "date",
+            "public_available_at": "2025-06-24T00:00:00+08:00",
+            "announcement_time_ms": 1750608000000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=300152&announcementId=1223953081",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2025-06-23/1223953081.PDF",
+            "sha256": "b2252b21224434956db975589ee0a3aa0a48028db8525612e060cac12fff521f",
+            "catalog_entry_sha256": "73609a56572b87affa1a7276cc1f57bc41376ecfcea0ecb2b65df6fc84068891"
+          },
+          "raw_value": "184,398,001.55",
+          "raw_unit": "元",
+          "normalized_value": "184398001.55",
+          "evidence": [
+            {
+              "physical_page": 15,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 675,
+              "char_end": 711,
+              "verbatim_quote": "分产品\n洁净燃烧及锅炉\n节能提效经营分\n部\n184,398,001.55"
+            },
+            {
+              "physical_page": 15,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 511,
+              "char_end": 515,
+              "verbatim_quote": "单位：元"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 2,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 336,
+            "char_end": 371,
+            "verbatim_quote": "分产品\n洁净燃烧及锅炉节能提效\n经营分部\n184,398,001.55"
+          },
+          "source_kind": "annual_full_text"
+        }
+      ],
+      "supersedes": "1223390254"
+    },
+    {
+      "code": "603558",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "member": "贴牌",
+      "metric": "revenue",
+      "basis": "MD&A 品牌收入",
+      "notice": {
+        "code": "603558",
+        "name": "健盛集团",
+        "announcement_id": "1224144674",
+        "title": "健盛集团关于2024年年度报告更正公告",
+        "exchange": "SH",
+        "date": "2025-07-12",
+        "precision": "date",
+        "public_available_at": "2025-07-13T00:00:00+08:00",
+        "announcement_time_ms": 1752249600000,
+        "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603558&announcementId=1224144674",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2025-07-12/1224144674.PDF",
+        "sha256": "8c4e68271746b183f4f7f8556112ed1bcd0d446e25193eee39cc795c50b6f92c",
+        "catalog_entry_sha256": "05e406cdd5ba470d22f91f0b7ce81000e23bb6180af6d7becf56fe4d86f6a17e"
+      },
+      "versions": [
+        {
+          "source": {
+            "code": "603558",
+            "name": "健盛集团",
+            "announcement_id": "1222880535",
+            "title": "健盛集团2024年年度报告",
+            "exchange": "SH",
+            "date": "2025-03-25",
+            "precision": "date",
+            "public_available_at": "2025-03-26T00:00:00+08:00",
+            "announcement_time_ms": 1742832000000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603558&announcementId=1222880535",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-25/1222880535.PDF",
+            "sha256": "963c11100b7cd7fad0917023931198b561b7551d309e3b58c26855b0392e7843",
+            "catalog_entry_sha256": "9e36140059d4387cfa50ed7e2c519db910385b3eb53ce7ff49164d7c612b0f1b"
+          },
+          "raw_value": "2,508,245,012.56",
+          "raw_unit": "万元",
+          "normalized_value": "25082450125600.00",
+          "evidence": [
+            {
+              "physical_page": 24,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 259,
+              "char_end": 278,
+              "verbatim_quote": "贴牌 2,508,245,012.56"
+            },
+            {
+              "physical_page": 24,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 183,
+              "char_end": 195,
+              "verbatim_quote": "单位：万元 币种：人民币"
+            },
+            {
+              "physical_page": 24,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 196,
+              "char_end": 210,
+              "verbatim_quote": "品牌类型 营业收入 营业成本"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 1,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 499,
+            "char_end": 518,
+            "verbatim_quote": "贴牌 2,508,245,012.56"
+          },
+          "source_kind": "annual_full_text"
+        },
+        {
+          "source": {
+            "code": "603558",
+            "name": "健盛集团",
+            "announcement_id": "1224144675",
+            "title": "健盛集团2024年年度报告（修订版）",
+            "exchange": "SH",
+            "date": "2025-07-12",
+            "precision": "date",
+            "public_available_at": "2025-07-13T00:00:00+08:00",
+            "announcement_time_ms": 1752249600000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603558&announcementId=1224144675",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2025-07-12/1224144675.PDF",
+            "sha256": "e58cbd02bdb0c8f3380af5cf1151259b90e643b2230c3fd1d76c226edcd9bbd5",
+            "catalog_entry_sha256": "2342284b104a2a54be0be724564c0bfbc135afaaadc42c8f8e17572f8e8872aa"
+          },
+          "raw_value": "2,508,245,012.56",
+          "raw_unit": "元",
+          "normalized_value": "2508245012.56",
+          "evidence": [
+            {
+              "physical_page": 24,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 254,
+              "char_end": 273,
+              "verbatim_quote": "贴牌 2,508,245,012.56"
+            },
+            {
+              "physical_page": 24,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 179,
+              "char_end": 190,
+              "verbatim_quote": "单位：元 币种：人民币"
+            },
+            {
+              "physical_page": 24,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 191,
+              "char_end": 205,
+              "verbatim_quote": "品牌类型 营业收入 营业成本"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 3,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 105,
+            "char_end": 124,
+            "verbatim_quote": "贴牌 2,508,245,012.56"
+          },
+          "source_kind": "annual_full_text"
+        }
+      ],
+      "supersedes": "1222880535"
+    },
+    {
+      "code": "600696",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "member": "集团",
+      "metric": "revenue",
+      "basis": "MD&A 经营情况讨论中的收入陈述",
+      "notice": {
+        "code": "600696",
+        "name": "岩石股份",
+        "announcement_id": "1223214666",
+        "title": "关于2024年年度报告的更正公告",
+        "exchange": "SH",
+        "date": "2025-04-23",
+        "precision": "date",
+        "public_available_at": "2025-04-24T00:00:00+08:00",
+        "announcement_time_ms": 1745337600000,
+        "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600696&announcementId=1223214666",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-23/1223214666.PDF",
+        "sha256": "fc02578b65db64938e180bbac10bdf9978a88dbae6dc58296b4e8fdf13c55e59",
+        "catalog_entry_sha256": "9ca2c80c87429ecea4bd3275c382e1403bd165ef433515fca32579e919531fc0"
+      },
+      "versions": [
+        {
+          "source": {
+            "code": "600696",
+            "name": "岩石股份",
+            "announcement_id": "1223190013",
+            "title": "2024年年度报告",
+            "exchange": "SH",
+            "date": "2025-04-22",
+            "precision": "date",
+            "public_available_at": "2025-04-23T00:00:00+08:00",
+            "announcement_time_ms": 1745251200000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600696&announcementId=1223190013",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-22/1223190013.PDF",
+            "sha256": "417958da2be14620ce246d31825d34ce5c1f1d8adf8608a9978f6a2351c2e3f2",
+            "catalog_entry_sha256": "9032258b760ec19d5a9b7deaf1cc33fd5bc3e37ab06de8ebb2c1267bd577ffa2"
+          },
+          "raw_value": "28,454.84",
+          "raw_unit": "亿元",
+          "normalized_value": "2845484000000.00",
+          "evidence": [
+            {
+              "physical_page": 10,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 205,
+              "char_end": 224,
+              "verbatim_quote": "实现营业收入 28,454.84 亿元"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 1,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 428,
+            "char_end": 445,
+            "verbatim_quote": "实现营业收入28,454.84亿元"
+          },
+          "source_kind": "annual_full_text"
+        },
+        {
+          "source": {
+            "code": "600696",
+            "name": "岩石股份",
+            "announcement_id": "1223214665",
+            "title": "2024年年度报告（更正后）",
+            "exchange": "SH",
+            "date": "2025-04-23",
+            "precision": "date",
+            "public_available_at": "2025-04-24T00:00:00+08:00",
+            "announcement_time_ms": 1745337600000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600696&announcementId=1223214665",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-23/1223214665.PDF",
+            "sha256": "64cccc2220b0d95ef17dc3160b164a61fd2bcd63dfcf21e8a970c4fcefa8210e",
+            "catalog_entry_sha256": "3915fcdc141582a7a2129cd4566f6a46047a5871951ca3f7a4ed231bd66e5214"
+          },
+          "raw_value": "28,454.84",
+          "raw_unit": "万元",
+          "normalized_value": "284548400.00",
+          "evidence": [
+            {
+              "physical_page": 10,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 205,
+              "char_end": 224,
+              "verbatim_quote": "实现营业收入 28,454.84 万元"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 1,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 628,
+            "char_end": 645,
+            "verbatim_quote": "实现营业收入28,454.84万元"
+          },
+          "source_kind": "annual_full_text"
+        }
+      ],
+      "supersedes": "1223190013"
+    },
+    {
+      "code": "688231",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "member": "境内",
+      "metric": "cost_of_revenue",
+      "basis": "MD&A 主营业务分地区的营业成本",
+      "notice": {
+        "code": "688231",
+        "name": "隆达股份",
+        "announcement_id": "1224069209",
+        "title": "关于2023年年度及2024年年度报告的更正公告",
+        "exchange": "SH",
+        "date": "2025-07-03",
+        "precision": "date",
+        "public_available_at": "2025-07-04T00:00:00+08:00",
+        "announcement_time_ms": 1751472000000,
+        "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=688231&announcementId=1224069209",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2025-07-03/1224069209.PDF",
+        "sha256": "e15af4c2a5da32186979b57097e357b98ddaf3ed28b53d89c557f484c294968a",
+        "catalog_entry_sha256": "08a15b86ece5ce77d542a7f5614f46afbcdae88901fa4eb61176acb7574e35e3"
+      },
+      "versions": [
+        {
+          "source": {
+            "code": "688231",
+            "name": "隆达股份",
+            "announcement_id": "1223302008",
+            "title": "2024年年度报告",
+            "exchange": "SH",
+            "date": "2025-04-26",
+            "precision": "date",
+            "public_available_at": "2025-04-27T00:00:00+08:00",
+            "announcement_time_ms": 1745596800000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=688231&announcementId=1223302008",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223302008.PDF",
+            "sha256": "55e77f6167fab814566282b2b25e02e38db27cbc4b8493d02c87076b28ba2ff7",
+            "catalog_entry_sha256": "2861a5c8381d349661ea315f835158fe7ac23d5a70af9a9a9aaf8f20512c0520"
+          },
+          "raw_value": "927,927,223.01",
+          "raw_unit": "元",
+          "normalized_value": "927927223.01",
+          "evidence": [
+            {
+              "physical_page": 37,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 372,
+              "char_end": 406,
+              "verbatim_quote": "境内 1,043,766,129.14 927,927,223.01"
+            },
+            {
+              "physical_page": 36,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 491,
+              "char_end": 502,
+              "verbatim_quote": "单位：元 币种：人民币"
+            },
+            {
+              "physical_page": 37,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 304,
+              "char_end": 317,
+              "verbatim_quote": "分地区 营业收入 营业成本"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 10,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 0,
+            "char_end": 34,
+            "verbatim_quote": "境内 1,043,766,129.14 927,927,223.01"
+          },
+          "source_kind": "annual_full_text"
+        },
+        {
+          "source": {
+            "code": "688231",
+            "name": "隆达股份",
+            "announcement_id": "1224069206",
+            "title": "2024年年度报告（更正版）",
+            "exchange": "SH",
+            "date": "2025-07-03",
+            "precision": "date",
+            "public_available_at": "2025-07-04T00:00:00+08:00",
+            "announcement_time_ms": 1751472000000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=688231&announcementId=1224069206",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2025-07-03/1224069206.PDF",
+            "sha256": "5f8b7f245e5dc104affc97e46e9c789d7a93a0b93093a56725522c431aca67c4",
+            "catalog_entry_sha256": "b3917cd092a85c96f3fc465dd5d1b18ca6753f3789f158e054ec7a6dd8fbc01f"
+          },
+          "raw_value": "910,804,864.90",
+          "raw_unit": "元",
+          "normalized_value": "910804864.90",
+          "evidence": [
+            {
+              "physical_page": 37,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 370,
+              "char_end": 404,
+              "verbatim_quote": "境内 1,043,766,129.14 910,804,864.90"
+            },
+            {
+              "physical_page": 36,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 491,
+              "char_end": 502,
+              "verbatim_quote": "单位：元 币种：人民币"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 11,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 591,
+            "char_end": 625,
+            "verbatim_quote": "境内 1,043,766,129.14 910,804,864.90"
+          },
+          "source_kind": "annual_full_text"
+        }
+      ],
+      "supersedes": "1223302008"
+    },
+    {
+      "code": "600558",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "scope": "consolidated",
+      "member": "国内销售",
+      "metric": "revenue",
+      "basis": "MD&A 主营业务分地区的营业收入",
+      "notice": {
+        "code": "600558",
+        "name": "大西洋",
+        "announcement_id": "1223276776",
+        "title": "大西洋关于2023年、2024年年度报告的更正公告",
+        "exchange": "SH",
+        "date": "2025-04-25",
+        "precision": "date",
+        "public_available_at": "2025-04-26T00:00:00+08:00",
+        "announcement_time_ms": 1745510400000,
+        "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600558&announcementId=1223276776",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223276776.PDF",
+        "sha256": "af10d340cbcc85d7a824ff25ccea0f39877d706eda32f91edb779cc510b550cc",
+        "catalog_entry_sha256": "8a8934f850fc5cf38a7b26ec5d0eb7e82999b2714b9c389ce46361dd9393ed4e"
+      },
+      "versions": [
+        {
+          "source": {
+            "code": "600558",
+            "name": "大西洋",
+            "announcement_id": "1222922829",
+            "title": "大西洋2024年年度报告",
+            "exchange": "SH",
+            "date": "2025-03-28",
+            "precision": "date",
+            "public_available_at": "2025-03-29T00:00:00+08:00",
+            "announcement_time_ms": 1743091200000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600558&announcementId=1222922829",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-28/1222922829.PDF",
+            "sha256": "0eb40007fe2e192f6fa5bf2f8d8779f2ff9c4f2ee20b5951eafa96237854b919",
+            "catalog_entry_sha256": "aae32dae6184d04ce9fb2f443cda055f4324090fdce39ec5bac2b2be262a56c0"
+          },
+          "raw_value": "3,235,108,967.90",
+          "raw_unit": "元",
+          "normalized_value": "3235108967.90",
+          "evidence": [
+            {
+              "physical_page": 19,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 735,
+              "char_end": 756,
+              "verbatim_quote": "国内销售 3,235,108,967.90"
+            },
+            {
+              "physical_page": 19,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 192,
+              "char_end": 203,
+              "verbatim_quote": "单位：元 币种：人民币"
+            },
+            {
+              "physical_page": 19,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 676,
+              "char_end": 689,
+              "verbatim_quote": "分地区 营业收入 营业成本"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 2,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 499,
+            "char_end": 520,
+            "verbatim_quote": "国内销售 3,235,108,967.90"
+          },
+          "source_kind": "annual_full_text"
+        },
+        {
+          "source": {
+            "code": "600558",
+            "name": "大西洋",
+            "announcement_id": "1223276776",
+            "title": "大西洋关于2023年、2024年年度报告的更正公告",
+            "exchange": "SH",
+            "date": "2025-04-25",
+            "precision": "date",
+            "public_available_at": "2025-04-26T00:00:00+08:00",
+            "announcement_time_ms": 1745510400000,
+            "disclosure_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600558&announcementId=1223276776",
+            "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223276776.PDF",
+            "sha256": "af10d340cbcc85d7a824ff25ccea0f39877d706eda32f91edb779cc510b550cc",
+            "catalog_entry_sha256": "8a8934f850fc5cf38a7b26ec5d0eb7e82999b2714b9c389ce46361dd9393ed4e"
+          },
+          "raw_value": "3,237,608,967.90",
+          "raw_unit": "元",
+          "normalized_value": "3237608967.90",
+          "evidence": [
+            {
+              "physical_page": 2,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 764,
+              "char_end": 785,
+              "verbatim_quote": "国内销售 3,237,608,967.90"
+            },
+            {
+              "physical_page": 2,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 679,
+              "char_end": 690,
+              "verbatim_quote": "单位:元 币种:人民币"
+            },
+            {
+              "physical_page": 2,
+              "section_id": "pdfium_full_page_lf_v1",
+              "char_start": 29,
+              "char_end": 42,
+              "verbatim_quote": "分地区 营业收入 营业成本"
+            }
+          ],
+          "notice_evidence": {
+            "physical_page": 2,
+            "section_id": "pdfium_full_page_lf_v1",
+            "char_start": 764,
+            "char_end": 785,
+            "verbatim_quote": "国内销售 3,237,608,967.90"
+          },
+          "source_kind": "correction_notice_table"
+        }
+      ],
+      "supersedes": "1222922829"
+    }
+  ]
+}

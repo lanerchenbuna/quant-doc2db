@@ -1,0 +1,5 @@
+{
+  "baseline_code_sha256": "8a1e7ad780e6b7e3a2c990fee2a73ef37bbc28f6f1a499da216a0701f31ce8b0",
+  "checkout_code_sha256": "37aec93a46c6e4dda9578a99b948ca7ad8341672e7979952b01486e2eddb3459",
+  "change": "Optional final bundle, verifier report and anchors for PIT export. Default report accepts corpora without descriptive notes. Scores, evidence, prompts, rules and cache keys still require exact registry equality."
+}

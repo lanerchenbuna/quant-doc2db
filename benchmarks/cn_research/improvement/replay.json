@@ -1,0 +1,249 @@
+{
+  "source_code_sha256": "d01b1671e3511eeb8e341198eb9c161b3184044c8b39df83eb27003371412293",
+  "comparisons": 48,
+  "live_calls": 0,
+  "semantic_receipts_and_repair_chains_equal": true,
+  "only_change_since_inference": "sdk.py: align long-grid API limits; benchmark unchanged",
+  "filings": [
+    {
+      "arm": "control",
+      "document_id": "cn_000716_2024",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_000716_2025",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_001215_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_001215_2025",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_600305_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_600305_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_605180_2024",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_605180_2025",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_603073_2024",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_603073_2025",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_605080_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_605080_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_600103_2024",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_600103_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_301501_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_301501_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_605009_2024",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_605009_2025",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_001376_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_001376_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_600886_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_600886_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_002479_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "control",
+      "document_id": "cn_002479_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_000716_2024",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_000716_2025",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_001215_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_001215_2025",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_600305_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_600305_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_605180_2024",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_605180_2025",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_603073_2024",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_603073_2025",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_605080_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_605080_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_600103_2024",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_600103_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_301501_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_301501_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_605009_2024",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_605009_2025",
+      "final_gate": "PASS"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_001376_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_001376_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_600886_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_600886_2025",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_002479_2024",
+      "final_gate": "NEEDS_REVIEW"
+    },
+    {
+      "arm": "qwen",
+      "document_id": "cn_002479_2025",
+      "final_gate": "NEEDS_REVIEW"
+    }
+  ]
+}

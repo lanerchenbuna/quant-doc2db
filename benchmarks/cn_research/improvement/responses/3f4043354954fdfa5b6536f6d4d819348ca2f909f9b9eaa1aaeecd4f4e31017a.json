@@ -1,0 +1,11 @@
+{
+  "request_sha256": "3f4043354954fdfa5b6536f6d4d819348ca2f909f9b9eaa1aaeecd4f4e31017a",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"CNY\",\n  \"observations\": [],\n  \"claims\": []\n}",
+    "prompt_tokens": 1482,
+    "completion_tokens": 21,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "f74cae93ebbcd9da4b073ec0a2cf5f2f591307232bf1b1361fc56393c5687c00"
+}

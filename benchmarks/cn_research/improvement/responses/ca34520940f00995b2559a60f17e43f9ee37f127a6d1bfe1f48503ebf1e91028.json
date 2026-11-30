@@ -1,0 +1,11 @@
+{
+  "request_sha256": "ca34520940f00995b2559a60f17e43f9ee37f127a6d1bfe1f48503ebf1e91028",
+  "response": {
+    "raw_response_text": "{\"raw_unit\":\"元\", \"observations\":[{\"metric_id\":\"revenue\",\"semantic_role\":\"operating_segment\",\"member_label\":\"分部间抵销\",\"raw_value\":null,\"value_status\":\"not_reported\",\"sign_convention\":\"as_printed\",\"quote_hint\":\"项目 分部间抵销 合计\",\"physical_page\":231,\"section_id\":\"pdf_segment_note_p231\",\"deduction_quote_hint\":null},{\"metric_id\":\"operating_profit\",\"semantic_role\":\"operating_segment\",\"member_label\":\"分部间抵销\",\"raw_value\":null,\"value_status\":\"not_reported\",\"sign_convention\":\"as_printed\",\"quote_hint\":\"项目 分部间抵销 合计\",\"physical_page\":231,\"section_id\":\"pdf_segment_note_p231\",\"deduction_quote_hint\":null},{\"metric_id\":\"net_profit\",\"semantic_role\":\"operating_segment\",\"member_label\":\"分部间抵销\",\"raw_value\":null,\"value_status\":\"not_reported\",\"sign_convention\":\"as_printed\",\"quote_hint\":\"项目 分部间抵销 合计\",\"physical_page\":231,\"section_id\":\"pdf_segment_note_p231\",\"deduction_quote_hint\":null},{\"metric_id\":\"profit_before_tax\",\"semantic_role\":\"operating_segment\",\"member_label\":\"分部间抵销\",\"raw_value\":null,\"value_status\":\"not_reported\",\"sign_convention\":\"as_printed\",\"quote_hint\":\"项目 分部间抵销 合计\",\"physical_page\":231,\"section_id\":\"pdf_segment_note_p231\",\"deduction_quote_hint\":null}], \"claims\":[]}",
+    "prompt_tokens": 1044,
+    "completion_tokens": 335,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "cfeb546cd76c950ff1828941f738a9f85d75bb481932c9b2ebe70e67e76bcb43"
+}

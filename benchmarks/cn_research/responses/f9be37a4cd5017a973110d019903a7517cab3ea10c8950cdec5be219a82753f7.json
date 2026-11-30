@@ -1,0 +1,11 @@
+{
+  "request_sha256": "f9be37a4cd5017a973110d019903a7517cab3ea10c8950cdec5be219a82753f7",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"人民币元\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"纺织业\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"主营业务分行业情况\\n营业收入 营业成本 毛利率比\\n毛利率\\n分行业 营业收入 营业成本 比上年增 比上年增 上年增减\\n（%）\\n减（%） 减（%） （%）\",\n      \"raw_value\": \"757,677,525.91\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"纺织业 757,677,525.91 558,873,235.98 26.24 8.34 6.15\",\n      \"physical_page\": 15,\n      \"section_id\": \"note_segments_p15\"\n    }\n  ],\n  \"claims\": [\n    {\n      \"category\": \"segment_basis_note\",\n      \"subject\": \"reporting segments\",\n      \"direction\": \"neutral\",\n      \"claim_text\": \"The company operates as a single operating segment and therefore does not disclose segment information.\",\n      \"quote_hint\": \"本公司主要业务为生产和销售涤纶面料、无缝成衣、涤纶长丝等产品以及提供染整受托加工劳务。公司将此业务视作为一个整体实施管理、评估经营成果。因此，本公司无需披露分部信息。\",\n      \"physical_page\": 190,\n      \"section_id\": \"note_segments_p190\",\n      \"referenced_metrics\": [\"revenue\"]\n    }\n  ]\n}",
+    "prompt_tokens": 8680,
+    "completion_tokens": 386,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "9e13681b0eee64acd82ec3830e23eec7c1c2a29be520bc7a9c10fc06465aa976"
+}

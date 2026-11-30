@@ -1,0 +1,36 @@
+{
+  "protocol_version": 1,
+  "registered_on": "2026-11-30",
+  "seed": "quant-doc2db-cn-20261130",
+  "markets": [
+    "SH",
+    "SZ"
+  ],
+  "industries": [
+    "食品制造业",
+    "纺织业",
+    "造纸和纸制品业",
+    "电力、热力生产和供应业"
+  ],
+  "fiscal_years": [
+    2024,
+    2025
+  ],
+  "publication_window": "January 1 through May 31 of the following year (initial Chinese annual report only)",
+  "per_industry": 6,
+  "split": "Rank eligible issuers by SHA256(seed + \"|\" + six-digit code) within each industry, choose first six, alternate development and holdout from rank zero. Both fiscal years stay together. Record all exclusions and missing attempts.",
+  "excluded_codes": [
+    "000333",
+    "002594",
+    "01698",
+    "01810",
+    "300750",
+    "600036",
+    "600519",
+    "600690"
+  ],
+  "labels": "Agent blind original-page transcription, no independent human review requested, no predictions supplied to labeler. Observed row, reported segment scope, revenue and profit where disclosed, single-segment and unresolved disclosures retained.",
+  "pit": "Supplemental original/correction chains exclude all held-out issuers. CNINFO publication days use the existing next-local-midnight policy.",
+  "model": "qwen-plus; qwen3-vl-plus if invoked by existing verifier; measured pricing basis matches frozen project receipts",
+  "starting_archive": "45d7665355e984bb5ac5d5e733578cb3b4293382"
+}

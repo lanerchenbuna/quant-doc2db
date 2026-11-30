@@ -166,6 +166,29 @@ class PdfIncomeAnchorExtractor:
 
                 if rev_token is None or rev_page is None:
                     raise AnchorParseError("PDF_OPERATING_REVENUE_LINE_NOT_FOUND")
+                profits: dict[str, tuple[str, int]] = {}
+                in_cons_income = False
+                for pno, txt in candidate_pages:
+                    for line in txt.splitlines():
+                        comp = re.sub(r"\s+", "", line)
+                        if _INCOME_HEADING_LINE_RE.match(comp):
+                            in_cons_income = True
+                        if _PARENT_INCOME_ONLY_RE.match(comp):
+                            in_cons_income = False
+                            break
+                        if not in_cons_income:
+                            continue
+                        for caption, key in (
+                            ("营业利润", "consolidated_operating_income"),
+                            ("利润总额", "consolidated_profit_before_tax"),
+                            ("净利润", "consolidated_net_profit"),
+                        ):
+                            if re.match(r"^(?:[一二三四五六七八九十\d]+[、.．])?" + caption, comp):
+                                tokens = _AMOUNT_TOKEN_RE.findall(
+                                    line.replace("－", "-").replace("−", "-")
+                                )
+                                if tokens:
+                                    profits.setdefault(key, (tokens[0], pno))
         finally:
             pdfminer_logger.setLevel(prev_lvl)
 
@@ -197,6 +220,26 @@ class PdfIncomeAnchorExtractor:
             decimals_hint=decimals_hint,
             provenance_locator=f"pdf://page={rev_page}#consolidated_income_statement",
         )
+        facts = [fact]
+        for key, (token, page_no) in profits.items():
+            raw = token.replace(",", "")
+            if raw.startswith("(") and raw.endswith(")"):
+                raw = "-" + raw[1:-1]
+            with localcontext(ARITHMETIC_CONTEXT):
+                value = _trim_dec(Decimal(raw) * unit_scale)
+            decimals = len(raw.split(".")[1]) if "." in raw else 0
+            facts.append(
+                fact.model_copy(
+                    update={
+                        "anchor_id": _safe_key(f"{key}_{period_end.isoformat()}"),
+                        "metric_id": key,
+                        "taxonomy_concept": "cas:" + key.removeprefix("consolidated_"),
+                        "normalized_value": value,
+                        "decimals_hint": decimals - scale_exp,
+                        "provenance_locator": f"pdf://page={page_no}#consolidated_income_statement/{key}",
+                    }
+                )
+            )
         return StructuredAnchorSet(
             anchor_set_id=uuid5(
                 NAMESPACE_URL,
@@ -206,5 +249,5 @@ class PdfIncomeAnchorExtractor:
             issuer_id=issuer_id,
             source_kind="verified_statement",
             currency=currency,
-            facts=(fact,),
+            facts=tuple(facts),
         )

@@ -1,0 +1,11 @@
+{
+  "unique_successful_response_count": 48,
+  "vision_responses": 12,
+  "reported_input_tokens": 110436,
+  "reported_output_tokens": 53229,
+  "reported_usage_comparative_cost_usd": "0.032185679",
+  "includes": "Development probes, rejected intermediate regression runs, and the final 26 registered replies. Counted once by request hash.",
+  "known_timeouts": 2,
+  "timeout_usage": "Not returned by provider; unobservable charges are not estimated. No claim of total invoice cost.",
+  "max_registered_fresh_calls": 100
+}

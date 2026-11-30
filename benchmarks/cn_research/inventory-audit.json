@@ -1,0 +1,31 @@
+{
+  "language": "zh-CN",
+  "document_type": "original_full_annual_report",
+  "fiscal_period": "January 1 through December 31 of each indexed year",
+  "catalogue": "CNINFO issuer industry filter on the registered annual publication windows",
+  "timezone": "Asia/Shanghai",
+  "publication_time_evidence": "announcement_time_ms and disclosure_url in filings.json; day precision",
+  "pilot_document_ids": [
+    "cn_600429_2024",
+    "cn_600429_2025",
+    "cn_600381_2024",
+    "cn_600381_2025"
+  ],
+  "candidate_catalog_pages": 41,
+  "eligible_paired_issuer_industry_records": 244,
+  "selected_failed_acquisitions": 0,
+  "selected_parse_failures": 0,
+  "parse_criterion": "Each file opened in PDFium and has a native text layer. Intake only.",
+  "delisting_filter": "none; disclosed historical filings retained, absence from the catalogue is not evidence of delisting",
+  "exchange_report_counts": {
+    "SH": 22,
+    "SZ": 26
+  },
+  "industry_report_counts": {
+    "食品制造业": 12,
+    "纺织业": 12,
+    "造纸和纸制品业": 12,
+    "电力、热力生产和供应业": 12
+  },
+  "excluded_from_inference": "All development issuers. Supplemental corrections and legacy regression documents are outside the holdout."
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "cn_research_snapshot.v2",
+  "prior_summary_snapshot_sha256": "402a5db003aa3b6ec312815701137b1ac138d61251254e18848967ab663a395a",
+  "sealed_at": "2026-11-30T03:55:27.895734+00:00",
+  "hashes": {
+    "preregistration.json": "c9ce27695cfa48738663d490a585788d2fe1723315d4b7c687a9428000856200",
+    "selection.json": "cae73254d7dba29f25059dd41885128e362f950152b6c65e35046b4ef377b7eb",
+    "corrections.json": "f0e9a5bd748a501796e73d06d33a9bc7108664e45735265596883c53d9d1f38e",
+    "legacy-review.json": "0fc500c0b1fd1c8981ee3c54828926c0c4e94e80d7ef90a5ade45629a1b1e900",
+    "predictions.json": "77e02ca96679a6224178b917dcd8070d9b3737f23c8369e9b6fdd55f7712a9a9",
+    "results.json": "e4729bdbadbb249d98747c146eb818a2bf9e89f7a273d7a8af76f8f3339555d7",
+    "release-receipts.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "source-readback.json": "1e33f7ffc8a763f5e6d5c8a8ddde90b2a16be5ca334d802fb92c5dc2dbc7774c",
+    "pit-parity.json": "bbaf36225fd95a8922b7c851ce0db073503b148233757aaa2e432a985d0ce27f"
+  }
+}

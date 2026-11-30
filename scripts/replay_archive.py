@@ -13,6 +13,8 @@ from pathlib import Path
 from typing import Any
 
 ARCHIVE_PATCHES = (
+    ("pre_cn4", "cn_research/improvement/reconstruct-pre-cn4.patch"),
+    ("pre_cn", "cn_research/reconstruct-pre-cn.patch"),
     ("confirmation", "v6/reconstruct-confirmation.patch"),
     ("v6", "v6/reconstruct-v6.patch"),
     ("prior", "v6/reconstruct-checkout.patch"),
@@ -91,6 +93,18 @@ def run_case(
     assert result.returncode in (0, 3, 4), f"Benchmark invocation failed: {name}"
     report: dict[str, Any] = json.loads((out / f"{output_name}.json").read_bytes())
     return report
+
+
+def checkout_reference(root: Path, reference: dict[str, Any]) -> dict[str, Any]:
+    registry = json.loads((root / "benchmarks/cn_research/sec-checkout.json").read_bytes())
+    if reference["code_sha256"] != registry["baseline_code_sha256"]:
+        raise ValueError("Unregistered historical checkout")
+    current = json.loads(
+        (root / "benchmarks/cn_research/improvement/sec-checkout.json").read_bytes()
+    )
+    if registry["checkout_code_sha256"] != current["baseline_code_sha256"]:
+        raise ValueError("Unregistered CN source predecessor")
+    return {**reference, "code_sha256": current["checkout_code_sha256"]}
 
 
 def compare(expected: dict[str, Any], actual: dict[str, Any], market: str) -> None:
@@ -184,7 +198,13 @@ def archive_cases(base: Path, release_check: bool) -> list[tuple[str, str, Path]
             ("v6", "blind", "results/current-blind"),
             ("confirmation", "confirmation", "confirmation/results/current-confirmation"),
         ]
-    cases.append(("checkout", "qualification", "qualification/results/current-qualification"))
+    cases.append(
+        (
+            "checkout" if release_check else "pre_cn",
+            "qualification",
+            "qualification/results/current-qualification",
+        )
+    )
     expected = [
         (version, corpus, base / f"{prefix}-{model}.json")
         for version, corpus, prefix in cases
@@ -213,7 +233,8 @@ def replay(root: Path, work: Path, release_check: bool) -> int:
         actual = run_case(
             root, trees[version], str(directory), report_path, ref, out, base / "responses", "us"
         )
-        compare(ref, actual, "us")
+        expected = checkout_reference(root, ref) if release_check else ref
+        compare(expected, actual, "us")
         checked += len(actual["filings"])
         print(
             f"Reproduced {report_path.relative_to(base)} ({len(actual['filings'])} filings)",

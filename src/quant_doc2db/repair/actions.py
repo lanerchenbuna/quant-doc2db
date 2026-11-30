@@ -58,6 +58,8 @@ class RepairOption:
     def apply(self, bundle: DimensionalFactBundle) -> DimensionalFactBundle:
         items = list(bundle.observations)
         if self.action == "RECOVER_MISSING_COMPONENT":
+            if self.check.rid.startswith("pdf_source_coverage_"):
+                items = [o for o in items if o.missing_reason != "NO_GROUNDED_SEGMENT_OBSERVATIONS"]
             items.append(self.item)
         elif self.action == "PRUNE_DUPLICATE_OR_SUBTOTAL":
             items = [o for o in items if o.item_id != self.item.item_id]
@@ -590,6 +592,39 @@ def repair_options(
     options: dict[str, RepairOption] = {}
     for check in report.rule_checks:
         if check.state != "FAIL" or report.grounding_state != "PASS":
+            continue
+        if ir is not None and ir.parser_name == "segment_ruled_grid" and check.reason_code == _SIGN:
+            for obs in bundle.observations:
+                if (
+                    obs.item_id in check.suspect_item_ids
+                    and obs.metric_id == "revenue"
+                    and obs.semantic_role == "inter_segment_elimination"
+                    and obs.sign_convention == "as_printed"
+                    and any("抵销" in c.raw_text for c in obs.cell_evidence)
+                ):
+                    item = obs.model_copy(
+                        update={
+                            "sign_convention": "elimination_deduction_positive_printed",
+                            "sign_evidence": obs.span_evidence,
+                        }
+                    )
+                    option = RepairOption("RESOLVE_DEDUCTION_SIGN", check, item, obs.span_evidence)
+                    options.setdefault(option.key, option)
+            continue
+        if (
+            check.reason_code == "PDF_SOURCE_COMPONENT_MISSING"
+            and ir is not None
+            and ir.parser_name == "segment_ruled_grid"
+        ):
+            from quant_doc2db.extraction.pdf_schedule import schedule_observations
+
+            present = {o.item_id for o in bundle.observations}
+            for obs in schedule_observations(ir):
+                if obs.item_id not in present and obs.metric_id == check.metric_id:
+                    option = RepairOption(
+                        "RECOVER_MISSING_COMPONENT", check, obs, obs.span_evidence
+                    )
+                    options.setdefault(option.key, option)
             continue
         if check.reason_code in _EXCESS or check.reason_code == _SIGN:
             candidates = _change_options(bundle, check, sections, ir)

@@ -1,0 +1,11 @@
+{
+  "request_sha256": "caceb786fd87ff2068951c126c95a0c300e99715320d9c9a4f84427fae432171",
+  "response": {
+    "raw_response_text": "{\n  \"raw_unit\": \"单位：元\",\n  \"observations\": [\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"分部间抵销\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"（2） 报告分部的财务信息\\n单位：元\\n项目 分部间抵销 合计\",\n      \"raw_value\": \"分部间抵销\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"项目 分部间抵销 合计\",\n      \"physical_page\": 233,\n      \"section_id\": \"note_segments_p233\"\n    },\n    {\n      \"metric_id\": \"revenue\",\n      \"semantic_role\": \"operating_segment\",\n      \"member_label\": \"合计\",\n      \"value_status\": \"observed\",\n      \"header_quote_hint\": \"（2） 报告分部的财务信息\\n单位：元\\n项目 分部间抵销 合计\",\n      \"raw_value\": \"合计\",\n      \"sign_convention\": \"as_printed\",\n      \"quote_hint\": \"项目 分部间抵销 合计\",\n      \"physical_page\": 233,\n      \"section_id\": \"note_segments_p233\"\n    }\n  ],\n  \"claims\": [\n    {\n      \"category\": \"segment_basis_note\",\n      \"subject\": \"reporting segments\",\n      \"direction\": \"neutral\",\n      \"claim_text\": \"公司未披露具体报告分部的财务数据；仅列示标题行“分部间抵销”和“合计”，无实际数值。\",\n      \"quote_hint\": \"（2） 报告分部的财务信息\\n单位：元\\n项目 分部间抵销 合计\",\n      \"physical_page\": 233,\n      \"section_id\": \"note_segments_p233\",\n      \"referenced_metrics\": [\"revenue\"]\n    }\n  ]\n}",
+    "prompt_tokens": 4696,
+    "completion_tokens": 427,
+    "response_model": "qwen-plus",
+    "usage_reported": true
+  },
+  "response_sha256": "41fcfab9d616ba3a5cde65af37dec5cbe3d77c87faf39871bd5169598a6b84e3"
+}
