@@ -128,15 +128,15 @@ flowchart TD
 
 | 模块 | 职责 |
 |---|---|
-| [`agent/`](src/quant_doc2db/agent/) | 行动编排、工具协议、执行状态、模型调用与回放 |
-| [`contracts/`](src/quant_doc2db/contracts/) | 文档、字段、证据、任务和核验结果的类型定义 |
-| [`parsing/`](src/quant_doc2db/parsing/) · [`extraction/`](src/quant_doc2db/extraction/) | 文档解析、表格定位与财务候选抽取 |
-| [`anchoring/`](src/quant_doc2db/anchoring/) · [`validation/`](src/quant_doc2db/validation/) · [`repair/`](src/quant_doc2db/repair/) | 结构化锚点、财务勾稽与有依据的修复 |
-| [`agent/ledger.py`](src/quant_doc2db/agent/ledger.py) · [`adapters/`](src/quant_doc2db/adapters/) | 研究记录存储、财务账本与数据库适配 |
+| [`agent/`](src/quant_doc2db/agent) | 行动编排、工具协议、执行状态、模型调用与回放 |
+| [`contracts/`](src/quant_doc2db/contracts) | 文档、字段、证据、任务和核验结果的类型定义 |
+| [`parsing/`](src/quant_doc2db/parsing) · [`extraction/`](src/quant_doc2db/extraction) | 文档解析、表格定位与财务候选抽取 |
+| [`anchoring/`](src/quant_doc2db/anchoring) · [`validation/`](src/quant_doc2db/validation) · [`repair/`](src/quant_doc2db/repair) | 结构化锚点、财务勾稽与有依据的修复 |
+| [`agent/ledger.py`](src/quant_doc2db/agent/ledger.py) · [`adapters/`](src/quant_doc2db/adapters) | 研究记录存储、财务账本与数据库适配 |
 
 ## 保存与回放
 
-默认将结果保存到运行目录。需要持久化研究记录时，在 `agent run` 中增加 `--sqlite`；发布还需指定 `--publish` 和来源公开时间。字段核验、版本及时间查询的用法见 [Agent 指南](docs/AGENT.md#核验与发布)。
+默认将结果保存到运行目录。需要持久化研究记录时，在 `agent run` 中增加 `--sqlite`；发布还需指定 `--publish` 和来源公开时间。字段核验、版本及时间查询的用法见 [Agent 指南](docs/guides/agent.md#核验与发布)。
 
 同一实现版本下，可以复用已记录的模型响应，重新执行工具并核对结果：
 
@@ -159,16 +159,18 @@ uv run --locked --no-dev quant-doc2db extract /path/to/report.pdf \
   --output output/report.json
 ```
 
-Agent 研究记录使用 SQLite。财务模块支持 SQLite / PostgreSQL 17，并区分市场公开时点与系统可见时点，适合保留更正前后的历史版本。详细配置与 SDK 示例见 [财务使用指南](docs/USAGE.md)。
+Agent 研究记录使用 SQLite。财务模块支持 SQLite / PostgreSQL 17，并区分市场公开时点与系统可见时点，适合保留更正前后的历史版本。详细配置与 SDK 示例见 [财务使用指南](docs/guides/financial.md)。
 
 ## 文档
 
+[文档导航](docs/README.md) · [仓库结构与维护约定](docs/development/layout.md)
+
 | 文档 | 内容 |
 |---|---|
-| [Agent 使用指南](docs/AGENT.md) | 工具、任务类型、预算、状态、存储与回放 |
-| [财务使用指南](docs/USAGE.md) | 财务 CLI / SDK、数据库与历史查询 |
-| [示例](examples/agent/) | 四类合成材料与运行说明 |
-| [开发与评测记录](docs/DEVELOPMENT_RECORD.md) | 阶段进展、Benchmark、已知问题与原始归档 |
+| [Agent 使用指南](docs/guides/agent.md) | 工具、任务类型、预算、状态、存储与回放 |
+| [财务使用指南](docs/guides/financial.md) | 财务 CLI / SDK、数据库与历史查询 |
+| [示例](examples/agent) | 四类合成材料与运行说明 |
+| [开发与评测记录](docs/development/record.md) | 阶段进展、Benchmark、已知问题与原始归档 |
 
 ## 贡献
 

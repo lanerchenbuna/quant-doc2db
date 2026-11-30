@@ -33,7 +33,7 @@ uv run --locked python scripts/agent_real_benchmark.py score \
 
 ## 首次结果
 
-三臂及24条轨迹已完成。候选匹配为规则14/81、固定LLM76/81、自主Agent50/81；按预登记口径修复净增0。Agent调用109次，固定18次，当前未显示自主编排收益。[完整报告](../../docs/AGENT_EVALUATION.md) · [冻结成绩](results.json) · [诊断](diagnostics.json)
+三臂及24条轨迹已完成。候选匹配为规则14/81、固定LLM76/81、自主Agent50/81；按预登记口径修复净增0。Agent调用109次，固定18次，当前未显示自主编排收益。[完整报告](../../docs/evaluation/agent-v1.md) · [冻结成绩](results.json) · [诊断](diagnostics.json)
 
 事后对唯一被标为获准不匹配的关系字段原句复查，识别到词组评分假阴性，敏感性Agent51/81；不覆盖冻结50/81。[评分审计](score-audit.json)
 

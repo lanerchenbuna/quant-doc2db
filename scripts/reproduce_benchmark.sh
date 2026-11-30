@@ -15,13 +15,13 @@ fi
 
 runner=(uv run --locked --no-dev python)
 for corpus in benchmarks/v6/{blind,confirmation,qualification}; do
-    "${runner[@]}" scripts/fetch_benchmark.py --corpus-dir "$corpus"
-    "${runner[@]}" scripts/check_benchmark.py --corpus-dir "$corpus"
+    "${runner[@]}" -m scripts.data.fetch_benchmark --corpus-dir "$corpus"
+    "${runner[@]}" -m scripts.checks.benchmark --corpus-dir "$corpus"
 done
 if [[ "${1:-}" == "--release-check" ]]; then
     for corpus in benchmarks/v6/{calibrated,qualification/caption-audit}; do
-        "${runner[@]}" scripts/check_benchmark.py --corpus-dir "$corpus"
+        "${runner[@]}" -m scripts.checks.benchmark --corpus-dir "$corpus"
     done
 fi
-"${runner[@]}" scripts/compare_issuer_schedule.py
-"${runner[@]}" scripts/replay_archive.py "$@"
+"${runner[@]}" -m scripts.benchmarks.compare_issuer_schedule
+"${runner[@]}" -m scripts.benchmarks.replay_archive "$@"

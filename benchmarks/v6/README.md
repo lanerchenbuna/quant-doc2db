@@ -1,6 +1,6 @@
 # SEC archive benchmark
 
-Thirty previously unseen US issuers form three successive cohorts of ten. Each has a dated selection rule, accession IDs, source hashes, exclusion record, original-table labels and separate results for the two extraction models. The newest prospective test is `qualification`. [Study results and limitations](../../docs/BENCHMARK.md#sec-跨市场回放)
+Thirty previously unseen US issuers form three successive cohorts of ten. Each has a dated selection rule, accession IDs, source hashes, exclusion record, original-table labels and separate results for the two extraction models. The newest prospective test is `qualification`. [Study results and limitations](../../docs/evaluation/README.md#sec-跨市场回放)
 
 ## Obtain the original filings
 
@@ -10,7 +10,7 @@ Thirty previously unseen US issuers form three successive cohorts of ten. Each h
 
 On first use, the script downloads four public Parquet shards (2.31 GiB combined). The archive is pinned to revision `43de32c4c3cd4a56c26757345a4ec6db04fccda0`. The loader verifies each shard hash, extracts the row’s original XHTML from its `content` column, encodes it as UTF-8 and verifies the filing hash. Character offsets refer to that exact text. Agreement with the recorded archive bytes is verifiable. The study did not independently compare every document with a live EDGAR download. Selection receipts and raw filings with different bytes are rejected. Network access is needed on a first download, with no account or contact information. Cached shards and filings can be reused offline once dependencies are installed. [Pinned mirror](https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR/tree/43de32c4c3cd4a56c26757345a4ec6db04fccda0/10-K)
 
-To restore only the latest ten, run `uv run --locked python scripts/fetch_benchmark.py --corpus-dir benchmarks/v6/qualification`. For already acquired filings, `--originals-dir /path/to/files` imports by SHA-256. The repository distributes compact labels, provenance, statistics and archived SEC model responses. The project license applies to its code. Issuer filings retain their original provenance and are downloaded separately. Raw filings and vendor credentials stay outside Git. [Fetcher](../../scripts/fetch_benchmark.py)
+To restore only the latest ten, run `uv run --locked python -m scripts.data.fetch_benchmark --corpus-dir benchmarks/v6/qualification`. For already acquired filings, `--originals-dir /path/to/files` imports by SHA-256. The repository distributes compact labels, provenance, statistics and archived SEC model responses. The project license applies to its code. Issuer filings retain their original provenance and are downloaded separately. Raw filings and vendor credentials stay outside Git. [Fetcher](../../scripts/data/fetch_benchmark.py)
 
 ## Sampling and labels
 

@@ -4,19 +4,19 @@ cd "$(dirname "$0")/.."
 run=(uv run --locked python)
 case "${1:-}" in
   "")
-    "${run[@]}" scripts/cn_research_results.py check ;;
+    "${run[@]}" -m scripts.cn.results check ;;
   --from-originals)
-    "${run[@]}" scripts/cn_research_sources.py restore
-    "${run[@]}" scripts/cn_research_sources.py restore-corrections
-    "${run[@]}" scripts/fetch_benchmark.py --market cn --corpus-dir benchmarks/v3/development
-    "${run[@]}" scripts/cn_research_labels.py --originals
-    "${run[@]}" scripts/replay_cn_baseline.py
-    "${run[@]}" scripts/cn_research_pit.py --exercise > artifacts/cn-research/pit-sqlite.jsonl
-    "${run[@]}" scripts/cn_research_results.py check ;;
+    "${run[@]}" -m scripts.cn.sources restore
+    "${run[@]}" -m scripts.cn.sources restore-corrections
+    "${run[@]}" -m scripts.data.fetch_benchmark --market cn --corpus-dir benchmarks/v3/development
+    "${run[@]}" -m scripts.cn.labels --originals
+    "${run[@]}" -m scripts.cn.replay_baseline
+    "${run[@]}" -m scripts.cn.pit --exercise > artifacts/cn-research/pit-sqlite.jsonl
+    "${run[@]}" -m scripts.cn.results check ;;
   --improved)
-    "${run[@]}" scripts/cn_research_improvement_check.py check ;;
+    "${run[@]}" -m scripts.cn.improvement_check check ;;
   --improved-from-originals)
-    "${run[@]}" scripts/cn_research_sources.py restore
-    "${run[@]}" scripts/cn_research_improvement_check.py replay ;;
+    "${run[@]}" -m scripts.cn.sources restore
+    "${run[@]}" -m scripts.cn.improvement_check replay ;;
   *) echo "Usage: $0 [--from-originals|--improved|--improved-from-originals]" >&2; exit 2 ;;
 esac

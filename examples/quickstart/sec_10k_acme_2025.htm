@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+      xmlns:xbrli="http://www.xbrl.org/2003/instance"
+      xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+      xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+      xmlns:us-gaap="http://fasb.org/us-gaap/2025"
+      xmlns:acme="http://acme-corp.example.com/20251231">
+<head>
+  <title>ACME CORP - Form 10-K (FY2025 Public-Domain Demonstration Excerpt)</title>
+</head>
+<body>
+  <div style="display:none">
+    <ix:header>
+      <ix:resources>
+        <xbrli:unit id="usd">
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unit>
+        <xbrli:context id="ctx_fy2025_consolidated">
+          <xbrli:entity><xbrli:identifier scheme="http://www.sec.gov/CIK">0001999999</xbrli:identifier></xbrli:entity>
+          <xbrli:period>
+            <xbrli:startDate>2025-01-01</xbrli:startDate>
+            <xbrli:endDate>2025-12-31</xbrli:endDate>
+          </xbrli:period>
+        </xbrli:context>
+        <xbrli:context id="ctx_fy2025_seg_cloud">
+          <xbrli:entity>
+            <xbrli:identifier scheme="http://www.sec.gov/CIK">0001999999</xbrli:identifier>
+            <xbrli:segment>
+              <xbrldi:explicitMember dimension="us-gaap:StatementBusinessSegmentsAxis">acme:CloudInfrastructureMember</xbrldi:explicitMember>
+            </xbrli:segment>
+          </xbrli:entity>
+          <xbrli:period>
+            <xbrli:startDate>2025-01-01</xbrli:startDate>
+            <xbrli:endDate>2025-12-31</xbrli:endDate>
+          </xbrli:period>
+        </xbrli:context>
+        <xbrli:context id="ctx_fy2025_seg_devices">
+          <xbrli:entity>
+            <xbrli:identifier scheme="http://www.sec.gov/CIK">0001999999</xbrli:identifier>
+            <xbrli:segment>
+              <xbrldi:explicitMember dimension="us-gaap:StatementBusinessSegmentsAxis">acme:SmartDevicesMember</xbrldi:explicitMember>
+            </xbrli:segment>
+          </xbrli:entity>
+          <xbrli:period>
+            <xbrli:startDate>2025-01-01</xbrli:startDate>
+            <xbrli:endDate>2025-12-31</xbrli:endDate>
+          </xbrli:period>
+        </xbrli:context>
+        <xbrli:context id="ctx_fy2025_seg_services">
+          <xbrli:entity>
+            <xbrli:identifier scheme="http://www.sec.gov/CIK">0001999999</xbrli:identifier>
+            <xbrli:segment>
+              <xbrldi:explicitMember dimension="us-gaap:StatementBusinessSegmentsAxis">acme:EnterpriseServicesMember</xbrldi:explicitMember>
+            </xbrli:segment>
+          </xbrli:entity>
+          <xbrli:period>
+            <xbrli:startDate>2025-01-01</xbrli:startDate>
+            <xbrli:endDate>2025-12-31</xbrli:endDate>
+          </xbrli:period>
+        </xbrli:context>
+        <xbrli:context id="ctx_fy2025_seg_elim">
+          <xbrli:entity>
+            <xbrli:identifier scheme="http://www.sec.gov/CIK">0001999999</xbrli:identifier>
+            <xbrli:segment>
+              <xbrldi:explicitMember dimension="us-gaap:StatementBusinessSegmentsAxis">us-gaap:IntersegmentEliminationMember</xbrldi:explicitMember>
+            </xbrli:segment>
+          </xbrli:entity>
+          <xbrli:period>
+            <xbrli:startDate>2025-01-01</xbrli:startDate>
+            <xbrli:endDate>2025-12-31</xbrli:endDate>
+          </xbrli:period>
+        </xbrli:context>
+      </ix:resources>
+    </ix:header>
+  </div>
+
+  <section id="consolidated_income_statement" data-page="58">
+    <h2>Consolidated Statements of Operations ($ in millions)</h2>
+    <p>Total Consolidated Revenues (FY2025):
+      $<ix:nonFraction id="fact_rev_total" name="us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax" contextRef="ctx_fy2025_consolidated" unitRef="usd" scale="6" decimals="-6">10,200</ix:nonFraction>
+    </p>
+    <p>Consolidated Operating Income (FY2025):
+      $<ix:nonFraction id="fact_opinc_total" name="us-gaap:OperatingIncomeLoss" contextRef="ctx_fy2025_consolidated" unitRef="usd" scale="6" decimals="-6">2,450</ix:nonFraction>
+    </p>
+  </section>
+
+  <section id="item_7_mda" data-page="42">
+    <h2>Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations</h2>
+    <p>Cloud Infrastructure revenue increased 24% year-over-year to $5,000 million primarily driven by multi-year enterprise AI cluster deployments, while intersegment cloud hosting billed to Smart Devices totaled $600 million and was eliminated upon consolidation.</p>
+  </section>
+
+  <section id="note_2_policy_restatement" data-page="65">
+    <h2>Note 2. Summary of Significant Accounting Policies and Retrospective Segment Reclassification</h2>
+    <p>Effective Q1 2025, the Company realigned edge telemetry software from Smart Devices into Enterprise Services and retrospectively adjusted comparative segment disclosures; consolidated revenues were unaffected.</p>
+  </section>
+
+  <section id="note_18_segments" data-page="88">
+    <h2>Note 18. Segment Reporting ($ in millions)</h2>
+    <pre>
+Segment Revenue Schedule ($ in millions) | FY2025
+Cloud Infrastructure | <ix:nonFraction id="fact_seg_cloud" name="us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax" contextRef="ctx_fy2025_seg_cloud" unitRef="usd" scale="6" decimals="-6">5,000</ix:nonFraction>
+Smart Devices | <ix:nonFraction id="fact_seg_devices" name="us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax" contextRef="ctx_fy2025_seg_devices" unitRef="usd" scale="6" decimals="-6">4,000</ix:nonFraction>
+Enterprise Services | <ix:nonFraction id="fact_seg_services" name="us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax" contextRef="ctx_fy2025_seg_services" unitRef="usd" scale="6" decimals="-6">1,800</ix:nonFraction>
+Less: Intersegment eliminations | <ix:nonFraction id="fact_seg_elim" name="us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax" contextRef="ctx_fy2025_seg_elim" unitRef="usd" scale="6" decimals="-6" sign="-">600</ix:nonFraction>
+Total Consolidated Revenues | 10,200
+    </pre>
+  </section>
+</body>
+</html>

@@ -128,15 +128,15 @@ flowchart TD
 
 | Module | Responsibility |
 |---|---|
-| [`agent/`](src/quant_doc2db/agent/) | Action orchestration, tool protocols, execution state, model calls and replay |
-| [`contracts/`](src/quant_doc2db/contracts/) | Typed documents, fields, evidence, tasks and verification results |
-| [`parsing/`](src/quant_doc2db/parsing/) · [`extraction/`](src/quant_doc2db/extraction/) | Document parsing, table localization and financial candidate extraction |
-| [`anchoring/`](src/quant_doc2db/anchoring/) · [`validation/`](src/quant_doc2db/validation/) · [`repair/`](src/quant_doc2db/repair/) | Structured anchors, financial reconciliation and source-backed repair |
-| [`agent/ledger.py`](src/quant_doc2db/agent/ledger.py) · [`adapters/`](src/quant_doc2db/adapters/) | Research storage, financial ledgers and database adapters |
+| [`agent/`](src/quant_doc2db/agent) | Action orchestration, tool protocols, execution state, model calls and replay |
+| [`contracts/`](src/quant_doc2db/contracts) | Typed documents, fields, evidence, tasks and verification results |
+| [`parsing/`](src/quant_doc2db/parsing) · [`extraction/`](src/quant_doc2db/extraction) | Document parsing, table localization and financial candidate extraction |
+| [`anchoring/`](src/quant_doc2db/anchoring) · [`validation/`](src/quant_doc2db/validation) · [`repair/`](src/quant_doc2db/repair) | Structured anchors, financial reconciliation and source-backed repair |
+| [`agent/ledger.py`](src/quant_doc2db/agent/ledger.py) · [`adapters/`](src/quant_doc2db/adapters) | Research storage, financial ledgers and database adapters |
 
 ## Storage and replay
 
-Results are saved to the run directory by default. Add `--sqlite` to `agent run` to persist research records. Publication also requires `--publish` and the source's public availability time. See the [Agent guide](docs/AGENT.md#核验与发布) for field checks, versioning and historical queries.
+Results are saved to the run directory by default. Add `--sqlite` to `agent run` to persist research records. Publication also requires `--publish` and the source's public availability time. See the [Agent guide](docs/guides/agent.md#核验与发布) for field checks, versioning and historical queries.
 
 With the same implementation version, replay recorded model responses while re-executing tools and checking results:
 
@@ -159,16 +159,18 @@ uv run --locked --no-dev quant-doc2db extract /path/to/report.pdf \
   --output output/report.json
 ```
 
-Agent research records use SQLite. The financial module supports SQLite / PostgreSQL 17 and distinguishes market availability from system visibility to preserve history across corrections. See the [financial usage guide](docs/USAGE.md) for configuration and SDK examples.
+Agent research records use SQLite. The financial module supports SQLite / PostgreSQL 17 and distinguishes market availability from system visibility to preserve history across corrections. See the [financial usage guide](docs/guides/financial.md) for configuration and SDK examples.
 
 ## Documentation
 
+[Documentation index](docs/README.md) · [Repository layout and conventions](docs/development/layout.md)
+
 | Document | Contents |
 |---|---|
-| [Agent guide](docs/AGENT.md) | Tools, task types, budgets, statuses, storage and replay |
-| [Financial usage guide](docs/USAGE.md) | Financial CLI / SDK, databases and historical queries |
-| [Examples](examples/agent/) | Synthetic inputs and instructions for all four document types |
-| [Development and evaluation record](docs/DEVELOPMENT_RECORD.md) | Milestones, benchmarks, known issues and original archives |
+| [Agent guide](docs/guides/agent.md) | Tools, task types, budgets, statuses, storage and replay |
+| [Financial usage guide](docs/guides/financial.md) | Financial CLI / SDK, databases and historical queries |
+| [Examples](examples/agent) | Synthetic inputs and instructions for all four document types |
+| [Development and evaluation record](docs/development/record.md) | Milestones, benchmarks, known issues and original archives |
 
 The detailed guides are currently in Chinese.
 

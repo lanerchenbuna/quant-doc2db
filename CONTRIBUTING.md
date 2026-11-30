@@ -1,6 +1,8 @@
 # 贡献指南
 
-欢迎提交可复现的问题和改进。请先阅读 [README](README.md)、[使用指南](docs/USAGE.md) 和 [Benchmark](docs/BENCHMARK.md)，确认支持范围与当前限制。
+欢迎提交可复现的问题和改进。请先阅读 [README](README.md)、[使用指南](docs/guides/financial.md) 和 [Benchmark](docs/evaluation/README.md)，确认支持范围与当前限制。
+
+目录与依赖方向见 [仓库结构](docs/development/layout.md)，维护工具入口见 [脚本导航](scripts/README.md)。产品代码放在 `src/quant_doc2db/`；仓库脚本按职责使用完整包名导入，并从根目录以 `python -m scripts.<group>.<tool>` 运行。
 
 ## 提交问题或修改
 
@@ -16,7 +18,7 @@ uv run --locked --no-dev quant-doc2db quickstart
 ./scripts/reproduce_cn_research.sh --improved
 ```
 
-修改抽取、证据或修复逻辑时，再运行相应原件回放，并比较实际字段、证据、门禁与正确字段丢失情况。新结果另存，避免覆盖冻结标签或历史输出。原件下载条件见 [Benchmark](docs/BENCHMARK.md)。
+修改抽取、证据或修复逻辑时，再运行相应原件回放，并比较实际字段、证据、门禁与正确字段丢失情况。新结果另存，避免覆盖冻结标签或历史输出。原件下载条件见 [Benchmark](docs/evaluation/README.md)。
 
 ## 必须保留的约束
 

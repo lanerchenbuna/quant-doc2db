@@ -18,7 +18,7 @@ mkdir -p artifacts/agent-replay
 replay_dir="$(mktemp -d artifacts/agent-replay/run.XXXXXX)"
 for kind in financial announcement research news; do
   code=0
-  uv run --locked --no-dev python scripts/replay_agent_legacy.py \
+  uv run --locked --no-dev python -m scripts.agent.replay_legacy \
     --archive "benchmarks/agent-v1/smoke/$kind" \
     --output "$replay_dir/$kind" > "$replay_dir/$kind.json" || code=$?
   if [[ "$code" != 0 && "$code" != 4 ]]; then
