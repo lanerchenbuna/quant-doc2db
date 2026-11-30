@@ -1,0 +1,54 @@
+{
+  "schema": "agent_real_protocol.v2",
+  "created_at": "2026-11-30T10:42:30.139328+00:00",
+  "arms": [
+    "rules",
+    "fixed",
+    "agent"
+  ],
+  "models": [
+    "qwen-plus",
+    "qwen3-vl-plus"
+  ],
+  "per_document_budget": {
+    "steps": 14,
+    "calls": 20,
+    "tokens": 200000
+  },
+  "experiment_budget": {
+    "calls": 240,
+    "tokens": 2000000
+  },
+  "fixed": "all original pages in <=3page batches; same evidence, extractor, reviewer; no adaptive repair",
+  "rules": "unchanged weak literal broker regex; scope limited, abstain unsupported profiles",
+  "agent": "autonomous action choices with persistent host state, exact evidence blocks and typed feedback",
+  "scoring": "v2 preregistered aliases, own-field all-groups, explicitly allowed sibling context-groups; forbidden contradictions; one-to-one identity assignment; precise forecast-table target. Same labels for all arms.",
+  "denominators": "all frozen fields including empty/error/budget cases; no post-inference exclusions",
+  "metrics": [
+    "field_recall",
+    "field_precision",
+    "correct_and_grounded_proxy",
+    "locatable_fields",
+    "supported_wrong_fields_proxy",
+    "review_target_lower_bound",
+    "repair_added",
+    "repair_lost",
+    "paired_agent_fixed_increment",
+    "model_calls",
+    "input_tokens",
+    "output_tokens",
+    "source_family_macro"
+  ],
+  "pricing": "invoice and USD rates unknown: invoice_usd and vaf_per_usd null",
+  "publishing": "disabled; SUPPORTED is machine qualification, no actual release; no safety claim from zero observed errors",
+  "hypothesis": "Does persistent state and evidence binding improve grounded extraction and reduce wasted calls? Agent increment may be negative; report either outcome.",
+  "tuning_policy": "AG2 8docs revealed regression only. Freeze code/protocol/labels before first new inference; no runtime or scorer modification after seeing new predictions.",
+  "limits": [
+    "n=8 convenience cohort",
+    "same-agent silver, human0",
+    "publisher/issuer groups novel but disclosure layout may overlap",
+    "training contamination unknown",
+    "no scans",
+    "no repeated-run variance estimate"
+  ]
+}

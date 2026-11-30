@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-30",
+  "attempts": [
+    {
+      "attempt": "agent-v1-live-smoke",
+      "kind": "announcement",
+      "status": "interrupted",
+      "usage_basis": "known_cached_responses_lower_bound",
+      "known_responses": 5,
+      "known_input_tokens": 9654,
+      "known_output_tokens": 2080,
+      "interrupted_pending_requests": 1
+    },
+    {
+      "attempt": "agent-v1-live-smoke",
+      "kind": "financial",
+      "status": "NEEDS_REVIEW",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 15,
+      "known_input_tokens": 76575,
+      "known_output_tokens": 4977,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v2",
+      "kind": "announcement",
+      "status": "NEEDS_REVIEW",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 10,
+      "known_input_tokens": 55451,
+      "known_output_tokens": 4173,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v2",
+      "kind": "financial",
+      "status": "COMPLETED",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 6,
+      "known_input_tokens": 21738,
+      "known_output_tokens": 2479,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v2",
+      "kind": "news",
+      "status": "interrupted",
+      "usage_basis": "known_cached_responses_lower_bound",
+      "known_responses": 7,
+      "known_input_tokens": 18385,
+      "known_output_tokens": 1643,
+      "interrupted_pending_requests": 1
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v2",
+      "kind": "research",
+      "status": "NEEDS_REVIEW",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 6,
+      "known_input_tokens": 19326,
+      "known_output_tokens": 2198,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v3",
+      "kind": "announcement",
+      "status": "NEEDS_REVIEW",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 15,
+      "known_input_tokens": 76252,
+      "known_output_tokens": 5273,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v3",
+      "kind": "financial",
+      "status": "COMPLETED",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 6,
+      "known_input_tokens": 22654,
+      "known_output_tokens": 2481,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v3",
+      "kind": "news",
+      "status": "COMPLETED",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 7,
+      "known_input_tokens": 17497,
+      "known_output_tokens": 1399,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v3",
+      "kind": "research",
+      "status": "COMPLETED",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 6,
+      "known_input_tokens": 19959,
+      "known_output_tokens": 1956,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v4",
+      "kind": "announcement",
+      "status": "COMPLETED",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 9,
+      "known_input_tokens": 63924,
+      "known_output_tokens": 4917,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v4",
+      "kind": "financial",
+      "status": "COMPLETED",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 6,
+      "known_input_tokens": 24765,
+      "known_output_tokens": 2423,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v4",
+      "kind": "news",
+      "status": "NEEDS_REVIEW",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 14,
+      "known_input_tokens": 45536,
+      "known_output_tokens": 3194,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v4",
+      "kind": "research",
+      "status": "COMPLETED",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 6,
+      "known_input_tokens": 21653,
+      "known_output_tokens": 2022,
+      "interrupted_pending_requests": 0
+    },
+    {
+      "attempt": "agent-v1-live-smoke-v5",
+      "kind": "news",
+      "status": "COMPLETED",
+      "usage_basis": "recorded_call_sequence",
+      "known_responses": 9,
+      "known_input_tokens": 31006,
+      "known_output_tokens": 2339,
+      "interrupted_pending_requests": 0
+    }
+  ],
+  "invoice_cost_usd": null,
+  "note": "Includes interrupted and failed development attempts, not just selected runs. Interrupted request billing is unknown; incomplete runs are lower bounds."
+}

@@ -1,5 +1,7 @@
 # 使用指南
 
+本文描述既有财务管线。财报语义、公告事件、研报观点与新闻标签的自动编排入口见 [Agent 使用指南](AGENT.md)。
+
 [中文首页](../README.md) · [English overview](../README.en.md)
 
 ## 输入与输出

@@ -1,0 +1,8 @@
+{
+  "schema_version": "financial_agent_transition.v1",
+  "date": "2026-11-30",
+  "baseline_code_sha256": "d01b1671e3511eeb8e341198eb9c161b3184044c8b39df83eb27003371412293",
+  "checkout_code_sha256": "cc57cee0bcf657b0a4f4ab91a1bbad4e59d23b4fcd8817c83b8cf9da4c2a9bdf",
+  "patch_sha256": "052c40361b327b5870b624f54dcff4d22f05c86fdce1935941bdd01e70949426",
+  "purpose": "Preserve immutable financial results while adding a separate Agent entry point; requires semantic regression, not score relabeling."
+}

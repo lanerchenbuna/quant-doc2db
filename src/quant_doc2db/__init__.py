@@ -4,8 +4,11 @@ from importlib.metadata import version
 
 from quant_doc2db.adapters.postgres_generalized_ledger import PostgresGeneralizedLedger
 from quant_doc2db.adapters.sqlite_ledger import SqliteLedger
+from quant_doc2db.agent.model import OpenAITransport
+from quant_doc2db.agent.runtime import run_agent
 from quant_doc2db.anchoring.ixbrl import InlineXBRLAnchorAdapter, StatementAnchorBridge
 from quant_doc2db.anchoring.pdf_income import PdfIncomeAnchorExtractor
+from quant_doc2db.contracts.agent import AgentTask
 from quant_doc2db.contracts.generalized import (
     AnchorFact,
     DimensionalFactBundle,
@@ -50,6 +53,9 @@ from quant_doc2db.validation.generalized_verifier import (
 __version__ = version("quant-doc2db")
 
 __all__ = [
+    "AgentTask",
+    "OpenAITransport",
+    "run_agent",
     "__version__",
     "AnchorFact",
     "BoundedRepairEngine",

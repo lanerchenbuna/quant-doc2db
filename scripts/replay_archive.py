@@ -13,6 +13,8 @@ from pathlib import Path
 from typing import Any
 
 ARCHIVE_PATCHES = (
+    ("agent_v1", "agent-real-v2/reconstruct-agent-v1.patch"),
+    ("pre_agent", "agent-v1/reconstruct-financial-0.2.5.patch"),
     ("pre_cn4", "cn_research/improvement/reconstruct-pre-cn4.patch"),
     ("pre_cn", "cn_research/reconstruct-pre-cn.patch"),
     ("confirmation", "v6/reconstruct-confirmation.patch"),
@@ -96,6 +98,8 @@ def run_case(
 
 
 def checkout_reference(root: Path, reference: dict[str, Any]) -> dict[str, Any]:
+    from agent_financial_compat import registration
+
     registry = json.loads((root / "benchmarks/cn_research/sec-checkout.json").read_bytes())
     if reference["code_sha256"] != registry["baseline_code_sha256"]:
         raise ValueError("Unregistered historical checkout")
@@ -104,7 +108,10 @@ def checkout_reference(root: Path, reference: dict[str, Any]) -> dict[str, Any]:
     )
     if registry["checkout_code_sha256"] != current["baseline_code_sha256"]:
         raise ValueError("Unregistered CN source predecessor")
-    return {**reference, "code_sha256": current["checkout_code_sha256"]}
+    transition = registration()
+    if transition["baseline_code_sha256"] != current["checkout_code_sha256"]:
+        raise ValueError("Unregistered Agent predecessor")
+    return {**reference, "code_sha256": transition["checkout_code_sha256"]}
 
 
 def compare(expected: dict[str, Any], actual: dict[str, Any], market: str) -> None:

@@ -1,0 +1,938 @@
+{
+  "version": "agent_real_labels.v2",
+  "annotation": "agent_original_page_silver",
+  "independent_human_review_count": 0,
+  "records": [
+    {
+      "id": "financial_gz:1",
+      "document_id": "financial_gz",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "metric"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "广州酒家",
+            "广州酒家集团股份有限公司",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "在建工程"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "direction": {
+          "aliases": [
+            "positive"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "driver": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "投入",
+              "投资"
+            ],
+            [
+              "建设",
+              "项目"
+            ],
+            [
+              "增加"
+            ]
+          ],
+          "normalized_numbers": [],
+          "forbidden": [],
+          "context_groups": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 3,
+          "start": 269,
+          "end": 288,
+          "span_sha256": "a8e958903f9bf39640008acf0ab0c0aea4e7caf5249caebee2da536df1b63386"
+        }
+      ]
+    },
+    {
+      "id": "financial_gz:2",
+      "document_id": "financial_gz",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "metric"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "广州酒家",
+            "广州酒家集团股份有限公司",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "应付账款"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "direction": {
+          "aliases": [
+            "negative"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "driver": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "支付",
+              "偿付"
+            ],
+            [
+              "供应商"
+            ],
+            [
+              "货款"
+            ]
+          ],
+          "normalized_numbers": [],
+          "forbidden": [],
+          "context_groups": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 3,
+          "start": 308,
+          "end": 327,
+          "span_sha256": "4543bfb2904ddc4f1c9f3367709ab3a723d472c8492b9ff5dcb235de1477aac0"
+        }
+      ]
+    },
+    {
+      "id": "financial_gz:3",
+      "document_id": "financial_gz",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "metric"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "广州酒家",
+            "广州酒家集团股份有限公司",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "经营活动产生的现金流量净额"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "direction": {
+          "aliases": [
+            "negative"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "driver": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "支付"
+            ],
+            [
+              "供应商"
+            ],
+            [
+              "劳务"
+            ],
+            [
+              "到期"
+            ],
+            [
+              "承兑汇票",
+              "银行汇票"
+            ],
+            [
+              "增加"
+            ]
+          ],
+          "normalized_numbers": [],
+          "forbidden": [],
+          "context_groups": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 3,
+          "start": 328,
+          "end": 378,
+          "span_sha256": "c5447978112ba6f7094c63f40bb44f42faff7aba77bf012fca98b69eaba9f249"
+        }
+      ]
+    },
+    {
+      "id": "financial_jiayou:1",
+      "document_id": "financial_jiayou",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "metric"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "嘉友国际",
+            "嘉友国际物流股份有限公司",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "经营活动产生的现金流量净额"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "direction": {
+          "aliases": [
+            "positive"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "driver": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "预收"
+            ],
+            [
+              "客户"
+            ],
+            [
+              "业务款",
+              "业务收款"
+            ],
+            [
+              "增加"
+            ]
+          ],
+          "normalized_numbers": [],
+          "forbidden": [],
+          "context_groups": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 3,
+          "start": 77,
+          "end": 114,
+          "span_sha256": "363000add61649a6d3fb870c74f4e2f487b32cb05782f7aa10e06d68b2f43d9c"
+        }
+      ]
+    },
+    {
+      "id": "announcement_contract:1",
+      "document_id": "announcement_contract",
+      "record_type": "material_contract",
+      "identity_fields": [
+        "subject"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "浙江省围海建设集团股份有限公司",
+            "围海股份",
+            "*ST围海",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "contract_subject": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "莆田"
+            ],
+            [
+              "埭头镇"
+            ],
+            [
+              "一户一表"
+            ],
+            [
+              "设计施工总承包"
+            ]
+          ],
+          "normalized_numbers": [],
+          "forbidden": [],
+          "context_groups": []
+        },
+        "event_status": {
+          "aliases": [
+            "签署",
+            "签订",
+            "签署上述项目施工合同"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "counterparty": {
+          "aliases": [
+            "莆田市城乡供水有限公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "amount": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "155930014"
+          ]
+        },
+        "unit": {
+          "aliases": [
+            "元",
+            "人民币元"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 464,
+          "end": 485,
+          "span_sha256": "d28665ede05d0d7e9af33c3f9e4c4350edb9ddf27fb806d55c8278018b3ad9f8"
+        },
+        {
+          "page": 1,
+          "start": 301,
+          "end": 320,
+          "span_sha256": "fec3bf7bf5e10ae7dc762aacd44ee6b05dc1c73b26d6f213d0aa7ac4e34c34aa"
+        }
+      ]
+    },
+    {
+      "id": "announcement_control:1",
+      "document_id": "announcement_control",
+      "record_type": "control_change",
+      "identity_fields": [
+        "subject"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "中国高科集团股份有限公司",
+            "中国高科",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "previous_controller": {
+          "aliases": [
+            "无",
+            "无实际控制人"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "new_controller": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "东阳市人民政府国有资产监督管理办公室",
+              "东阳国资办"
+            ],
+            [
+              "孙维佳"
+            ],
+            [
+              "梁猛"
+            ],
+            [
+              "贺怡帆"
+            ],
+            [
+              "曹龙"
+            ]
+          ],
+          "normalized_numbers": [],
+          "forbidden": [],
+          "context_groups": []
+        },
+        "event_status": {
+          "aliases": [
+            "拟发生变更",
+            "拟变更",
+            "拟",
+            "将变更",
+            "拟发生变更的"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 258,
+          "end": 271,
+          "span_sha256": "3fc3ba7b11214257d3ed0267e44dc6136d258fcd8f8b5271ad260d9a327dd6e5"
+        },
+        {
+          "page": 3,
+          "start": 260,
+          "end": 306,
+          "span_sha256": "86a73cc6eb70dd4a417397b0ceb0c91024168e555ea5e2cdfb659c932a373a92"
+        }
+      ]
+    },
+    {
+      "id": "research_tobacco:1",
+      "document_id": "research_tobacco",
+      "record_type": "rating",
+      "identity_fields": [
+        "subject"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "中烟香港"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "institution": {
+          "aliases": [
+            "华泰证券",
+            "华泰研究"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "rating": {
+          "aliases": [
+            "买入"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 63,
+          "end": 65,
+          "span_sha256": "a1557ec3b0779ac2d5b7b7da25e6e237c92f79e478d3e0ae913f618944ed33b2"
+        }
+      ]
+    },
+    {
+      "id": "research_pousheng:1",
+      "document_id": "research_pousheng",
+      "record_type": "rating",
+      "identity_fields": [
+        "subject"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "宝胜国际"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "institution": {
+          "aliases": [
+            "国信证券",
+            "国信证券经济研究所"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "rating": {
+          "aliases": [
+            "优于大市"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 36,
+          "end": 40,
+          "span_sha256": "9c98ede37721a3976805850ce2ecb91aa4a65413958ba368fe72b781d8c60ad4"
+        }
+      ]
+    },
+    {
+      "id": "research_tobacco:2",
+      "document_id": "research_tobacco",
+      "record_type": "target_price",
+      "identity_fields": [
+        "subject"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "中烟香港"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "institution": {
+          "aliases": [
+            "华泰证券",
+            "华泰研究"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "price": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "39.90"
+          ]
+        },
+        "currency": {
+          "aliases": [
+            "港币",
+            "港元",
+            "HKD"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 121,
+          "end": 131,
+          "span_sha256": "edb74a19850b0f87caf42e63b47c0c247b57484431c3478bf3eb91f1c8a23bed"
+        }
+      ]
+    },
+    {
+      "id": "research_tobacco:3",
+      "document_id": "research_tobacco",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "subject",
+        "period"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "中烟香港"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "institution": {
+          "aliases": [
+            "华泰证券",
+            "华泰研究"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "归属母公司净利润",
+            "归母净利润",
+            "归属于母公司股东的净利润"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "period": {
+          "aliases": [
+            "2025",
+            "2025E",
+            "2025年",
+            "2025年度"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "value": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "916900000"
+          ]
+        },
+        "unit": {
+          "aliases": [
+            "百万",
+            "百万港元",
+            "百万港币",
+            "港币百万"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 1621,
+          "end": 1655,
+          "span_sha256": "edef60955d32bf9ab0ac73286c937a235d53f04a1a53fa4e9a3a00d24f8f7622"
+        }
+      ]
+    },
+    {
+      "id": "research_pousheng:2",
+      "document_id": "research_pousheng",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "subject",
+        "period"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "宝胜国际"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "institution": {
+          "aliases": [
+            "国信证券",
+            "国信证券经济研究所"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "净利润",
+            "归母净利润"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "period": {
+          "aliases": [
+            "2025",
+            "2025E",
+            "2025年",
+            "2025年度"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "value": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "492000000"
+          ]
+        },
+        "unit": {
+          "aliases": [
+            "百万元",
+            "人民币百万元"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 1808,
+          "end": 1836,
+          "span_sha256": "b4d37577d33f5602bf7f02d330fb826e2ae036c20db3e2c0bfb61b78c5fb3096"
+        }
+      ]
+    },
+    {
+      "id": "news_huawei:1",
+      "document_id": "news_huawei",
+      "record_type": "news_sentiment",
+      "identity_fields": [
+        "subject"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "华为",
+            "华为公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "sentiment": {
+          "aliases": [
+            "positive"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "reason": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "发布",
+              "推出"
+            ],
+            [
+              "鸿蒙"
+            ],
+            [
+              "笔记本",
+              "电脑"
+            ]
+          ],
+          "normalized_numbers": [],
+          "forbidden": [
+            "尚未发布",
+            "没有发布"
+          ],
+          "context_groups": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 2086,
+          "end": 2113,
+          "span_sha256": "1f3567dbab8bc1d28a50a78461359b1ea1ac5f1e504c517a6e80eb2032637f78"
+        }
+      ]
+    },
+    {
+      "id": "news_huawei:2",
+      "document_id": "news_huawei",
+      "record_type": "concept",
+      "identity_fields": [
+        "subject"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "华为",
+            "华为公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "concept": {
+          "aliases": [
+            "人工智能",
+            "AI"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "relationship": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "搭载",
+              "内置",
+              "融入",
+              "融合",
+              "支持",
+              "引入"
+            ],
+            [
+              "小艺",
+              "AI助手",
+              "人工智能助手",
+              "AI能力"
+            ]
+          ],
+          "normalized_numbers": [],
+          "forbidden": [
+            "不支持",
+            "未搭载",
+            "没有AI"
+          ],
+          "context_groups": [
+            {
+              "fields": [
+                "concept",
+                "relationship"
+              ],
+              "any": [
+                "人工智能",
+                "AI"
+              ]
+            }
+          ]
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 2209,
+          "end": 2222,
+          "span_sha256": "6d39d8f46e1972cab4265614b1f45a6cb0d02e7fca41eb48fa3216ef522870a4"
+        }
+      ]
+    },
+    {
+      "id": "news_toyota_jw:1",
+      "document_id": "news_toyota_jw",
+      "record_type": "news_sentiment",
+      "identity_fields": [
+        "subject"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "丰田汽车(中国)投资有限公司",
+            "丰田汽车（中国）投资有限公司",
+            "丰田汽车",
+            "丰田"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "sentiment": {
+          "aliases": [
+            "negative"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "reason": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "燃油管",
+              "燃油"
+            ],
+            [
+              "泄漏",
+              "脱落",
+              "固定器"
+            ],
+            [
+              "隐患",
+              "风险"
+            ]
+          ],
+          "normalized_numbers": [],
+          "forbidden": [
+            "不存在安全隐患"
+          ],
+          "context_groups": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 1719,
+          "end": 1741,
+          "span_sha256": "85832c0cf9743b88c2e1d8880be1c76e9b42bab0c82aec376212e71cab494f27"
+        }
+      ]
+    },
+    {
+      "id": "news_toyota_jw:2",
+      "document_id": "news_toyota_jw",
+      "record_type": "concept",
+      "identity_fields": [
+        "subject"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "丰田汽车(中国)投资有限公司",
+            "丰田汽车（中国）投资有限公司",
+            "丰田汽车",
+            "丰田"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "concept": {
+          "aliases": [
+            "汽车召回",
+            "车辆召回",
+            "召回"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "relationship": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "召回"
+            ]
+          ],
+          "normalized_numbers": [],
+          "forbidden": [
+            "未召回",
+            "否认召回"
+          ],
+          "context_groups": [
+            {
+              "fields": [
+                "concept",
+                "relationship"
+              ],
+              "any": [
+                "汽车",
+                "车辆",
+                "雷克萨斯",
+                "GX550h"
+              ]
+            }
+          ]
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 1423,
+          "end": 1448,
+          "span_sha256": "73c6a9ab4b9d16fd12b1bb526c7f7289abd1e487861bf4dc99d3690f0cc13f60"
+        }
+      ]
+    }
+  ],
+  "decision_rules": {
+    "numeric_precision": "Research forecasts use named table, not rounded narrative; previous forecasts not accepted.",
+    "semantic": "Exact aliases or all own-field factors plus preregistered permitted sibling factors. Source quotes are never substituted for predicted meaning.",
+    "sentiment": "Tone toward scoped entity event: innovation launch positive, safety defect negative; subjective silver convention.",
+    "subject": "Specified entity only; issuer self-reference company accepted for issuer disclosures.",
+    "partial_scope": "Only task-named target records scored; not exhaustive extraction. Extra predictions remain in record/status audit."
+  }
+}

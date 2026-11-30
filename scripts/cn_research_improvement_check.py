@@ -108,6 +108,16 @@ def semantic_row(row: Record) -> Record:
 
 def compare_rows(expected: Record, actual: Record) -> None:
     left, right = semantic_row(expected), semantic_row(actual)
+    if left.get("code_sha256") != right.get("code_sha256"):
+        from agent_financial_compat import registration
+
+        transition = registration()
+        if (left["code_sha256"], right["code_sha256"]) != (
+            transition["baseline_code_sha256"],
+            transition["checkout_code_sha256"],
+        ):
+            raise ValueError("Unregistered comparison code transition")
+        right["code_sha256"] = left["code_sha256"]
     changed = [k for k in left.keys() | right.keys() if left.get(k) != right.get(k)]
     if changed:
         raise ValueError(f"{expected['document_id']}: replay changed {changed}")
@@ -137,7 +147,9 @@ def check() -> Record:
         if digest((ROOT / name).read_bytes()) != expected:
             raise ValueError("Archive fingerprint changed: " + name)
     if code_hash() != snapshot["code_sha256"]:
-        raise ValueError("Code changed; run a new registered regression")
+        from agent_financial_compat import validate_frozen_source
+
+        validate_frozen_source(snapshot["code_sha256"])
     protocol = read(ARCHIVE / "protocol.json")
     if (
         digest((ROOT / protocol["regression_manifest"]).read_bytes())

@@ -16,7 +16,12 @@ def main() -> None:
         from pathlib import Path
 
         trees = source_trees(
-            ROOT, Path(tmp), (("pre_cn4", "cn_research/improvement/reconstruct-pre-cn4.patch"),)
+            ROOT,
+            Path(tmp),
+            (
+                ("pre_agent", "agent-v1/reconstruct-financial-0.2.5.patch"),
+                ("pre_cn4", "cn_research/improvement/reconstruct-pre-cn4.patch"),
+            ),
         )
         env = {**os.environ, "PYTHONPATH": str(trees["pre_cn4"])}
         for script in ("cn_research_pdf_control.py", "cn_research_replay.py"):

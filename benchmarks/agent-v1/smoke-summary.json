@@ -1,0 +1,84 @@
+{
+  "schema_version": "agent_smoke.v1",
+  "date": "2026-11-30",
+  "model": "qwen-plus",
+  "material": "synthetic_development_examples",
+  "independent_human_reviews": 0,
+  "runtime_replay_code_sha256": "cc57cee0bcf657b0a4f4ab91a1bbad4e59d23b4fcd8817c83b8cf9da4c2a9bdf",
+  "runs": [
+    {
+      "kind": "financial",
+      "status": "COMPLETED",
+      "records": 4,
+      "steps": 4,
+      "tool_sequence": [
+        "inspect_document",
+        "extract_records",
+        "verify_records",
+        "finish"
+      ],
+      "model_calls": 6,
+      "input_tokens": 24765,
+      "output_tokens": 2423,
+      "unresolved": 0
+    },
+    {
+      "kind": "announcement",
+      "status": "COMPLETED",
+      "records": 4,
+      "steps": 7,
+      "tool_sequence": [
+        "inspect_document",
+        "extract_records",
+        "verify_records",
+        "submit_records",
+        "verify_records",
+        "publish_records",
+        "finish"
+      ],
+      "model_calls": 9,
+      "input_tokens": 63924,
+      "output_tokens": 4917,
+      "unresolved": 0
+    },
+    {
+      "kind": "research",
+      "status": "COMPLETED",
+      "records": 3,
+      "steps": 4,
+      "tool_sequence": [
+        "inspect_document",
+        "extract_records",
+        "verify_records",
+        "finish"
+      ],
+      "model_calls": 6,
+      "input_tokens": 21653,
+      "output_tokens": 2022,
+      "unresolved": 0
+    },
+    {
+      "kind": "news",
+      "status": "COMPLETED",
+      "records": 2,
+      "steps": 7,
+      "tool_sequence": [
+        "inspect_document",
+        "extract_records",
+        "submit_records",
+        "verify_records",
+        "submit_records",
+        "verify_records",
+        "finish"
+      ],
+      "model_calls": 9,
+      "input_tokens": 31006,
+      "output_tokens": 2339,
+      "unresolved": 0
+    }
+  ],
+  "records_total": 13,
+  "model_calls_total": 30,
+  "not_a_generalization_benchmark": true,
+  "api_invoice_cost_usd": null
+}

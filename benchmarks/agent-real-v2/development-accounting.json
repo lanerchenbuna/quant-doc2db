@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-30",
+  "experiments": [
+    {
+      "experiment": "regression-1",
+      "suite": "benchmarks/agent-real-v2/regression",
+      "calls": 119,
+      "input_tokens": 923042,
+      "output_tokens": 51785,
+      "unknown_usage_calls": 0,
+      "results_sha256": "321520fb1bb39b5d95de08c2475734dc1ad48a5baf5627f31d1634d897a0732f",
+      "selection": "retained without score replacement"
+    },
+    {
+      "experiment": "regression-2",
+      "suite": "benchmarks/agent-real-v2/regression-final",
+      "calls": 103,
+      "input_tokens": 735620,
+      "output_tokens": 34502,
+      "unknown_usage_calls": 0,
+      "results_sha256": "05a152a217a72213409c89ed2205cb61f8b47119d620b1005cc62423619261a2",
+      "selection": "retained without score replacement"
+    },
+    {
+      "experiment": "regression-3",
+      "suite": "benchmarks/agent-real-v2/regression-final3",
+      "calls": 100,
+      "input_tokens": 729499,
+      "output_tokens": 35328,
+      "unknown_usage_calls": 0,
+      "results_sha256": "7b103ab3a526344860b796c6b8cd37f1c48ab0e36ae6dbff86e0f36cb794f9d5",
+      "selection": "all trials retained; final regression shares holdout frozen implementation"
+    },
+    {
+      "experiment": "holdout-first",
+      "suite": "benchmarks/agent-real-v2/holdout",
+      "calls": 138,
+      "input_tokens": 1038782,
+      "output_tokens": 45352,
+      "unknown_usage_calls": 0,
+      "results_sha256": "0a4525b878bdb01c31edd79eb7a4408eb40de31d4dadd0c2be8a7c5670254fdd",
+      "selection": "retained without score replacement"
+    }
+  ],
+  "totals": {
+    "calls": 460,
+    "input_tokens": 3426943,
+    "output_tokens": 166967,
+    "unknown_usage_calls": 0
+  },
+  "invoice_usd": null,
+  "vaf_per_usd": null,
+  "previous_AG2_calls_excluded": 127,
+  "replays_api_calls": 0,
+  "note": "All four completed AG3 live experiments, including two intermediate regressions; no dropped or retried holdout. Budget termination before request has no usage. Billing unknown."
+}

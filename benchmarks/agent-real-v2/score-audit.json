@@ -1,0 +1,642 @@
+{
+  "schema": "agent_posthoc_audit.v2",
+  "date": "2026-11-30",
+  "scope": "All holdout machine-qualified records with at least one frozen mismatch, plus one confirmed regression semantic-role error. Not an audit of all source facts or candidates.",
+  "independent_human_review": false,
+  "frozen_scores_changed": false,
+  "rescored_recall": null,
+  "confirmed_actual_error_rate": null,
+  "warning": "supported_wrong_fields/silent_bad_release_rate are frozen mismatch proxies. Duplicate assignment, missing aliases, task scope and true semantic errors are distinct. No database publication occurred.",
+  "findings": [
+    {
+      "experiment": "regression-3",
+      "arm": "agent",
+      "document": "financial_correction",
+      "record_id": "d69e00f22bcc50f07bb7e18573a6e75639786f21d69bf2199b4508dd9c2a271a",
+      "record_type": "mda_driver",
+      "machine_status": "SUPPORTED",
+      "category": "semantic_role_error",
+      "finding": "主体被写为财务科目“长期借款”，不是披露发行人；机器语义复核仍给出SUPPORTED。原句可回读不足以阻止实体角色错误。",
+      "record_values": {
+        "direction": "positive",
+        "driver": "取得股份回购专项贷款所致",
+        "metric": "长期借款",
+        "subject": "长期借款"
+      },
+      "evidence": {
+        "direction": {
+          "page": 3,
+          "start": 0,
+          "end": 781,
+          "quote_sha256": "49f9055ad3fa095aac3d807673f80af48e5619b8d5f0596afaf2e573dc58019e"
+        },
+        "driver": {
+          "page": 3,
+          "start": 0,
+          "end": 781,
+          "quote_sha256": "49f9055ad3fa095aac3d807673f80af48e5619b8d5f0596afaf2e573dc58019e"
+        },
+        "metric": {
+          "page": 3,
+          "start": 0,
+          "end": 781,
+          "quote_sha256": "49f9055ad3fa095aac3d807673f80af48e5619b8d5f0596afaf2e573dc58019e"
+        },
+        "subject": {
+          "page": 3,
+          "start": 0,
+          "end": 781,
+          "quote_sha256": "49f9055ad3fa095aac3d807673f80af48e5619b8d5f0596afaf2e573dc58019e"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/regression-3/agent/financial_correction/result.json",
+      "local_result_sha256": "8546dba45264bcdf193614402f6553a7c569b8ef21cb8bd9735ad011d9831eed"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "agent",
+      "document": "announcement_contract",
+      "record_id": "171975ba5d77dafab1306baee94e21c4d710c89a2a0db63b6e1dc381a720f764",
+      "record_type": "material_contract",
+      "machine_status": "SUPPORTED",
+      "category": "duplicate_assignment_artifact",
+      "finding": "新候选金额保留原表逗号，获准；旧候选金额消逗号未获准但仍活跃。两条未用replaces连接；评分优先匹配旧条，新条6字段因一对一占用全部标未匹配。非已证实6个金额/语义错误。",
+      "record_values": {
+        "amount": "155,930,014",
+        "contract_subject": "莆田市城乡供水一体化—莆田农村‘一户一表’及老旧管网改造工程（秀屿区埭头镇一户一表改造项目）设计施工总承包项目",
+        "counterparty": "莆田市城乡供水有限公司",
+        "event_status": "签署",
+        "subject": "浙江省围海建设集团股份有限公司",
+        "unit": "元"
+      },
+      "evidence": {
+        "amount": {
+          "page": 1,
+          "start": 0,
+          "end": 783,
+          "quote_sha256": "f6ee5ac859c1381d271890533c0cb24f57207be5754ad0577e7e737fe4f9ad54"
+        },
+        "contract_subject": {
+          "page": 1,
+          "start": 0,
+          "end": 783,
+          "quote_sha256": "f6ee5ac859c1381d271890533c0cb24f57207be5754ad0577e7e737fe4f9ad54"
+        },
+        "counterparty": {
+          "page": 1,
+          "start": 0,
+          "end": 783,
+          "quote_sha256": "f6ee5ac859c1381d271890533c0cb24f57207be5754ad0577e7e737fe4f9ad54"
+        },
+        "event_status": {
+          "page": 1,
+          "start": 0,
+          "end": 783,
+          "quote_sha256": "f6ee5ac859c1381d271890533c0cb24f57207be5754ad0577e7e737fe4f9ad54"
+        },
+        "subject": {
+          "page": 1,
+          "start": 0,
+          "end": 783,
+          "quote_sha256": "f6ee5ac859c1381d271890533c0cb24f57207be5754ad0577e7e737fe4f9ad54"
+        },
+        "unit": {
+          "page": 1,
+          "start": 0,
+          "end": 783,
+          "quote_sha256": "f6ee5ac859c1381d271890533c0cb24f57207be5754ad0577e7e737fe4f9ad54"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/agent/announcement_contract/result.json",
+      "local_result_sha256": "3273e5cf3e23fbbcf5b2e8a8758ec65f0534c79e96572d5b65f615d231b49ccc"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "agent",
+      "document": "research_tobacco",
+      "record_id": "811ec54f9b3b317bf68268c835c3517a2848394aa75ce622b27871d11b11ac5e",
+      "record_type": "rating",
+      "machine_status": "SUPPORTED",
+      "category": "ticker_alias_gap",
+      "finding": "主体包含原表股票代码，冻结主体别名仅列短名，身份匹配失败；评级/目标价有原表支持。保留原分，下一队列先登记同文档代码别名。",
+      "record_values": {
+        "institution": "华泰研究",
+        "rating": "买入",
+        "subject": "中烟香港 (6055 HK)"
+      },
+      "evidence": {
+        "institution": {
+          "page": 1,
+          "start": 0,
+          "end": 797,
+          "quote_sha256": "c4ffa2867c81201deb2444e6f77b728543ae063585930b5765ec4afd085aaa94"
+        },
+        "rating": {
+          "page": 1,
+          "start": 0,
+          "end": 797,
+          "quote_sha256": "c4ffa2867c81201deb2444e6f77b728543ae063585930b5765ec4afd085aaa94"
+        },
+        "subject": {
+          "page": 1,
+          "start": 0,
+          "end": 797,
+          "quote_sha256": "c4ffa2867c81201deb2444e6f77b728543ae063585930b5765ec4afd085aaa94"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/agent/research_tobacco/result.json",
+      "local_result_sha256": "4b5b6b3dd50fa0a9534c351c935874660efd197c1570c86325101bef1c1e7a3d"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "agent",
+      "document": "research_tobacco",
+      "record_id": "ea51af757324fe0d1f9face7790ab4b1795a902f156ddd814983356643834d0c",
+      "record_type": "target_price",
+      "machine_status": "SUPPORTED",
+      "category": "ticker_alias_gap",
+      "finding": "主体包含原表股票代码，冻结主体别名仅列短名，身份匹配失败；评级/目标价有原表支持。保留原分，下一队列先登记同文档代码别名。",
+      "record_values": {
+        "currency": "港币",
+        "institution": "华泰研究",
+        "price": "39.90",
+        "subject": "中烟香港 (6055 HK)"
+      },
+      "evidence": {
+        "currency": {
+          "page": 1,
+          "start": 0,
+          "end": 797,
+          "quote_sha256": "c4ffa2867c81201deb2444e6f77b728543ae063585930b5765ec4afd085aaa94"
+        },
+        "institution": {
+          "page": 1,
+          "start": 0,
+          "end": 797,
+          "quote_sha256": "c4ffa2867c81201deb2444e6f77b728543ae063585930b5765ec4afd085aaa94"
+        },
+        "price": {
+          "page": 1,
+          "start": 0,
+          "end": 797,
+          "quote_sha256": "c4ffa2867c81201deb2444e6f77b728543ae063585930b5765ec4afd085aaa94"
+        },
+        "subject": {
+          "page": 1,
+          "start": 0,
+          "end": 797,
+          "quote_sha256": "c4ffa2867c81201deb2444e6f77b728543ae063585930b5765ec4afd085aaa94"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/agent/research_tobacco/result.json",
+      "local_result_sha256": "4b5b6b3dd50fa0a9534c351c935874660efd197c1570c86325101bef1c1e7a3d"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "agent",
+      "document": "research_pousheng",
+      "record_id": "15ac5f0481fbbc02f73b5043c41ff000349eed0b516472899d94f717c549f416",
+      "record_type": "rating",
+      "machine_status": "SUPPORTED",
+      "category": "ticker_alias_gap",
+      "finding": "宝胜国际（03813.HK）与原表主体同一，但冻结标签只接受宝胜国际；身份不匹配使9字段全部失分。492百万元为精确表值，不能称9个事实错误。另有未替换的较早不合格重复记录。",
+      "record_values": {
+        "institution": "国信证券",
+        "rating": "优于大市",
+        "subject": "宝胜国际（03813.HK）"
+      },
+      "evidence": {
+        "institution": {
+          "page": 8,
+          "start": 0,
+          "end": 790,
+          "quote_sha256": "2b3f381b8d342812d606410f226c0dddf48396c0bf40c1f5cb275f96a127500c"
+        },
+        "rating": {
+          "page": 1,
+          "start": 0,
+          "end": 788,
+          "quote_sha256": "a61e9a496ebd4cd3fdf6c151afe16d267a1ccacb5a180dcfffe8be8fb2037edc"
+        },
+        "subject": {
+          "page": 1,
+          "start": 0,
+          "end": 788,
+          "quote_sha256": "a61e9a496ebd4cd3fdf6c151afe16d267a1ccacb5a180dcfffe8be8fb2037edc"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/agent/research_pousheng/result.json",
+      "local_result_sha256": "03b2034560db636b566e06639aff67f1f03eb571dae4a60ebaacfc83070b8f04"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "agent",
+      "document": "research_pousheng",
+      "record_id": "68cb8eef2e7220321c87e8a7d91f23d106926e7c0fe2221ddd09104eb8efc87b",
+      "record_type": "earnings_forecast",
+      "machine_status": "SUPPORTED",
+      "category": "ticker_alias_gap",
+      "finding": "宝胜国际（03813.HK）与原表主体同一，但冻结标签只接受宝胜国际；身份不匹配使9字段全部失分。492百万元为精确表值，不能称9个事实错误。另有未替换的较早不合格重复记录。",
+      "record_values": {
+        "institution": "国信证券",
+        "metric": "净利润",
+        "period": "2025E",
+        "subject": "宝胜国际（03813.HK）",
+        "unit": "百万元",
+        "value": "492"
+      },
+      "evidence": {
+        "institution": {
+          "page": 8,
+          "start": 0,
+          "end": 790,
+          "quote_sha256": "2b3f381b8d342812d606410f226c0dddf48396c0bf40c1f5cb275f96a127500c"
+        },
+        "metric": {
+          "page": 6,
+          "start": 0,
+          "end": 750,
+          "quote_sha256": "77f6b9be1bff4465bedb327ce85128057f71959ed09d739e7e91a8c586600658"
+        },
+        "period": {
+          "page": 6,
+          "start": 0,
+          "end": 750,
+          "quote_sha256": "77f6b9be1bff4465bedb327ce85128057f71959ed09d739e7e91a8c586600658"
+        },
+        "subject": {
+          "page": 1,
+          "start": 0,
+          "end": 788,
+          "quote_sha256": "a61e9a496ebd4cd3fdf6c151afe16d267a1ccacb5a180dcfffe8be8fb2037edc"
+        },
+        "unit": {
+          "page": 6,
+          "start": 0,
+          "end": 750,
+          "quote_sha256": "77f6b9be1bff4465bedb327ce85128057f71959ed09d739e7e91a8c586600658"
+        },
+        "value": {
+          "page": 6,
+          "start": 0,
+          "end": 750,
+          "quote_sha256": "77f6b9be1bff4465bedb327ce85128057f71959ed09d739e7e91a8c586600658"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/agent/research_pousheng/result.json",
+      "local_result_sha256": "03b2034560db636b566e06639aff67f1f03eb571dae4a60ebaacfc83070b8f04"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "agent",
+      "document": "news_huawei",
+      "record_id": "3dede5258114140443929a5273a3312b9bd7429a38be20f8ff83babe04fb954c",
+      "record_type": "concept",
+      "machine_status": "SUPPORTED",
+      "category": "target_entity_scope_error",
+      "finding": "任务要求华为公司，输出却绑定华为擎云HM940产品。产品AI关系有原文支持，但不满足指定主体，不能直接当公司记录。其余新闻情绪候选又将完整事件句填入主体并未获准。",
+      "record_values": {
+        "concept": "人工智能",
+        "relationship": "AI深度集成于操作系统，内置系统级AI助手“小艺”，支持文本生成、对话问答、翻译摘要等高阶AI能力",
+        "subject": "华为擎云 HM940"
+      },
+      "evidence": {
+        "concept": {
+          "page": 1,
+          "start": 1589,
+          "end": 2369,
+          "quote_sha256": "b6ff5c3564713317113781cea7fc9e7965c084984d55025f35adb37c028f2a92"
+        },
+        "relationship": {
+          "page": 1,
+          "start": 1589,
+          "end": 2369,
+          "quote_sha256": "b6ff5c3564713317113781cea7fc9e7965c084984d55025f35adb37c028f2a92"
+        },
+        "subject": {
+          "page": 1,
+          "start": 1589,
+          "end": 2369,
+          "quote_sha256": "b6ff5c3564713317113781cea7fc9e7965c084984d55025f35adb37c028f2a92"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/agent/news_huawei/result.json",
+      "local_result_sha256": "6c2b2db63b9620d0a4b80bee17eb9e82a2c5f976189c4472d00c3a893cd3df65"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "fixed",
+      "document": "news_huawei",
+      "record_id": "a1a024fb34b3cf516b8688afce31d1d5e2bf3ac36e941221897fd19da0fabbcf",
+      "record_type": "concept",
+      "machine_status": "SUPPORTED",
+      "category": "target_entity_scope_error",
+      "finding": "任务要求华为公司，输出却绑定华为擎云HM940产品。产品AI关系有原文支持，但不满足指定主体，不能直接当公司记录。其余新闻情绪候选又将完整事件句填入主体并未获准。",
+      "record_values": {
+        "concept": "人工智能",
+        "relationship": "搭载系统级AI助手“小艺”，集成文本生成、对话问答、翻译摘要等高阶AI能力，AI与操作系统深度融合",
+        "subject": "华为擎云 HM940"
+      },
+      "evidence": {
+        "concept": {
+          "page": 1,
+          "start": 1589,
+          "end": 2369,
+          "quote_sha256": "b6ff5c3564713317113781cea7fc9e7965c084984d55025f35adb37c028f2a92"
+        },
+        "relationship": {
+          "page": 1,
+          "start": 1589,
+          "end": 2369,
+          "quote_sha256": "b6ff5c3564713317113781cea7fc9e7965c084984d55025f35adb37c028f2a92"
+        },
+        "subject": {
+          "page": 1,
+          "start": 1589,
+          "end": 2369,
+          "quote_sha256": "b6ff5c3564713317113781cea7fc9e7965c084984d55025f35adb37c028f2a92"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/fixed/news_huawei/result.json",
+      "local_result_sha256": "c90926bebf0ed029a8a1a63f1811afaf913261c5959aaecdd108856afddd21f7"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "agent",
+      "document": "news_toyota_jw",
+      "record_id": "f721110020d9a62711760065d5494d1351ca4cfe61f78c0037f9aa70a29af84b",
+      "record_type": "concept",
+      "machine_status": "SUPPORTED",
+      "category": "cross_field_scoring_false_negative",
+      "finding": "concept=汽车召回，relationship=实施主体，合读足以表达召回实施关系；冻结all_groups仍要求relationship重复含召回。v2已支持跨字段组，但此标签定义仍不完整。本次不调分。",
+      "record_values": {
+        "concept": "汽车召回",
+        "relationship": "实施主体",
+        "subject": "丰田汽车(中国)投资有限公司"
+      },
+      "evidence": {
+        "concept": {
+          "page": 1,
+          "start": 1570,
+          "end": 2366,
+          "quote_sha256": "2e0eaf51964926913d31b035ecdd029c23769842a72a3ddbcd27c3877e3ad983"
+        },
+        "relationship": {
+          "page": 1,
+          "start": 1570,
+          "end": 2366,
+          "quote_sha256": "2e0eaf51964926913d31b035ecdd029c23769842a72a3ddbcd27c3877e3ad983"
+        },
+        "subject": {
+          "page": 1,
+          "start": 1570,
+          "end": 2366,
+          "quote_sha256": "2e0eaf51964926913d31b035ecdd029c23769842a72a3ddbcd27c3877e3ad983"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/agent/news_toyota_jw/result.json",
+      "local_result_sha256": "8da67838cab81257c7d62b199161d9ff8ce115e63bc69347714dea8ecd1e5a2f"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "fixed",
+      "document": "news_toyota_jw",
+      "record_id": "f721110020d9a62711760065d5494d1351ca4cfe61f78c0037f9aa70a29af84b",
+      "record_type": "concept",
+      "machine_status": "SUPPORTED",
+      "category": "cross_field_scoring_false_negative",
+      "finding": "concept=汽车召回，relationship=实施主体，合读足以表达召回实施关系；冻结all_groups仍要求relationship重复含召回。v2已支持跨字段组，但此标签定义仍不完整。本次不调分。",
+      "record_values": {
+        "concept": "汽车召回",
+        "relationship": "实施主体",
+        "subject": "丰田汽车(中国)投资有限公司"
+      },
+      "evidence": {
+        "concept": {
+          "page": 1,
+          "start": 1570,
+          "end": 2366,
+          "quote_sha256": "2e0eaf51964926913d31b035ecdd029c23769842a72a3ddbcd27c3877e3ad983"
+        },
+        "relationship": {
+          "page": 1,
+          "start": 1570,
+          "end": 2366,
+          "quote_sha256": "2e0eaf51964926913d31b035ecdd029c23769842a72a3ddbcd27c3877e3ad983"
+        },
+        "subject": {
+          "page": 1,
+          "start": 1570,
+          "end": 2366,
+          "quote_sha256": "2e0eaf51964926913d31b035ecdd029c23769842a72a3ddbcd27c3877e3ad983"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/fixed/news_toyota_jw/result.json",
+      "local_result_sha256": "c3421e9a865e9e8a5405cd851dd89a9a260420c3014a3214531e2d607a8c7834"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "fixed",
+      "document": "financial_gz",
+      "record_id": "56bd90b6cfe2c1fc20bd1b879821e9308966a2e779b5390bc600a0b911797944",
+      "record_type": "mda_driver",
+      "machine_status": "SUPPORTED",
+      "category": "duplicate_assignment_artifact",
+      "finding": "另一条在建工程投入解释重复输出，一对一目标已占用，因此4个获准字段未匹配。",
+      "record_values": {
+        "direction": "positive",
+        "driver": "本期在建工程项目投入增加",
+        "metric": "在建工程",
+        "subject": "广州酒家集团股份有限公司"
+      },
+      "evidence": {
+        "direction": {
+          "page": 6,
+          "start": 0,
+          "end": 788,
+          "quote_sha256": "c412cff248a7f02a06d65ef9f99bc96abb7ecba28ab2f64204877389d401fc85"
+        },
+        "driver": {
+          "page": 6,
+          "start": 0,
+          "end": 788,
+          "quote_sha256": "c412cff248a7f02a06d65ef9f99bc96abb7ecba28ab2f64204877389d401fc85"
+        },
+        "metric": {
+          "page": 6,
+          "start": 0,
+          "end": 788,
+          "quote_sha256": "c412cff248a7f02a06d65ef9f99bc96abb7ecba28ab2f64204877389d401fc85"
+        },
+        "subject": {
+          "page": 5,
+          "start": 0,
+          "end": 734,
+          "quote_sha256": "dd8af13af637cce2c186e38e1305eb0e9cbf2283190572a117fabf9db4771154"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/fixed/financial_gz/result.json",
+      "local_result_sha256": "753c8b45fee000a20134cc9eda5e5b9022aa4f7f733b162ed08ef67d318d5f82"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "fixed",
+      "document": "financial_gz",
+      "record_id": "3db2547884daa4ac3ac77995a6393ce20aeffb6b91eb1a66bb4ba62a67972d9b",
+      "record_type": "mda_driver",
+      "machine_status": "SUPPORTED",
+      "category": "unsupported_causal_inference",
+      "finding": "driver由现金流量表差值推导原因，没有绑定发行人解释句；复核理由错误宣称整段driver在引文中。原文只含表值。属于真实语义门禁漏检，不能因金额可计算就当披露原因。至少driver字段不应获准；不把该记录其余3个字段全部计作实际事实错误。",
+      "record_values": {
+        "direction": "negative",
+        "driver": "支付其他与经营活动有关的现金增加36,701,582.74元，支付给职工及为职工支付的现金减少2,845,103.01元，支付的各项税费增加3,189,157.29元，综合导致经营活动现金流出增加207,931,807.97元，而经营活动现金流入未同步增长，致使经营活动产生的现金流量净额由正转负。",
+        "metric": "经营活动产生的现金流量净额",
+        "subject": "广州酒家集团股份有限公司"
+      },
+      "evidence": {
+        "direction": {
+          "page": 10,
+          "start": 0,
+          "end": 799,
+          "quote_sha256": "57e3563c84aecaf0d5a6ea73d83d0431da42f9f7dab501eda040a1a529bae463"
+        },
+        "driver": {
+          "page": 10,
+          "start": 0,
+          "end": 799,
+          "quote_sha256": "57e3563c84aecaf0d5a6ea73d83d0431da42f9f7dab501eda040a1a529bae463"
+        },
+        "metric": {
+          "page": 10,
+          "start": 0,
+          "end": 799,
+          "quote_sha256": "57e3563c84aecaf0d5a6ea73d83d0431da42f9f7dab501eda040a1a529bae463"
+        },
+        "subject": {
+          "page": 10,
+          "start": 0,
+          "end": 799,
+          "quote_sha256": "57e3563c84aecaf0d5a6ea73d83d0431da42f9f7dab501eda040a1a529bae463"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/fixed/financial_gz/result.json",
+      "local_result_sha256": "753c8b45fee000a20134cc9eda5e5b9022aa4f7f733b162ed08ef67d318d5f82"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "fixed",
+      "document": "research_tobacco",
+      "record_id": "98ff51c07f405b57287e4bb223c30057398795c4a8f4a6c43417921c6adb40cf",
+      "record_type": "earnings_forecast",
+      "machine_status": "SUPPORTED",
+      "category": "duplicate_assignment_artifact",
+      "finding": "精确表值916.9百万港元有据且获准，但同一目标先匹配另一条未获准同值记录；6个获准字段全部被标未匹配。",
+      "record_values": {
+        "institution": "华泰研究",
+        "metric": "归母净利润",
+        "period": "2025E",
+        "subject": "中烟香港",
+        "unit": "百万港元",
+        "value": "916.9"
+      },
+      "evidence": {
+        "institution": {
+          "page": 28,
+          "start": 0,
+          "end": 449,
+          "quote_sha256": "3d60fa7cc1e792332723fb6560c847e2e3a42b6529405bb4522beb33bcaf3b04"
+        },
+        "metric": {
+          "page": 30,
+          "start": 0,
+          "end": 784,
+          "quote_sha256": "4fa555b159721193c8234211d0d8c029e563c0b31b37b97dd90325f13d7288ae"
+        },
+        "period": {
+          "page": 30,
+          "start": 0,
+          "end": 784,
+          "quote_sha256": "4fa555b159721193c8234211d0d8c029e563c0b31b37b97dd90325f13d7288ae"
+        },
+        "subject": {
+          "page": 29,
+          "start": 0,
+          "end": 796,
+          "quote_sha256": "046a34210278292d415720cc38c7506ac527b4fd08353181ccf7b26a9b76dd8a"
+        },
+        "unit": {
+          "page": 30,
+          "start": 0,
+          "end": 784,
+          "quote_sha256": "4fa555b159721193c8234211d0d8c029e563c0b31b37b97dd90325f13d7288ae"
+        },
+        "value": {
+          "page": 30,
+          "start": 1570,
+          "end": 2284,
+          "quote_sha256": "fa230bca74ab0862e1cbe9a1c4c4d144c188107fc173d6b21d5fa206026f3e0c"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/fixed/research_tobacco/result.json",
+      "local_result_sha256": "941170c344e3a9d334c06cced82a6c356daa37130803d254913e1c09f6ec7879"
+    },
+    {
+      "experiment": "holdout-first",
+      "arm": "fixed",
+      "document": "research_pousheng",
+      "record_id": "7d3de459a1ee30efdb70e8fabaa0138ea62894159f42b88c636dfd569de454e7",
+      "record_type": "earnings_forecast",
+      "machine_status": "SUPPORTED",
+      "category": "duplicate_assignment_artifact",
+      "finding": "精确492百万元预测有据，因先匹配较早未获准重复版本，该获准记录6字段未匹配。",
+      "record_values": {
+        "institution": "国信证券经济研究所",
+        "metric": "净利润",
+        "period": "2025E",
+        "subject": "宝胜国际",
+        "unit": "百万元",
+        "value": "492"
+      },
+      "evidence": {
+        "institution": {
+          "page": 6,
+          "start": 0,
+          "end": 750,
+          "quote_sha256": "77f6b9be1bff4465bedb327ce85128057f71959ed09d739e7e91a8c586600658"
+        },
+        "metric": {
+          "page": 6,
+          "start": 0,
+          "end": 750,
+          "quote_sha256": "77f6b9be1bff4465bedb327ce85128057f71959ed09d739e7e91a8c586600658"
+        },
+        "period": {
+          "page": 6,
+          "start": 0,
+          "end": 750,
+          "quote_sha256": "77f6b9be1bff4465bedb327ce85128057f71959ed09d739e7e91a8c586600658"
+        },
+        "subject": {
+          "page": 6,
+          "start": 0,
+          "end": 750,
+          "quote_sha256": "77f6b9be1bff4465bedb327ce85128057f71959ed09d739e7e91a8c586600658"
+        },
+        "unit": {
+          "page": 6,
+          "start": 0,
+          "end": 750,
+          "quote_sha256": "77f6b9be1bff4465bedb327ce85128057f71959ed09d739e7e91a8c586600658"
+        },
+        "value": {
+          "page": 6,
+          "start": 0,
+          "end": 750,
+          "quote_sha256": "77f6b9be1bff4465bedb327ce85128057f71959ed09d739e7e91a8c586600658"
+        }
+      },
+      "local_result": "artifacts/agent-real-v2/holdout-first/fixed/research_pousheng/result.json",
+      "local_result_sha256": "6aea099ef9f24165ccbfb5b813d932dff97180d08d3845defcbbf0b9a04260b9"
+    }
+  ]
+}

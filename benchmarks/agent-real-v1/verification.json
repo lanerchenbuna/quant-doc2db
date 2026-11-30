@@ -1,0 +1,78 @@
+{
+  "schema": "agent_real_verification.v1",
+  "date": "2026-11-30",
+  "completion_scope": "frozen_prospective_pilot_not_production_acceptance",
+  "init": {
+    "passed": 505,
+    "skipped": 46,
+    "mypy_files": 198,
+    "schemas": 30,
+    "exit_code": 0
+  },
+  "scoring_tests": 6,
+  "runtime_changed": false,
+  "runtime_code_sha256": "cc57cee0bcf657b0a4f4ab91a1bbad4e59d23b4fcd8817c83b8cf9da4c2a9bdf",
+  "database_gate": {
+    "required_this_turn": false,
+    "skips_not_passes": true
+  },
+  "clean_install_gate_required_this_turn": false,
+  "replay": {
+    "trajectories": 24,
+    "records_checks_journal_usage_and_summary_identical": true,
+    "live_api_calls": 0,
+    "preserved_runtime_replay_also_identical": true
+  },
+  "live": {
+    "documents": 8,
+    "field_targets": 81,
+    "calls": 127,
+    "input_tokens": 636269,
+    "output_tokens": 41508,
+    "tokens_total": 677777,
+    "unknown_usage_calls": 0,
+    "vision_calls": 0,
+    "invoice_usd": null,
+    "database_publications": 0
+  },
+  "independent_human_reviews": 0,
+  "labels": "agent_source_silver",
+  "original_scores_preserved": true,
+  "posthoc_audit_separate": true,
+  "remote_pushed": false,
+  "mermaid_diagrams_validated": 3,
+  "logs": {
+    "init": {
+      "path": "artifacts/agent-real-v1/verification/init.log",
+      "sha256": "968f8212970034705ff5ea04e5c06ccdb351ffc20412b2929eed2b7c4203e819"
+    },
+    "live": {
+      "path": "artifacts/agent-real-v1/verification/live.log",
+      "sha256": "292d387cdebda142e3d5008744bd08f8ca7064fe9538cd4873b2996e04ba9616"
+    },
+    "replay": {
+      "path": "artifacts/agent-real-v1/verification/replay.log",
+      "sha256": "dba9c398a04cf970879d82f4a3942213e532c7a9a634a904469254f20c2f736d"
+    },
+    "frozen-replay": {
+      "path": "artifacts/agent-real-v1/verification/frozen-replay.log",
+      "sha256": "2b62dab594df4ae64db2e6a8168ed2c134c9836510e6b9fe9cdd2533913f6415"
+    },
+    "typecheck": {
+      "path": "artifacts/agent-real-v1/verification/typecheck.log",
+      "sha256": "744692d85e5a8e097ce9949aa1b21b9740f3ad5fc6077e0acc8256abc61d09d8"
+    }
+  },
+  "harness_structural_score": 100,
+  "harness_subsystem_scores": {
+    "instructions": 5,
+    "state": 5,
+    "verification": 5,
+    "scope": 5,
+    "lifecycle": 5
+  },
+  "sensitive_value_scan_findings": 0,
+  "missing_document_links": 0,
+  "frozen_test_format_ast_identical": true,
+  "git_diff_check": "passed"
+}

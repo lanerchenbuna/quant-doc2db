@@ -1,0 +1,8 @@
+{
+  "schema_version": "agent_source_transition.v2",
+  "date": "2026-11-30",
+  "predecessor_code_sha256": "cc57cee0bcf657b0a4f4ab91a1bbad4e59d23b4fcd8817c83b8cf9da4c2a9bdf",
+  "checkout_code_sha256": "cdeea5f2b8b6e56babd08de7b5aeb856db6a1cc7887a923c7015cb885b5dc129",
+  "patch_sha256": "4971b261c85c667c433c94f0715cef8b170aa4999d0f987c76428de70384fd69",
+  "purpose": "Reverse only Agent optimization to AG1/AG2 runtime; old original financial reconstruction then applies unchanged."
+}

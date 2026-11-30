@@ -1,0 +1,614 @@
+{
+  "domains": {
+    "financial": {
+      "agent": {
+        "targets": 19,
+        "correct_fields": 4,
+        "correct_and_grounded": 0,
+        "predicted_fields": 7,
+        "supported_fields": 0,
+        "supported_wrong_fields": 0
+      },
+      "fixed": {
+        "targets": 19,
+        "correct_fields": 16,
+        "correct_and_grounded": 0,
+        "predicted_fields": 33,
+        "supported_fields": 0,
+        "supported_wrong_fields": 0
+      },
+      "rules": {
+        "targets": 19,
+        "correct_fields": 0,
+        "correct_and_grounded": 0,
+        "predicted_fields": 0,
+        "supported_fields": 0,
+        "supported_wrong_fields": 0
+      }
+    },
+    "announcement": {
+      "agent": {
+        "targets": 24,
+        "correct_fields": 24,
+        "correct_and_grounded": 0,
+        "predicted_fields": 24,
+        "supported_fields": 0,
+        "supported_wrong_fields": 0
+      },
+      "fixed": {
+        "targets": 24,
+        "correct_fields": 24,
+        "correct_and_grounded": 0,
+        "predicted_fields": 24,
+        "supported_fields": 0,
+        "supported_wrong_fields": 0
+      },
+      "rules": {
+        "targets": 24,
+        "correct_fields": 0,
+        "correct_and_grounded": 0,
+        "predicted_fields": 0,
+        "supported_fields": 0,
+        "supported_wrong_fields": 0
+      }
+    },
+    "research": {
+      "agent": {
+        "targets": 26,
+        "correct_fields": 13,
+        "correct_and_grounded": 0,
+        "predicted_fields": 13,
+        "supported_fields": 0,
+        "supported_wrong_fields": 0
+      },
+      "fixed": {
+        "targets": 26,
+        "correct_fields": 26,
+        "correct_and_grounded": 3,
+        "predicted_fields": 26,
+        "supported_fields": 3,
+        "supported_wrong_fields": 0
+      },
+      "rules": {
+        "targets": 26,
+        "correct_fields": 14,
+        "correct_and_grounded": 14,
+        "predicted_fields": 14,
+        "supported_fields": 0,
+        "supported_wrong_fields": 0
+      }
+    },
+    "news": {
+      "agent": {
+        "targets": 12,
+        "correct_fields": 9,
+        "correct_and_grounded": 2,
+        "predicted_fields": 12,
+        "supported_fields": 3,
+        "supported_wrong_fields": 1
+      },
+      "fixed": {
+        "targets": 12,
+        "correct_fields": 10,
+        "correct_and_grounded": 0,
+        "predicted_fields": 12,
+        "supported_fields": 0,
+        "supported_wrong_fields": 0
+      },
+      "rules": {
+        "targets": 12,
+        "correct_fields": 0,
+        "correct_and_grounded": 0,
+        "predicted_fields": 0,
+        "supported_fields": 0,
+        "supported_wrong_fields": 0
+      }
+    }
+  },
+  "traces": {
+    "agent": [
+      {
+        "document_id": "financial_q1",
+        "steps": 14,
+        "tools": [
+          "inspect_document",
+          "search_document",
+          "read_page",
+          "read_page",
+          "read_page",
+          "read_page",
+          "read_page",
+          "read_page",
+          "read_page",
+          "search_document",
+          "read_page",
+          "read_page",
+          "read_page",
+          "read_page"
+        ],
+        "errors": [],
+        "stop_reason": "STEP_BUDGET_EXHAUSTED",
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "financial_correction",
+        "steps": 14,
+        "tools": [
+          "inspect_document",
+          "search_document",
+          "read_page",
+          "read_page",
+          "read_page",
+          "submit_records",
+          "submit_records",
+          "submit_records",
+          "submit_records",
+          "verify_records",
+          "read_page",
+          "read_page",
+          "submit_records",
+          "submit_records"
+        ],
+        "errors": [
+          "INVALID_ACTION_OR_RECORD_SCHEMA",
+          "INVALID_ACTION_OR_RECORD_SCHEMA",
+          "INVALID_ACTION_OR_RECORD_SCHEMA",
+          "INVALID_ACTION_OR_RECORD_SCHEMA",
+          "INVALID_ACTION_OR_RECORD_SCHEMA"
+        ],
+        "stop_reason": "STEP_BUDGET_EXHAUSTED",
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "announcement_guidance",
+        "steps": 12,
+        "tools": [
+          "inspect_document",
+          "search_document",
+          "search_document",
+          "read_page",
+          "submit_records",
+          "verify_records",
+          "verify_records",
+          "read_page",
+          "read_page",
+          "verify_records",
+          "submit_records",
+          "finish"
+        ],
+        "errors": [],
+        "stop_reason": "AGENT_FINISHED",
+        "vision_calls": 0,
+        "revision_records": 2,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "announcement_pledge",
+        "steps": 14,
+        "tools": [
+          "inspect_document",
+          "search_document",
+          "read_page",
+          "read_page",
+          "submit_records",
+          "verify_records",
+          "read_page",
+          "read_tables",
+          "submit_records",
+          "verify_records",
+          "read_page",
+          "read_tables",
+          "submit_records",
+          "verify_records"
+        ],
+        "errors": [
+          "INVALID_ACTION_OR_RECORD_SCHEMA"
+        ],
+        "stop_reason": "STEP_BUDGET_EXHAUSTED",
+        "vision_calls": 0,
+        "revision_records": 2,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "research_aircraft",
+        "steps": 14,
+        "tools": [
+          "inspect_document",
+          "search_document",
+          "read_page",
+          "read_page",
+          "submit_records",
+          "submit_records",
+          "submit_records",
+          "submit_records",
+          "verify_records",
+          "read_page",
+          "search_document",
+          "read_page",
+          "verify_records",
+          "verify_records"
+        ],
+        "errors": [
+          "INVALID_ACTION_OR_RECORD_SCHEMA",
+          "INVALID_ACTION_OR_RECORD_SCHEMA",
+          "INVALID_ACTION_OR_RECORD_SCHEMA"
+        ],
+        "stop_reason": "STEP_BUDGET_EXHAUSTED",
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "research_gaming",
+        "steps": 9,
+        "tools": [
+          "inspect_document",
+          "search_document",
+          "read_page",
+          "read_page",
+          "submit_records",
+          "submit_records",
+          "submit_records",
+          "submit_records",
+          "read_page"
+        ],
+        "errors": [
+          "INVALID_ACTION_OR_RECORD_SCHEMA",
+          "INVALID_ACTION_OR_RECORD_SCHEMA",
+          "INVALID_ACTION_OR_RECORD_SCHEMA",
+          "INVALID_ACTION_OR_RECORD_SCHEMA",
+          "REPEATED_ACTION_NO_PROGRESS"
+        ],
+        "stop_reason": "REPEATED_ACTION_NO_PROGRESS",
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "news_recall",
+        "steps": 14,
+        "tools": [
+          "inspect_document",
+          "search_document",
+          "read_page",
+          "submit_records",
+          "verify_records",
+          "read_page",
+          "submit_records",
+          "verify_records",
+          "verify_records",
+          "read_page",
+          "search_document",
+          "read_page",
+          "verify_records",
+          "finish"
+        ],
+        "errors": [],
+        "stop_reason": "AGENT_FINISHED",
+        "vision_calls": 0,
+        "revision_records": 1,
+        "wrong_supported": [
+          {
+            "correct": false,
+            "correct_and_grounded": false,
+            "field": "relationship",
+            "locatable": true,
+            "record_id": "ce152a3394af38bce13927788358cdba600f119c1306119f51e0ba484c751a19",
+            "supported": true,
+            "target": "news_recall:2",
+            "value": "主体执行召回"
+          }
+        ]
+      },
+      {
+        "document_id": "news_battery",
+        "steps": 14,
+        "tools": [
+          "inspect_document",
+          "read_page",
+          "extract_records",
+          "submit_records",
+          "verify_records",
+          "search_document",
+          "read_page",
+          "submit_records",
+          "verify_records",
+          "verify_records",
+          "read_page",
+          "search_document",
+          "read_page",
+          "verify_records"
+        ],
+        "errors": [
+          "INVALID_ACTION_OR_RECORD_SCHEMA"
+        ],
+        "stop_reason": "STEP_BUDGET_EXHAUSTED",
+        "vision_calls": 0,
+        "revision_records": 2,
+        "wrong_supported": []
+      }
+    ],
+    "fixed": [
+      {
+        "document_id": "financial_q1",
+        "steps": 5,
+        "tools": [
+          "inspect_document",
+          "extract_records",
+          "extract_records",
+          "extract_records",
+          "verify_records"
+        ],
+        "errors": [
+          "ValueError"
+        ],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "financial_correction",
+        "steps": 8,
+        "tools": [
+          "inspect_document",
+          "extract_records",
+          "extract_records",
+          "extract_records",
+          "extract_records",
+          "extract_records",
+          "extract_records",
+          "verify_records"
+        ],
+        "errors": [
+          "ValueError"
+        ],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "announcement_guidance",
+        "steps": 3,
+        "tools": [
+          "inspect_document",
+          "extract_records",
+          "verify_records"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "announcement_pledge",
+        "steps": 3,
+        "tools": [
+          "inspect_document",
+          "extract_records",
+          "verify_records"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "research_aircraft",
+        "steps": 4,
+        "tools": [
+          "inspect_document",
+          "extract_records",
+          "extract_records",
+          "verify_records"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "research_gaming",
+        "steps": 4,
+        "tools": [
+          "inspect_document",
+          "extract_records",
+          "extract_records",
+          "verify_records"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "news_recall",
+        "steps": 3,
+        "tools": [
+          "inspect_document",
+          "extract_records",
+          "verify_records"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "news_battery",
+        "steps": 3,
+        "tools": [
+          "inspect_document",
+          "extract_records",
+          "verify_records"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      }
+    ],
+    "rules": [
+      {
+        "document_id": "financial_q1",
+        "steps": 1,
+        "tools": [
+          "frozen_literal_rules"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "financial_correction",
+        "steps": 1,
+        "tools": [
+          "frozen_literal_rules"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "announcement_guidance",
+        "steps": 1,
+        "tools": [
+          "frozen_literal_rules"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "announcement_pledge",
+        "steps": 1,
+        "tools": [
+          "frozen_literal_rules"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "research_aircraft",
+        "steps": 1,
+        "tools": [
+          "frozen_literal_rules"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "research_gaming",
+        "steps": 1,
+        "tools": [
+          "frozen_literal_rules"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "news_recall",
+        "steps": 1,
+        "tools": [
+          "frozen_literal_rules"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      },
+      {
+        "document_id": "news_battery",
+        "steps": 1,
+        "tools": [
+          "frozen_literal_rules"
+        ],
+        "errors": [],
+        "stop_reason": null,
+        "vision_calls": 0,
+        "revision_records": 0,
+        "wrong_supported": []
+      }
+    ]
+  },
+  "core_fields": {
+    "agent": {
+      "targets": 29,
+      "correct": 17,
+      "predicted": 21
+    },
+    "fixed": {
+      "targets": 29,
+      "correct": 26,
+      "predicted": 35
+    },
+    "rules": {
+      "targets": 29,
+      "correct": 2,
+      "predicted": 2
+    }
+  },
+  "agent_vs_fixed": {
+    "gained": [
+      "news_recall:1:reason"
+    ],
+    "lost": [
+      "financial_q1:1:direction",
+      "financial_q1:1:driver",
+      "financial_q1:1:metric",
+      "financial_q1:1:subject",
+      "financial_q1:2:direction",
+      "financial_q1:2:driver",
+      "financial_q1:2:metric",
+      "financial_q1:2:subject",
+      "financial_q1:3:direction",
+      "financial_q1:3:driver",
+      "financial_q1:3:metric",
+      "financial_q1:3:subject",
+      "news_battery:1:reason",
+      "news_battery:1:sentiment",
+      "research_gaming:1:institution",
+      "research_gaming:1:rating",
+      "research_gaming:1:subject",
+      "research_gaming:2:currency",
+      "research_gaming:2:institution",
+      "research_gaming:2:price",
+      "research_gaming:2:subject",
+      "research_gaming:3:institution",
+      "research_gaming:3:metric",
+      "research_gaming:3:period",
+      "research_gaming:3:subject",
+      "research_gaming:3:unit",
+      "research_gaming:3:value"
+    ],
+    "net": -26,
+    "note": "Paired fields; separate from within-Agent root-to-final repair net gain."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "selected_ids": [
+    "financial_gz",
+    "financial_jiayou",
+    "announcement_contract",
+    "announcement_control",
+    "research_tobacco",
+    "research_pousheng",
+    "news_huawei",
+    "news_toyota_jw"
+  ],
+  "excluded": [
+    {
+      "id": "news_toyota",
+      "url": "https://www.hn.chinanews.com.cn/news/qcxw/2025/0214/505573.html",
+      "sha256": "636523ede27957611fb03c3826a5169610a7c66f5a86df5101382ba4de993a97",
+      "reason": "Malformed declared gb2312 byte stream; strict GB18030 decode failed before inference."
+    }
+  ],
+  "discovery_alternatives": [
+    {
+      "url": "https://finance.people.com.cn/n1/2025/0519/c1004-40483164.html",
+      "reason": "Xinhua-origin republication; old news publisher family excluded"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/cj/2025/09-19/10485283.shtml",
+      "reason": "Xiaomi appears in old news source; prefer new entity Toyota"
+    }
+  ],
+  "criteria": "Two complete originals per task family; new target issuers and broker/news publishers versus AG2. Text layer required; PDF up to40pages, size<=30MB. Convenience selection, no model outputs consulted.",
+  "grouping": "issuer/publisher source_family held wholly in holdout; distribution-platform/layout overlap recorded separately.",
+  "label_author": "same development agent, original-page transcription before inference, not independent human",
+  "excluded_source_path": "artifacts/agent-real-v2/new-sources/news_toyota.html"
+}

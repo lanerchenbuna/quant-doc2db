@@ -1,0 +1,450 @@
+{
+  "arms": {
+    "agent": {
+      "domains": {
+        "financial": {
+          "targets": 16,
+          "correct_fields": 16,
+          "correct_and_grounded": 16,
+          "model_calls": 25,
+          "input_tokens": 215475,
+          "output_tokens": 7123,
+          "supported_fields": 12,
+          "supported_wrong_fields": 0
+        },
+        "announcement": {
+          "targets": 10,
+          "correct_fields": 10,
+          "correct_and_grounded": 0,
+          "model_calls": 23,
+          "input_tokens": 145517,
+          "output_tokens": 5310,
+          "supported_fields": 6,
+          "supported_wrong_fields": 6
+        },
+        "research": {
+          "targets": 22,
+          "correct_fields": 13,
+          "correct_and_grounded": 7,
+          "model_calls": 27,
+          "input_tokens": 277226,
+          "output_tokens": 9960,
+          "supported_fields": 23,
+          "supported_wrong_fields": 16
+        },
+        "news": {
+          "targets": 12,
+          "correct_fields": 5,
+          "correct_and_grounded": 5,
+          "model_calls": 25,
+          "input_tokens": 175848,
+          "output_tokens": 6906,
+          "supported_fields": 9,
+          "supported_wrong_fields": 4
+        }
+      },
+      "families": {
+        "issuer:603043": {
+          "targets": 12,
+          "correct_fields": 12,
+          "correct_and_grounded": 12,
+          "model_calls": 17,
+          "input_tokens": 161895,
+          "output_tokens": 5491,
+          "supported_fields": 8,
+          "supported_wrong_fields": 0
+        },
+        "issuer:603871": {
+          "targets": 4,
+          "correct_fields": 4,
+          "correct_and_grounded": 4,
+          "model_calls": 8,
+          "input_tokens": 53580,
+          "output_tokens": 1632,
+          "supported_fields": 4,
+          "supported_wrong_fields": 0
+        },
+        "issuer:002586": {
+          "targets": 6,
+          "correct_fields": 6,
+          "correct_and_grounded": 0,
+          "model_calls": 12,
+          "input_tokens": 75218,
+          "output_tokens": 3037,
+          "supported_fields": 6,
+          "supported_wrong_fields": 6
+        },
+        "issuer:600730": {
+          "targets": 4,
+          "correct_fields": 4,
+          "correct_and_grounded": 0,
+          "model_calls": 11,
+          "input_tokens": 70299,
+          "output_tokens": 2273,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "broker:huatai": {
+          "targets": 13,
+          "correct_fields": 13,
+          "correct_and_grounded": 7,
+          "model_calls": 14,
+          "input_tokens": 162837,
+          "output_tokens": 5834,
+          "supported_fields": 14,
+          "supported_wrong_fields": 7
+        },
+        "broker:guosen": {
+          "targets": 9,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 13,
+          "input_tokens": 114389,
+          "output_tokens": 4126,
+          "supported_fields": 9,
+          "supported_wrong_fields": 9
+        },
+        "publisher:people": {
+          "targets": 6,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 18,
+          "input_tokens": 119813,
+          "output_tokens": 5399,
+          "supported_fields": 3,
+          "supported_wrong_fields": 3
+        },
+        "publisher:chinanews_jingwei": {
+          "targets": 6,
+          "correct_fields": 5,
+          "correct_and_grounded": 5,
+          "model_calls": 7,
+          "input_tokens": 56035,
+          "output_tokens": 1507,
+          "supported_fields": 6,
+          "supported_wrong_fields": 1
+        }
+      },
+      "family_macro_recall": 0.7291666666666666,
+      "stop_reasons": {
+        "TOKEN_BUDGET_EXHAUSTED": 2,
+        "AGENT_FINISHED": 4,
+        "REPEATED_ACTION_NO_PROGRESS": 1,
+        "STEP_BUDGET_EXHAUSTED": 1
+      },
+      "actions": {
+        "inspect_document": 6,
+        "read_page": 14,
+        "extract_records": 22,
+        "verify_records": 22,
+        "finish": 4,
+        "submit_records": 4,
+        "invalid": 1
+      },
+      "errors": {
+        "REPAIR_REQUIRED_BEFORE_REVERIFY": 7,
+        "INVALID_ACTION_OR_RECORD_SCHEMA": 5,
+        "TOKEN_BUDGET_EXHAUSTED": 2,
+        "REPEATED_ACTION_NO_PROGRESS": 1
+      },
+      "revision_versions": 1,
+      "empty_documents": 0,
+      "vision_calls": 0
+    },
+    "fixed": {
+      "domains": {
+        "financial": {
+          "targets": 16,
+          "correct_fields": 16,
+          "correct_and_grounded": 16,
+          "model_calls": 10,
+          "input_tokens": 83146,
+          "output_tokens": 5796,
+          "supported_fields": 24,
+          "supported_wrong_fields": 8
+        },
+        "announcement": {
+          "targets": 10,
+          "correct_fields": 9,
+          "correct_and_grounded": 0,
+          "model_calls": 7,
+          "input_tokens": 21882,
+          "output_tokens": 2170,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "research": {
+          "targets": 22,
+          "correct_fields": 22,
+          "correct_and_grounded": 7,
+          "model_calls": 17,
+          "input_tokens": 93789,
+          "output_tokens": 6132,
+          "supported_fields": 19,
+          "supported_wrong_fields": 12
+        },
+        "news": {
+          "targets": 12,
+          "correct_fields": 5,
+          "correct_and_grounded": 5,
+          "model_calls": 4,
+          "input_tokens": 25899,
+          "output_tokens": 1955,
+          "supported_fields": 9,
+          "supported_wrong_fields": 4
+        }
+      },
+      "families": {
+        "issuer:603043": {
+          "targets": 12,
+          "correct_fields": 12,
+          "correct_and_grounded": 12,
+          "model_calls": 5,
+          "input_tokens": 56636,
+          "output_tokens": 4351,
+          "supported_fields": 20,
+          "supported_wrong_fields": 8
+        },
+        "issuer:603871": {
+          "targets": 4,
+          "correct_fields": 4,
+          "correct_and_grounded": 4,
+          "model_calls": 5,
+          "input_tokens": 26510,
+          "output_tokens": 1445,
+          "supported_fields": 4,
+          "supported_wrong_fields": 0
+        },
+        "issuer:002586": {
+          "targets": 6,
+          "correct_fields": 5,
+          "correct_and_grounded": 0,
+          "model_calls": 1,
+          "input_tokens": 2343,
+          "output_tokens": 357,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "issuer:600730": {
+          "targets": 4,
+          "correct_fields": 4,
+          "correct_and_grounded": 0,
+          "model_calls": 6,
+          "input_tokens": 19539,
+          "output_tokens": 1813,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "broker:huatai": {
+          "targets": 13,
+          "correct_fields": 13,
+          "correct_and_grounded": 7,
+          "model_calls": 13,
+          "input_tokens": 74011,
+          "output_tokens": 4175,
+          "supported_fields": 13,
+          "supported_wrong_fields": 6
+        },
+        "broker:guosen": {
+          "targets": 9,
+          "correct_fields": 9,
+          "correct_and_grounded": 0,
+          "model_calls": 4,
+          "input_tokens": 19778,
+          "output_tokens": 1957,
+          "supported_fields": 6,
+          "supported_wrong_fields": 6
+        },
+        "publisher:people": {
+          "targets": 6,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 2,
+          "input_tokens": 9273,
+          "output_tokens": 886,
+          "supported_fields": 3,
+          "supported_wrong_fields": 3
+        },
+        "publisher:chinanews_jingwei": {
+          "targets": 6,
+          "correct_fields": 5,
+          "correct_and_grounded": 5,
+          "model_calls": 2,
+          "input_tokens": 16626,
+          "output_tokens": 1069,
+          "supported_fields": 6,
+          "supported_wrong_fields": 1
+        }
+      },
+      "family_macro_recall": 0.8333333333333334,
+      "stop_reasons": {
+        "NEEDS_REVIEW": 7,
+        "COMPLETED": 1
+      },
+      "actions": {
+        "inspect_document": 8,
+        "extract_records": 31,
+        "verify_records": 8
+      },
+      "errors": {},
+      "revision_versions": 0,
+      "empty_documents": 0,
+      "vision_calls": 0
+    },
+    "rules": {
+      "domains": {
+        "financial": {
+          "targets": 16,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "announcement": {
+          "targets": 10,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "research": {
+          "targets": 22,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "news": {
+          "targets": 12,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        }
+      },
+      "families": {
+        "issuer:603043": {
+          "targets": 12,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "issuer:603871": {
+          "targets": 4,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "issuer:002586": {
+          "targets": 6,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "issuer:600730": {
+          "targets": 4,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "broker:huatai": {
+          "targets": 13,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "broker:guosen": {
+          "targets": 9,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "publisher:people": {
+          "targets": 6,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        },
+        "publisher:chinanews_jingwei": {
+          "targets": 6,
+          "correct_fields": 0,
+          "correct_and_grounded": 0,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "supported_fields": 0,
+          "supported_wrong_fields": 0
+        }
+      },
+      "family_macro_recall": 0.0,
+      "stop_reasons": {
+        "NEEDS_REVIEW": 8
+      },
+      "actions": {
+        "frozen_literal_rules": 8
+      },
+      "errors": {},
+      "revision_versions": 0,
+      "empty_documents": 8,
+      "vision_calls": 0
+    }
+  },
+  "paired": {
+    "agent_only": [
+      "announcement_contract:1:event_status"
+    ],
+    "fixed_only": [
+      "research_pousheng:1:institution",
+      "research_pousheng:1:rating",
+      "research_pousheng:1:subject",
+      "research_pousheng:2:institution",
+      "research_pousheng:2:metric",
+      "research_pousheng:2:period",
+      "research_pousheng:2:subject",
+      "research_pousheng:2:unit",
+      "research_pousheng:2:value"
+    ],
+    "net_agent_minus_fixed": -8
+  },
+  "source_family_note": "Families are issuer/publisher groups, not independent fields. Each family has one source here; no significance claim."
+}

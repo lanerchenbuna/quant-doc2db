@@ -2,6 +2,13 @@
 
 from typing import Any
 
+from quant_doc2db.contracts.agent import (
+    AgentAction,
+    AgentRun,
+    AgentTask,
+    ExtractionRecord,
+    RecordCheck,
+)
 from quant_doc2db.contracts.candidate import RawCandidate
 from quant_doc2db.contracts.common import ArtifactRef, Contract
 from quant_doc2db.contracts.evidence import EvidenceDraft, EvidenceSet
@@ -29,6 +36,11 @@ from quant_doc2db.contracts.source import SourceMetadata
 from quant_doc2db.contracts.storage import CandidateWrite, ProcessingManifest, SealedBundle
 
 CONTRACTS: dict[str, type[Contract]] = {
+    "agent_task.v1": AgentTask,
+    "agent_action.v1": AgentAction,
+    "agent_run.v1": AgentRun,
+    "extraction_record.v1": ExtractionRecord,
+    "record_check.v1": RecordCheck,
     "processing_manifest.v1": ProcessingManifest,
     "candidate_write.v1": CandidateWrite,
     "sealed_bundle.v1": SealedBundle,

@@ -1,101 +1,181 @@
 # quant-doc2db
 
-**Extract financial segment disclosures with source evidence, deterministic verification and point-in-time history.**
+**Turn financial reports, announcements, analyst research and news into structured data with source evidence.**
 
-[简体中文](README.md) · English · [Usage guide](docs/USAGE.md) · [Benchmark](docs/BENCHMARK.md)
+[简体中文](README.md) · English · [Quickstart](#quickstart) · [Architecture](#architecture) · [Documentation](#documentation)
 
-`quant-doc2db` is a Python library and CLI for native-text A-share annual-report PDFs and SEC inline-XBRL filings. It links candidates to source cells or exact text spans, checks them against consolidated financial statements, and optionally stores verified versions in SQLite or PostgreSQL 17.
+`quant-doc2db` is a Python tool for quantitative research and data engineering. Given a document and an extraction objective, an LLM agent chooses search, page reading, table parsing, visual inspection, extraction and revision tools. It returns structured fields, source locations and verification results through a CLI or Python SDK.
 
-Version **0.2.5** is experimental. Deterministic extraction runs locally. Model extraction and visual repair are optional; the demo and archived benchmark replay require no model credentials. Scanned-PDF OCR and a dedicated Hong Kong benchmark are pending.
+## Features
 
-## How it works
+- **Task-driven extraction**: describe an objective in natural language; the model selects its next action using source content and tool feedback.
+- **Traceable fields**: retain source hashes, page numbers and character offsets, with cell references for financial tables.
+- **Programmatic checks and model review**: check source text, numbers, units and periods, then review entity attribution, relationships and semantic support.
+- **Replayable execution**: record actions, candidate versions, checks and model responses for offline replay without API credentials.
+- **Data interfaces**: JSON output, a SQLite research ledger, and SQLite / PostgreSQL historical queries for financial data.
 
-```mermaid
-flowchart TD
-    A[PDF / SEC iXBRL] --> B[Deterministic statement and table parsing]
-    A --> C[Optional LLM / VLM extraction]
-    B --> D[Candidates with source evidence]
-    C --> D
-    D --> E{Evidence, units, signs and anchors}
-    E -->|Pass| F[PASS: eligible for ledger release]
-    E -->|Source-backed repair available| G[Bounded repair: new version]
-    G -->|Full verification, bounded attempts| E
-    E -->|Unresolved| H[Review or quarantine with reasons]
-```
+## Use cases
 
-The pipeline supports revenue, operating profit, profit before tax, net profit, intersegment eliminations and explicit disclosure states. Monetary arithmetic uses decimal values. An arithmetic reconciliation alone cannot authorize release, and repair cannot invent missing amounts.
+| Document | Typical extraction targets | `--kind` |
+|---|---|---|
+| Financial reports | Financial items, MD&A drivers, accounting policy changes and restatement reasons | `financial` |
+| Announcements | Share pledges, material contracts, earnings guidance and changes of control | `announcement` |
+| Analyst research | Ratings, target prices, earnings forecasts and forecast periods | `research` |
+| News | Entity-specific sentiment, concept labels and relationships | `news` |
+
+Inputs are local **PDF, HTML, TXT and Markdown** files. Use `--kind auto` to let the model choose the task type. PDF processing primarily uses the text layer; configuring a vision model enables page-image inspection tools.
 
 ## Quickstart
 
-Requirements: **Python 3.12, Git and [uv](https://docs.astral.sh/uv/)**. The demo uses SQLite and needs no Docker.
+Requires **Python 3.12**, Git and [uv](https://docs.astral.sh/uv/).
 
-```sh
+### 1. Install
+
+```bash
 git clone https://github.com/lanerchenbuna/quant-doc2db.git
 cd quant-doc2db
 uv sync --locked --no-dev
+```
+
+### 2. Extract a document
+
+Set `MODEL_API_KEY` in your shell, then run the bundled synthetic announcement. This example uses Qwen's OpenAI-compatible endpoint; substitute your own compatible service URL and model name as needed.
+
+```bash
+export MODEL_API_KEY="YOUR_API_KEY"
+
+uv run --locked --no-dev quant-doc2db agent run examples/agent/announcement.txt \
+  --kind announcement \
+  --task 'Extract announcement events, parties and event status with source evidence' \
+  --base-url https://dashscope.aliyuncs.com/compatible-mode/v1 \
+  --model qwen-plus \
+  --api-key-env MODEL_API_KEY \
+  --output-dir artifacts/agent/announcement-001
+```
+
+Replace the input path to process your own document. For PDF page inspection, add `--vision-model qwen3-vl-plus` or a vision model available through your compatible service.
+
+Credentials are read from the named environment variable; `.env` is not loaded automatically. Cloud models receive the selected source text and images. For a model server on your machine, use `--egress-policy local_only`.
+
+### 3. Inspect the output
+
+The CLI prints JSON and saves the execution record:
+
+```text
+artifacts/agent/announcement-001/
+├── result.json      # Final records, fields, checks and run status
+├── run.json         # Task and model configuration
+├── state.json       # Goals, budgets, read evidence and unresolved issues
+├── journal.jsonl    # Tool actions and results
+├── pages.json       # Parsed page text
+├── source.txt       # Original copy; extension follows the input
+└── calls/           # Model requests and responses
+```
+
+Use a new output directory for each run. Exit code `0` means completed, `4` means review is needed, and `2` indicates a configuration or execution error. Set `--max-steps`, `--max-model-calls` and `--max-total-tokens` to control the run budget.
+
+To try the financial demo without model credentials or Docker:
+
+```bash
 uv run --locked --no-dev quant-doc2db quickstart
 ```
-
-Look for `"status": "quickstart_passed"`. The bundled **synthetic** filing demonstrates rejection of an incorrect elimination sign, source-backed repair and historical queries.
-
-```sh
-# Extract the bundled synthetic filing
-uv run --locked --no-dev quant-doc2db extract \
-  src/quant_doc2db/resources/sec_10k_acme_2025.htm \
-  --issuer CIK:0001999999 --provider deterministic --output output/acme.json
-
-# Extract your own annual-report PDF; replace the path, issuer and period
-uv run --locked --no-dev quant-doc2db extract /path/to/report.pdf \
-  --issuer CN:600103 --period-end 2025-12-31 \
-  --provider deterministic --output output/report.json
-```
-
-The JSON contains an extraction and verification summary. Exit `0` means PASS; exit `4` means review or quarantine. Use `--sqlite` to persist candidates and evidence, and `--publish` to release only passing versions. Model services use `--provider openai`, a user-selected endpoint/model and `--api-key-env` naming your environment variable. Selected source sections and optional crops are sent to that endpoint; `.env` is not loaded automatically. [Configuration and storage](docs/USAGE.md)
 
 ## Python SDK
 
 ```python
-from datetime import date
+from datetime import datetime, timezone
 from pathlib import Path
 
-from quant_doc2db import extract_filing
+from quant_doc2db import AgentTask, OpenAITransport, run_agent
 
-result = extract_filing(
-    Path("/path/to/report.pdf"),
-    issuer_id="CN:600103",
-    period_end=date(2025, 12, 31),
-    provider="deterministic",
+result = run_agent(
+    Path("examples/agent/announcement.txt"),
+    task=AgentTask(
+        objective="Extract announcement events, parties and event status",
+        kind="announcement",
+        source_ref="announcement-example",
+        received_at=datetime.now(timezone.utc),
+    ),
+    model="qwen-plus",
+    transport=OpenAITransport(
+        "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "MODEL_API_KEY",
+    ),
+    output_dir=Path("artifacts/agent/sdk-001"),
 )
-print(result["verification"]["overall_status"])
+
+print(result["status"])
+for record in result["records"]:
+    print(record["record_type"], record["fields"])
 ```
 
-## Measured results and limits
+## Architecture
 
-The corrected **24-report, 12-issuer A-share regression** retains 104 frozen targets. Labels were transcribed from issuer pages by an agent; independent human coverage is zero.
-
-| Pipeline | Correct / 104 | Revenue / 44 | Profit / 40 | Reports passing / 24 | Bad / released fields |
-|---|---:|---:|---:|---:|---:|
-| Native PDF + deterministic gate and repair | 102 | 42 | 40 | 10 | 0/44 |
-| Qwen Plus + anchor gate + PDF image repair | 102 | 42 | 40 | 10 | 0/44 |
-
-Recall is **98.08%**, comprising 82 amounts and 20 disclosure states. Two genuine PDF image repairs gain two fields without losing correct fields. Mean API usage at frozen comparative tariffs is approximately **$0.000546/report**, not an invoice price.
-
-These reports have been used during development and do **not** establish generalization to new issuers. The deterministic control reaches the same accuracy, so this cohort demonstrates no additional model gain. Field review remains **57.69%**. The tool is suitable for auditable extraction and research; unattended production at scale needs further validation. Historical low-scoring results remain available. [Methods, limits and historical comparisons](docs/BENCHMARK.md)
-
-## Credential-free reproduction
-
-```sh
-# Validate archived results, receipts and hashes without downloading originals
-./scripts/reproduce_cn_research.sh --improved
-
-# Restore pinned originals and replay both 24-report pipelines; zero model calls
-./scripts/reproduce_cn_research.sh --improved-from-originals
+```mermaid
+flowchart TD
+    A[Document and extraction objective] --> B[LLM Agent]
+    B --> C[Search / pages / tables / vision tools]
+    C -->|Source content and tool feedback| B
+    B --> D[Candidate extraction and revision]
+    D --> E[Source evidence binding]
+    E --> F[Deterministic checks and semantic review]
+    F -->|Unresolved issues| B
+    F --> G[JSON results and verification records]
+    F -->|Eligible and authorized for publication| H[SQLite research ledger]
 ```
 
-Original-PDF replay needs network access to filing sources. SEC replay and its download requirements are documented in the [benchmark guide](docs/BENCHMARK.md#sec-跨市场回放).
+**The agent chooses actions; the host enforces constraints.** The controller retains budgets, read evidence and pending goals. The model references evidence blocks returned by tools, which the host maps to exact source offsets. Revisions create new versions and undergo verification again. Amounts use `Decimal`, with original values, normalized values and units stored separately.
 
-## Contributing, security and license
+| Module | Responsibility |
+|---|---|
+| [`agent/`](src/quant_doc2db/agent/) | Action orchestration, tool protocols, execution state, model calls and replay |
+| [`contracts/`](src/quant_doc2db/contracts/) | Typed documents, fields, evidence, tasks and verification results |
+| [`parsing/`](src/quant_doc2db/parsing/) · [`extraction/`](src/quant_doc2db/extraction/) | Document parsing, table localization and financial candidate extraction |
+| [`anchoring/`](src/quant_doc2db/anchoring/) · [`validation/`](src/quant_doc2db/validation/) · [`repair/`](src/quant_doc2db/repair/) | Structured anchors, financial reconciliation and source-backed repair |
+| [`agent/ledger.py`](src/quant_doc2db/agent/ledger.py) · [`adapters/`](src/quant_doc2db/adapters/) | Research storage, financial ledgers and database adapters |
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). For bugs, include your command, version, reason codes and a public filing reference in [GitHub Issues](https://github.com/lanerchenbuna/quant-doc2db/issues). Keep private filings and credentials local.
+## Storage and replay
 
-Code is licensed under [Apache-2.0](LICENSE). Original filings are fetched separately. Their rights remain with the respective owners; the code license does not grant rights to those documents.
+Results are saved to the run directory by default. Add `--sqlite` to `agent run` to persist research records. Publication also requires `--publish` and the source's public availability time. See the [Agent guide](docs/AGENT.md#核验与发布) for field checks, versioning and historical queries.
+
+With the same implementation version, replay recorded model responses while re-executing tools and checking results:
+
+```bash
+uv run --locked --no-dev quant-doc2db agent replay artifacts/agent/announcement-001 \
+  --output-dir artifacts/agent/announcement-replay
+```
+
+Replay makes no online model calls. Run directories contain source documents and model interactions; keep them under the Git-ignored `artifacts/` directory.
+
+## Financial tables and historical queries
+
+The financial module provides a separate `extract` command for native PDF segment disclosures and SEC iXBRL filings. It creates candidates through deterministic parsing or a model, then checks evidence, units, signs and reconciliation against consolidated statement anchors.
+
+```bash
+uv run --locked --no-dev quant-doc2db extract /path/to/report.pdf \
+  --issuer CN:600103 \
+  --period-end 2025-12-31 \
+  --provider deterministic \
+  --output output/report.json
+```
+
+Agent research records use SQLite. The financial module supports SQLite / PostgreSQL 17 and distinguishes market availability from system visibility to preserve history across corrections. See the [financial usage guide](docs/USAGE.md) for configuration and SDK examples.
+
+## Documentation
+
+| Document | Contents |
+|---|---|
+| [Agent guide](docs/AGENT.md) | Tools, task types, budgets, statuses, storage and replay |
+| [Financial usage guide](docs/USAGE.md) | Financial CLI / SDK, databases and historical queries |
+| [Examples](examples/agent/) | Synthetic inputs and instructions for all four document types |
+| [Development and evaluation record](docs/DEVELOPMENT_RECORD.md) | Milestones, benchmarks, known issues and original archives |
+
+The detailed guides are currently in Chinese.
+
+## Contributing
+
+Use [Issues](https://github.com/lanerchenbuna/quant-doc2db/issues) for bug reports and feature requests. Pull requests are welcome. Include reproducible steps and sanitized examples; see [Contributing](CONTRIBUTING.md) and the [Security policy](SECURITY.md).
+
+## License
+
+Code is licensed under [Apache-2.0](LICENSE). Input documents and third-party models are subject to their respective terms.

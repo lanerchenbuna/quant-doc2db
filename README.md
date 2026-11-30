@@ -1,78 +1,157 @@
 # quant-doc2db
 
-**把财报分部披露转成可追溯、可核验、可按历史时点查询的数据。**
+**用 LLM 将财报、公告、研报和新闻转换为带原文证据的结构化研究数据。**
 
-简体中文 · [English](README.en.md) · [使用指南](docs/USAGE.md) · [Benchmark](docs/BENCHMARK.md)
+简体中文 · [English](README.en.md) · [快速开始](#快速开始) · [架构](#架构) · [文档](#文档)
 
-`quant-doc2db` 是面向财务研究的 Python 库和命令行工具。它从带文本层的 A 股年报 PDF、美国 SEC iXBRL 财报中识别分部披露，将金额绑定到原页单元格或原文切片，再与合并报表核对。通过核验的版本可写入 SQLite 或 PostgreSQL 17，供后续研究与历史查询使用。
+`quant-doc2db` 是面向量化研究和数据工程的 Python 工具。给定一份文档和抽取目标，Agent 自主选择检索、读页、表格解析、视觉查证、抽取与修订工具，输出字段、原文定位和核验结果。你可以通过 CLI 处理文件，也可以通过 Python SDK 将它接入自己的数据管线。
 
-当前版本为 **0.2.5 实验版**。默认在本地执行确定性抽取；模型抽取和视觉修复可选，无需模型密钥即可运行示例与归档回放。
+## 主要能力
 
-## 能做什么
+- **任务驱动的抽取**：用自然语言描述目标，由模型根据原文和工具反馈决定下一步行动。
+- **可追溯的字段**：保留源文件哈希、页码和字符区间；财务表格支持单元格证据。
+- **程序核验与模型复核**：程序检查原文、数值、单位与期间，模型复核主体、关系和语义支持。
+- **可回放的执行**：记录行动、候选版本、核验意见与模型响应，支持无密钥离线回放。
+- **可接入的数据接口**：提供 JSON 输出、SQLite 研究账本，以及财务数据的 SQLite / PostgreSQL 历史查询。
 
-| 能力 | 用途 |
-|---|---|
-| 分部披露抽取 | 识别收入、营业利润、利润总额、净利润及分部间抵销，保留未披露和不适用状态。 |
-| 原文证据绑定 | 保存页码、表格单元格坐标或精确字符偏移，核对跨页列头与数值行的归属。 |
-| 确定性核验 | 使用十进制定点运算，检查单位、符号、证据与合并报表锚点。 |
-| 有界修复 | 根据已有原文提出有限修改；每次创建新版本并完整重验。 |
-| 历史时点查询 | 区分市场公开时间与系统可见时间，保存冻结快照及更正前后的来源版本。 |
+## 适用场景
 
-目前重点支持**有文本层、可定位原表的 A 股分部附注**；保留 SEC 跨市场解析与公开实验回放。扫描件 OCR 和港股专项验证尚未交付。
+| 文档 | 典型抽取目标 | `--kind` |
+|---|---|---|
+| 财报 | 财务科目、MD&A 变化原因、会计政策变化、重述原因 | `financial` |
+| 公告 | 股权质押、重大合同、业绩预告、控制权变更 | `announcement` |
+| 研报 | 机构评级、目标价、盈利预测及预测期间 | `research` |
+| 新闻 | 指定主体的情绪、概念标签与关系 | `news` |
 
-## 工作流程
-
-```mermaid
-flowchart TD
-    A[年报 PDF / SEC iXBRL] --> B[确定性主表与分部表解析]
-    A --> C[可选 LLM / VLM 抽取]
-    B --> D[候选字段 + 原文证据]
-    C --> D
-    D --> E{证据、单位、符号与合并锚点核验}
-    E -->|通过| F[PASS：可封存到账本]
-    E -->|有原文支持的修复候选| G[有界修复：创建新版本]
-    G -->|完整重验，受次数限制| E
-    E -->|证据不足或无法通过| H[待复核 / 隔离并记录原因]
-```
-
-金额平衡只是检查之一。缺少来源、列归属不明或口径冲突的候选会保留复核原因；修复不允许倒推数字凑平总额。
+输入支持本地 **PDF、HTML、TXT 和 Markdown**，也可用 `--kind auto` 由模型选择任务类型。PDF 以文本层解析为主；配置视觉模型后，可以调用原页图像工具辅助查证。
 
 ## 快速开始
 
-需要 **Python 3.12、Git 和 [uv](https://docs.astral.sh/uv/)**。SQLite 随 Python 提供；基础示例无需 Docker。
+需要 **Python 3.12**、Git 和 [uv](https://docs.astral.sh/uv/)。
 
-```sh
+### 1. 安装
+
+```bash
 git clone https://github.com/lanerchenbuna/quant-doc2db.git
 cd quant-doc2db
 uv sync --locked --no-dev
+```
+
+### 2. 运行一次抽取
+
+在终端环境中设置 `MODEL_API_KEY`，然后运行仓库中的合成公告示例。下面使用千问的 OpenAI 兼容端点；可替换为自己的兼容服务地址与模型名。
+
+```bash
+export MODEL_API_KEY="YOUR_API_KEY"
+
+uv run --locked --no-dev quant-doc2db agent run examples/agent/announcement.txt \
+  --kind announcement \
+  --task '抽取公告中的事件、当事人和事件状态，保留原文证据' \
+  --base-url https://dashscope.aliyuncs.com/compatible-mode/v1 \
+  --model qwen-plus \
+  --api-key-env MODEL_API_KEY \
+  --output-dir artifacts/agent/announcement-001
+```
+
+将输入路径替换为自己的文件即可。处理需要原页查证的 PDF 时，可增加 `--vision-model qwen3-vl-plus`，或指定兼容服务提供的视觉模型。
+
+程序从指定的环境变量读取凭据，不自动加载 `.env`。云端模型会接收所选原文和图像；使用本机模型服务时，可加 `--egress-policy local_only`。
+
+### 3. 查看结果
+
+终端输出 JSON，运行目录保存完整执行记录：
+
+```text
+artifacts/agent/announcement-001/
+├── result.json      # 最终记录、字段、核验与运行状态
+├── run.json         # 任务与模型配置
+├── state.json       # 目标、预算、已读证据及未解决问题
+├── journal.jsonl    # 工具行动与返回结果
+├── pages.json       # 解析后的分页文本
+├── source.txt       # 输入原件副本，扩展名随输入变化
+└── calls/           # 模型请求与响应
+```
+
+每次运行使用新的输出目录。退出码 `0` 表示完成，`4` 表示需要复核，`2` 表示配置或执行错误。使用 `--max-steps`、`--max-model-calls` 和 `--max-total-tokens` 控制运行预算。
+
+没有模型密钥时，可以先运行不依赖模型和 Docker 的财务演示：
+
+```bash
 uv run --locked --no-dev quant-doc2db quickstart
 ```
 
-输出包含 `"status": "quickstart_passed"` 即运行成功。示例使用随包提供的**合成财报**，展示抵销符号错误被拦截、基于原文修复，以及 SQLite 历史时点查询。
+## Python SDK
 
-### 抽取示例财报
+```python
+from datetime import datetime, timezone
+from pathlib import Path
 
-```sh
-uv run --locked --no-dev quant-doc2db extract \
-  src/quant_doc2db/resources/sec_10k_acme_2025.htm \
-  --issuer CIK:0001999999 \
-  --provider deterministic \
-  --output output/acme.json
+from quant_doc2db import AgentTask, OpenAITransport, run_agent
+
+result = run_agent(
+    Path("examples/agent/announcement.txt"),
+    task=AgentTask(
+        objective="抽取公告中的事件、当事人和事件状态",
+        kind="announcement",
+        source_ref="announcement-example",
+        received_at=datetime.now(timezone.utc),
+    ),
+    model="qwen-plus",
+    transport=OpenAITransport(
+        "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "MODEL_API_KEY",
+    ),
+    output_dir=Path("artifacts/agent/sdk-001"),
+)
+
+print(result["status"])
+for record in result["records"]:
+    print(record["record_type"], record["fields"])
 ```
 
-结果 JSON 包含主体、期间、锚点、核验状态和修复记录等摘要。此示例的核验结果为：
+## 架构
 
-```json
-{
-  "overall_status": "PASS",
-  "grounding_state": "PASS",
-  "reason_codes": ["VERIFICATION_PASSED"]
-}
+```mermaid
+flowchart TD
+    A[文档与抽取目标] --> B[LLM Agent]
+    B --> C[检索 / 读页 / 表格 / 视觉工具]
+    C -->|原文与工具反馈| B
+    B --> D[候选抽取与版本修订]
+    D --> E[原文证据绑定]
+    E --> F[确定性核验与语义复核]
+    F -->|待解决问题| B
+    F --> G[JSON 结果与核验记录]
+    F -->|符合发布条件且已授权| H[SQLite 研究账本]
 ```
 
-### 处理自己的 A 股年报
+**Agent 决定行动，程序执行约束。** 控制器持续保存预算、已读证据和待处理目标。模型引用程序返回的证据块，程序将引用映射到原始字符区间；修订创建新版本并重新核验。金额使用 `Decimal`，原值、归一化值和单位分别保留。
 
-```sh
+| 模块 | 职责 |
+|---|---|
+| [`agent/`](src/quant_doc2db/agent/) | 行动编排、工具协议、执行状态、模型调用与回放 |
+| [`contracts/`](src/quant_doc2db/contracts/) | 文档、字段、证据、任务和核验结果的类型定义 |
+| [`parsing/`](src/quant_doc2db/parsing/) · [`extraction/`](src/quant_doc2db/extraction/) | 文档解析、表格定位与财务候选抽取 |
+| [`anchoring/`](src/quant_doc2db/anchoring/) · [`validation/`](src/quant_doc2db/validation/) · [`repair/`](src/quant_doc2db/repair/) | 结构化锚点、财务勾稽与有依据的修复 |
+| [`agent/ledger.py`](src/quant_doc2db/agent/ledger.py) · [`adapters/`](src/quant_doc2db/adapters/) | 研究记录存储、财务账本与数据库适配 |
+
+## 保存与回放
+
+默认将结果保存到运行目录。需要持久化研究记录时，在 `agent run` 中增加 `--sqlite`；发布还需指定 `--publish` 和来源公开时间。字段核验、版本及时间查询的用法见 [Agent 指南](docs/AGENT.md#核验与发布)。
+
+同一实现版本下，可以复用已记录的模型响应，重新执行工具并核对结果：
+
+```bash
+uv run --locked --no-dev quant-doc2db agent replay artifacts/agent/announcement-001 \
+  --output-dir artifacts/agent/announcement-replay
+```
+
+回放不调用在线模型。运行目录包含原件和调用内容，适合保存在被 Git 忽略的 `artifacts/` 下。
+
+## 财务表格与历史查询
+
+财务模块提供独立的 `extract` 入口，支持原生 PDF 分部附注和 SEC iXBRL。它通过确定性解析或模型生成候选，再结合合并报表锚点检查证据、单位、符号与勾稽关系。
+
+```bash
 uv run --locked --no-dev quant-doc2db extract /path/to/report.pdf \
   --issuer CN:600103 \
   --period-end 2025-12-31 \
@@ -80,56 +159,21 @@ uv run --locked --no-dev quant-doc2db extract /path/to/report.pdf \
   --output output/report.json
 ```
 
-替换为自己的 PDF、证券代码和报告期末。退出码 `0` 表示通过，`4` 表示待复核或隔离；请读取 JSON 中的原因。使用 `--sqlite` 可持久化候选与证据，`--publish` 仅发布通过核验的版本。[模型接入、数据库与状态说明](docs/USAGE.md)
+Agent 研究记录使用 SQLite。财务模块支持 SQLite / PostgreSQL 17，并区分市场公开时点与系统可见时点，适合保留更正前后的历史版本。详细配置与 SDK 示例见 [财务使用指南](docs/USAGE.md)。
 
-### Python SDK
+## 文档
 
-```python
-from datetime import date
-from pathlib import Path
+| 文档 | 内容 |
+|---|---|
+| [Agent 使用指南](docs/AGENT.md) | 工具、任务类型、预算、状态、存储与回放 |
+| [财务使用指南](docs/USAGE.md) | 财务 CLI / SDK、数据库与历史查询 |
+| [示例](examples/agent/) | 四类合成材料与运行说明 |
+| [开发与评测记录](docs/DEVELOPMENT_RECORD.md) | 阶段进展、Benchmark、已知问题与原始归档 |
 
-from quant_doc2db import extract_filing
+## 贡献
 
-result = extract_filing(
-    Path("/path/to/report.pdf"),
-    issuer_id="CN:600103",
-    period_end=date(2025, 12, 31),
-    provider="deterministic",
-)
-print(result["verification"]["overall_status"])
-```
+欢迎通过 [Issues](https://github.com/lanerchenbuna/quant-doc2db/issues) 提交问题或功能建议，也欢迎提交 Pull Request。请附上可复现步骤及脱敏示例；开发约定见 [贡献指南](CONTRIBUTING.md)，安全问题见 [安全策略](SECURITY.md)。
 
-## 当前实测效果
+## 许可证
 
-以下为同一组 **12 家发行人、24 份 A 股年报、104 项冻结目标**的修正回归结果；标签为代理按原页转录的银标，独立人审覆盖为 0。
-
-| 方案 | 正确目标 / 104 | 收入 / 44 | 利润 / 40 | 放行报告 / 24 | 错误 / 放行字段 |
-|---|---:|---:|---:|---:|---:|
-| 原生 PDF 解析 + 确定性核验与修复 | 102 | 42 | 40 | 10 | 0/44 |
-| Qwen Plus + 锚点核验 + 原页视觉修复 | 102 | 42 | 40 | 10 | 0/44 |
-
-全口径召回为 **98.08%**，包括 82 个金额和 20 个披露状态。模型流程实际触发两次 PDF 裁剪修复，净增 2 项、正确字段丢失 0；按冻结比较费率折算的平均 API 成本约为 **$0.000546/份**，并非账单结算价。
-
-**使用边界：** 这批报告已参与调试，成绩不能代表新发行人的泛化效果。确定性对照达到相同结果，当前未证明模型的额外命中收益。字段复核需求仍为 **57.69%**，因此适合作为可审计的抽取与研究工具；大范围无人值守的数据生产仍需验证。历史盲测、失败样本及原始分母均保留。[完整指标与限制](docs/BENCHMARK.md) · [A 股实验详情](docs/CN_RESEARCH.md)
-
-## 无密钥复现
-
-```sh
-# 快速核对归档、响应哈希与指标，不下载原件、不调用模型
-./scripts/reproduce_cn_research.sh --improved
-
-# 下载哈希固定的原件，重跑 24 份千问和 24 份确定性对照
-./scripts/reproduce_cn_research.sh --improved-from-originals
-```
-
-原件回放需要联网取得公开财报，使用缓存模型响应，不产生新模型请求。SEC 的公开回放入口、下载体积与历史对照见 [Benchmark](docs/BENCHMARK.md#sec-跨市场回放)。
-
-## 文档与反馈
-
-- [使用指南](docs/USAGE.md)：可选模型、SQLite / PostgreSQL、历史时点与输出说明。
-- [Benchmark](docs/BENCHMARK.md)：实验结果、计分口径、限制和复现入口。
-- [贡献指南](CONTRIBUTING.md) · [安全策略](SECURITY.md)。
-
-问题反馈请提供命令、版本、核验原因和公开财报来源：[GitHub Issues](https://github.com/lanerchenbuna/quant-doc2db/issues)。凭据只通过环境变量名引用；项目 CLI 不会自动加载 `.env`。模型模式会将选中的原文与可选裁剪发送到用户指定端点。
-
-代码采用 **[Apache-2.0](LICENSE)** 许可证。原始财报须从来源站点另行取得，相关材料的权利归原权利人；代码许可证不替代数据授权。
+代码采用 [Apache-2.0](LICENSE) 许可证。输入文档及第三方模型遵循各自的使用条款。

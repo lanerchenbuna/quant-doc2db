@@ -1,0 +1,17 @@
+{
+  "schema": "agent_real_results_snapshot.v1",
+  "files": {
+    "README.md": "0ecf8b7578a43e0d56ba00b655c50c23b985d652b64bf43e9dbe1030479e86a7",
+    "diagnostics.json": "1d895b32de92bc012c80d78e8a8ec87bd2e5f45b41f05c0723230ccc10b18102",
+    "freeze.initial.json": "6bc3517b5f8291ad304cad96d1b5e4996c2dfc3a5cdd65b600a11d21beac248d",
+    "freeze.json": "8bb95905aa9ac7f49361d06204d58a2f342c60957f24d2107283787243bf0452",
+    "labels.json": "936a2d931501725d9624f7b06cb682b312929f1941831dec6843ced0e15ec611",
+    "manifest.json": "205f99cff5797b1157309ec4748f6a21f9de6e2a5d5e74d50bb7bf0bfca21b52",
+    "protocol.json": "05507be60e7973ee9b43d5a9f97a9a5e6cf788c8b7b3509c9b94faca206a3139",
+    "results.json": "e5327eb469c22ac0838895a6a252c336d46aba7a6c89f66e6b841112c1509784",
+    "score-audit.json": "0d58bf4f8877d22df54ead88e9dd44c185dd84033cee5144f849c39e0bb3c900",
+    "selection.json": "3959926507b2f520046ab0462d4b8809d0588219f1d69aa45abfb2158213671a",
+    "test_agent_real_benchmark.frozen.txt": "2d14875a16c74d56a1ab04ba1db3ec0ae31e3015f1a9409e0d3e0bcdd01bfe16",
+    "verification.json": "2647dde7b5ae1d5fe3e19f19e0e375e54829e596f92a9edcda4ab14074c2cda7"
+  }
+}

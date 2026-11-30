@@ -1,0 +1,1100 @@
+{
+  "version": "agent_real_labels.v1",
+  "records": [
+    {
+      "id": "financial_q1:1",
+      "document_id": "financial_q1",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "metric"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "华润博雅生物制药集团股份有限公司",
+            "博雅生物",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "营业收入",
+            "合并营业收入"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "direction": {
+          "aliases": [
+            "positive"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "driver": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "并购",
+              "收购"
+            ],
+            [
+              "绿十字"
+            ]
+          ],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 822,
+          "end": 876,
+          "quote": "注：1、报告期内，公司合并营业收入53,587.67万元，较上年同期增长19.49%，主要系并购绿十字所致。"
+        }
+      ]
+    },
+    {
+      "id": "financial_q1:2",
+      "document_id": "financial_q1",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "metric"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "华润博雅生物制药集团股份有限公司",
+            "博雅生物",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "归属于上市公司股东的净利润",
+            "归母净利润"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "direction": {
+          "aliases": [
+            "negative"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "driver": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "绿十字"
+            ],
+            [
+              "评估增值"
+            ],
+            [
+              "存货"
+            ],
+            [
+              "折旧",
+              "摊销"
+            ]
+          ],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 937,
+          "end": 996,
+          "quote": "2、报告期内，公司归属于上市公司股东的净利润13,948.42万元，较上年同期下降8.25%，主要系绿十字评估增值的存"
+        }
+      ]
+    },
+    {
+      "id": "financial_q1:3",
+      "document_id": "financial_q1",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "metric"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "华润博雅生物制药集团股份有限公司",
+            "博雅生物",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "经营活动产生的现金流量净额",
+            "经营活动现金流量净额",
+            "经营现金流净额"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "direction": {
+          "aliases": [
+            "negative"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "driver": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "回款"
+            ],
+            [
+              "下降",
+              "减少"
+            ],
+            [
+              "推广"
+            ],
+            [
+              "采浆"
+            ],
+            [
+              "采购"
+            ]
+          ],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 2,
+          "start": 14,
+          "end": 71,
+          "quote": "4、报告期内，经营活动产生的现金流量净额为-4,211.95万元，主要系报告期回款额下降、支付市场推广费增加，以及"
+        }
+      ]
+    },
+    {
+      "id": "financial_correction:1",
+      "document_id": "financial_correction",
+      "record_type": "restatement",
+      "identity_fields": [],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "广东凯普生物科技股份有限公司",
+            "凯普生物",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "period": {
+          "aliases": [
+            "2025年第一季度",
+            "2025年一季度",
+            "2025Q1",
+            "2025年1-3月"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "reason": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "工作人员",
+              "人员"
+            ],
+            [
+              "疏忽"
+            ],
+            [
+              "非财务",
+              "非财务部分"
+            ]
+          ],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 226,
+          "end": 296,
+          "quote": "经检查发现，因公司工作人员疏忽，导致上述公告中“一、主要财务数据\n之（三）主要会计数据和财务指标发生变动的情况及原因”的非财务部分内容有误，"
+        },
+        {
+          "page": 4,
+          "start": 0,
+          "end": 43,
+          "quote": "本次更正不涉及财务信息的更正，不会对公司2025年第一季度财务状况及经营成\n果造成影响"
+        }
+      ]
+    },
+    {
+      "id": "financial_correction:2",
+      "document_id": "financial_correction",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "metric"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "广东凯普生物科技股份有限公司",
+            "凯普生物",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "长期借款"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "direction": {
+          "aliases": [
+            "positive"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "driver": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "股份回购",
+              "回购"
+            ],
+            [
+              "专项贷款"
+            ]
+          ],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 3,
+          "start": 37,
+          "end": 94,
+          "quote": "主要系取得股份回购专项贷款所\n长期借款 97,787,539.34 52,787,539.32 85.25%\n致。"
+        }
+      ]
+    },
+    {
+      "id": "announcement_guidance:1",
+      "document_id": "announcement_guidance",
+      "record_type": "earnings_guidance",
+      "identity_fields": [
+        "metric"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "上海飞凯材料科技股份有限公司",
+            "飞凯材料",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "period": {
+          "aliases": [
+            "2024年",
+            "2024年度",
+            "2024年1-12月",
+            "2024年1月1日至2024年12月31日"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "归属于上市公司股东的净利润",
+            "归母净利润"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "event_status": {
+          "aliases": [
+            "预计",
+            "业绩预告",
+            "预告",
+            "盈利",
+            "同向上升"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "lower": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "206346400"
+          ]
+        },
+        "upper": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "268250300"
+          ]
+        },
+        "unit": {
+          "aliases": [
+            "万元",
+            "人民币万元"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 243,
+          "end": 271,
+          "quote": "盈利：20,634.64万元- 26,825.03 万元"
+        },
+        {
+          "page": 1,
+          "start": 328,
+          "end": 356,
+          "quote": "盈利：19,954.39万元- 26,144.78 万元"
+        }
+      ]
+    },
+    {
+      "id": "announcement_guidance:2",
+      "document_id": "announcement_guidance",
+      "record_type": "earnings_guidance",
+      "identity_fields": [
+        "metric"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "上海飞凯材料科技股份有限公司",
+            "飞凯材料",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "period": {
+          "aliases": [
+            "2024年",
+            "2024年度",
+            "2024年1-12月",
+            "2024年1月1日至2024年12月31日"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "扣除非经常性损益后的净利润",
+            "扣非净利润",
+            "扣非归母净利润"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "event_status": {
+          "aliases": [
+            "预计",
+            "业绩预告",
+            "预告",
+            "盈利",
+            "同向上升"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "lower": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "199543900"
+          ]
+        },
+        "upper": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "261447800"
+          ]
+        },
+        "unit": {
+          "aliases": [
+            "万元",
+            "人民币万元"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 243,
+          "end": 271,
+          "quote": "盈利：20,634.64万元- 26,825.03 万元"
+        },
+        {
+          "page": 1,
+          "start": 328,
+          "end": 356,
+          "quote": "盈利：19,954.39万元- 26,144.78 万元"
+        }
+      ]
+    },
+    {
+      "id": "announcement_pledge:1",
+      "document_id": "announcement_pledge",
+      "record_type": "pledge",
+      "identity_fields": [
+        "event_status"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "上海透景生命科技股份有限公司",
+            "透景生命",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "pledgor": {
+          "aliases": [
+            "姚见儿",
+            "姚见儿先生"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "event_status": {
+          "aliases": [
+            "新增质押",
+            "质押",
+            "办理了新增质押手续"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "shares": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "7100000"
+          ]
+        },
+        "unit": {
+          "aliases": [
+            "股"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 411,
+          "end": 458,
+          "quote": "姚见儿 是 7,100,000 21.68% 4.36% 否 否 01 月 13 01 月12"
+        }
+      ]
+    },
+    {
+      "id": "announcement_pledge:2",
+      "document_id": "announcement_pledge",
+      "record_type": "pledge",
+      "identity_fields": [
+        "event_status"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "上海透景生命科技股份有限公司",
+            "透景生命",
+            "公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "pledgor": {
+          "aliases": [
+            "姚见儿",
+            "姚见儿先生"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "event_status": {
+          "aliases": [
+            "解除质押",
+            "解押",
+            "办理了解除质押手续"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "shares": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "5210000"
+          ]
+        },
+        "unit": {
+          "aliases": [
+            "股"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 641,
+          "end": 669,
+          "quote": "姚见儿 是 5,210,000 15.91% 3.20%"
+        }
+      ]
+    },
+    {
+      "id": "research_aircraft:1",
+      "document_id": "research_aircraft",
+      "record_type": "rating",
+      "identity_fields": [],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "中国飞机租赁",
+            "中国飞机租赁（1848.HK）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "institution": {
+          "aliases": [
+            "东吴证券（香港）",
+            "东吴证券(香港)",
+            "东吴证券",
+            "东吴证券（香港 ）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "rating": {
+          "aliases": [
+            "买入",
+            "买入（维持）",
+            "买入(维持)"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 119,
+          "end": 125,
+          "quote": "买入（维持）"
+        }
+      ]
+    },
+    {
+      "id": "research_aircraft:2",
+      "document_id": "research_aircraft",
+      "record_type": "target_price",
+      "identity_fields": [],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "中国飞机租赁",
+            "中国飞机租赁（1848.HK）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "institution": {
+          "aliases": [
+            "东吴证券（香港）",
+            "东吴证券(香港)",
+            "东吴证券",
+            "东吴证券（香港 ）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "price": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "4.7"
+          ]
+        },
+        "currency": {
+          "aliases": [
+            "港元",
+            "港币",
+            "HKD"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 1860,
+          "end": 1869,
+          "quote": "目标价为4.7港元"
+        }
+      ]
+    },
+    {
+      "id": "research_aircraft:3",
+      "document_id": "research_aircraft",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "metric",
+        "period"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "中国飞机租赁",
+            "中国飞机租赁（1848.HK）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "institution": {
+          "aliases": [
+            "东吴证券（香港）",
+            "东吴证券(香港)",
+            "东吴证券",
+            "东吴证券（香港 ）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "股东应占溢利",
+            "归母净利润",
+            "归属于股东的净利润",
+            "股东应占利润"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "period": {
+          "aliases": [
+            "2025",
+            "2025年",
+            "2025E"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "value": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "630000000",
+            "630940000"
+          ]
+        },
+        "unit": {
+          "aliases": [
+            "亿港元",
+            "百万港元"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 1786,
+          "end": 1814,
+          "quote": "预计公司股东应占溢利分别为6.3/11.2/12.9亿港"
+        }
+      ]
+    },
+    {
+      "id": "research_gaming:1",
+      "document_id": "research_gaming",
+      "record_type": "rating",
+      "identity_fields": [],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "银河娱乐",
+            "银河娱乐（0027.HK）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "institution": {
+          "aliases": [
+            "东吴证券（香港）",
+            "东吴证券(香港)",
+            "东吴证券",
+            "东吴证券（香港 ）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "rating": {
+          "aliases": [
+            "买入",
+            "买入（维持）",
+            "买入(维持)"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 122,
+          "end": 128,
+          "quote": "买入（维持）"
+        }
+      ]
+    },
+    {
+      "id": "research_gaming:2",
+      "document_id": "research_gaming",
+      "record_type": "target_price",
+      "identity_fields": [],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "银河娱乐",
+            "银河娱乐（0027.HK）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "institution": {
+          "aliases": [
+            "东吴证券（香港）",
+            "东吴证券(香港)",
+            "东吴证券",
+            "东吴证券（香港 ）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "price": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "44.3"
+          ]
+        },
+        "currency": {
+          "aliases": [
+            "港元",
+            "港币",
+            "HKD"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 1751,
+          "end": 1761,
+          "quote": "目标价为44.3港元"
+        }
+      ]
+    },
+    {
+      "id": "research_gaming:3",
+      "document_id": "research_gaming",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "metric",
+        "period"
+      ],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "银河娱乐",
+            "银河娱乐（0027.HK）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "institution": {
+          "aliases": [
+            "东吴证券（香港）",
+            "东吴证券(香港)",
+            "东吴证券",
+            "东吴证券（香港 ）"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "metric": {
+          "aliases": [
+            "净收入",
+            "净收益",
+            "营业收入",
+            "营业总收入"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "period": {
+          "aliases": [
+            "2025",
+            "2025年",
+            "2025E"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "value": {
+          "aliases": [],
+          "all_groups": [],
+          "normalized_numbers": [
+            "48270000000",
+            "48273200000",
+            "48273000000"
+          ]
+        },
+        "unit": {
+          "aliases": [
+            "亿港元",
+            "百万港元"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 1597,
+          "end": 1625,
+          "quote": "我们预测公司2025-2027年净收入预测为482.7/"
+        }
+      ]
+    },
+    {
+      "id": "news_battery:1",
+      "document_id": "news_battery",
+      "record_type": "news_sentiment",
+      "identity_fields": [],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "宁德时代"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "sentiment": {
+          "aliases": [
+            "positive"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "reason": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "钠离子",
+              "钠新"
+            ],
+            [
+              "量产",
+              "突破",
+              "创新"
+            ]
+          ],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 413,
+          "end": 438,
+          "quote": "宁德时代钠新电池作为全球首款大规模量产的钠离子电池"
+        }
+      ]
+    },
+    {
+      "id": "news_battery:2",
+      "document_id": "news_battery",
+      "record_type": "concept",
+      "identity_fields": [],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "宁德时代"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "concept": {
+          "aliases": [
+            "钠离子电池",
+            "钠电池",
+            "钠电"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "relationship": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "发布",
+              "推出",
+              "量产",
+              "研发"
+            ],
+            [
+              "钠"
+            ]
+          ],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 413,
+          "end": 438,
+          "quote": "宁德时代钠新电池作为全球首款大规模量产的钠离子电池"
+        }
+      ]
+    },
+    {
+      "id": "news_recall:1",
+      "document_id": "news_recall",
+      "record_type": "news_sentiment",
+      "identity_fields": [],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "安克创新",
+            "安克创新科技股份有限公司",
+            "安克创新公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "sentiment": {
+          "aliases": [
+            "negative"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "reason": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "安全隐患",
+              "安全风险",
+              "缺陷"
+            ],
+            [
+              "召回"
+            ]
+          ],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 804,
+          "end": 850,
+          "quote": "安克创新公司累计召回56.5万件（占召回总量的78.7%），完成消费者退款8566.4万元。"
+        }
+      ]
+    },
+    {
+      "id": "news_recall:2",
+      "document_id": "news_recall",
+      "record_type": "concept",
+      "identity_fields": [],
+      "fields": {
+        "subject": {
+          "aliases": [
+            "安克创新",
+            "安克创新科技股份有限公司",
+            "安克创新公司"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "concept": {
+          "aliases": [
+            "充电宝召回",
+            "产品召回",
+            "召回",
+            "充电宝安全",
+            "充电宝产品召回"
+          ],
+          "all_groups": [],
+          "normalized_numbers": []
+        },
+        "relationship": {
+          "aliases": [],
+          "all_groups": [
+            [
+              "召回"
+            ],
+            [
+              "充电宝"
+            ]
+          ],
+          "normalized_numbers": []
+        }
+      },
+      "source_anchors": [
+        {
+          "page": 1,
+          "start": 804,
+          "end": 850,
+          "quote": "安克创新公司累计召回56.5万件（占召回总量的78.7%），完成消费者退款8566.4万元。"
+        }
+      ]
+    }
+  ]
+}

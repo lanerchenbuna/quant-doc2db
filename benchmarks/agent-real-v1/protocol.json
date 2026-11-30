@@ -1,0 +1,48 @@
+{
+  "schema": "agent_real_protocol.v1",
+  "frozen_at": "2026-11-30T10:04:23.294138+00:00",
+  "purpose": "Prospective first real-document pilot of frozen AG1, not a production qualification or representative market estimate",
+  "documents": 8,
+  "target_records": 19,
+  "field_targets": 81,
+  "source_types": {
+    "financial": 2,
+    "announcement": 2,
+    "research": 2,
+    "news": 2
+  },
+  "sampling": "Convenience sample selected from public indexed originals before any inference. Two broker reports share an institution and Hong Kong coverage; two news items share a publisher. Not statistically independent by source family.",
+  "selection_log": "selection.json",
+  "failed_fetch_policy": "Before inference only, same-article canonical URL may replace an unreachable hostname. No document excluded based on model output.",
+  "annotations": "Primary-source agent transcription, with rendered table review before inference; silver, independent human coverage 0. Annotator knew the generic frozen implementation but saw no case model outputs.",
+  "arms": {
+    "rules": "Frozen lightweight literal broker name/rating/target price regex; semantic tasks abstain; not a strong industry rule-system baseline. No semantic reviewer, never assigned SUPPORTED.",
+    "fixed": "Same parser, schema, extract and support-review prompts as Agent. Sequential complete original pages in batches of at most 3 / 24000 chars; one extraction per batch, one final support review, no repairs or retries.",
+    "agent": "Frozen AG1 actual tool planning; max14 steps /20 calls /200000 budget tokens each; qwen-plus, qwen3-vl-plus for optional vision."
+  },
+  "common_inputs": "Identical immutable full originals and explicit user task per case, no gold values/anchors supplied to inference. No one receives gold relevant-page hints. Source-ref is public URL; no publication enabled.",
+  "cost_cap": {
+    "max_total_tokens": 2000000,
+    "max_total_network_calls": 240,
+    "max_parallel_jobs": 4,
+    "actual_invoice": null
+  },
+  "scoring": {
+    "assignment": "Maximum total correct fields with one-to-one target-record matching and declared type/metric/period/status identity. Duplicate outputs cannot gain recall.",
+    "field_match": "Frozen literal aliases; Decimal raw number times printed unit; semantic clauses require every predeclared factor group. This lexical silver scoring may reject faithful paraphrases.",
+    "failures": "All 81 fields stay in recall denominator, including failed, empty, abstaining, budget-exhausted cases.",
+    "evidence": "Exact frozen text reread + matched target value + zero record deterministic issues. This is an evidence proxy, not independently audited contextual correctness.",
+    "release": "No real publication. SUPPORTED fields treated as eligible in dry run; wrong eligible fields reported against silver/grounding proxy, not verified real-world truth.",
+    "repair": "Correct target IDs of all root records vs final active records; added and lost separately. Pairwise fixed/Agent gains and losses separately.",
+    "cost": "Provider-reported tokens and unknown calls. USD, VAF/$ null absent invoice or explicit frozen pricing; no invented cost."
+  },
+  "post_run_policy": "Do not tune runtime/prompts/labels based on this pilot. Any scoring defect correction is separately documented, frozen protocol and original results retained. Follow-up optimization is a new study.",
+  "scope_gaps": [
+    "No scanned-only input",
+    "No coverage of all 13 record types",
+    "No target-price absence negatives",
+    "No certified blind human labels",
+    "No historic-time publication claims",
+    "No paid/private analyst sources"
+  ]
+}

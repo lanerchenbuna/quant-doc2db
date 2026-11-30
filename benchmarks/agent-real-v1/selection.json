@@ -1,0 +1,104 @@
+[
+  {
+    "id": "financial_q1",
+    "kind": "financial",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223266017.PDF",
+    "final_url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223266017.PDF",
+    "path": "artifacts/agent-real-v1/originals/financial_q1.pdf",
+    "sha256": "dbcca0fba0f18769fb1ebb627c31d911a65076be3a396aae6a1b0b896efd2cf5",
+    "bytes": 221340,
+    "selected": true,
+    "pages": 9,
+    "characters": 11223
+  },
+  {
+    "id": "financial_correction",
+    "kind": "financial",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223395607.PDF",
+    "final_url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223395607.PDF",
+    "path": "artifacts/agent-real-v1/originals/financial_correction.pdf",
+    "sha256": "a810d98b310573de01da348ee79cab28f32a06ee16edb30455e5abb209f0b730",
+    "bytes": 721752,
+    "selected": true,
+    "pages": 17,
+    "characters": 16827
+  },
+  {
+    "id": "announcement_guidance",
+    "kind": "announcement",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-01-23/1222416927.PDF",
+    "final_url": "https://static.cninfo.com.cn/finalpage/2025-01-23/1222416927.PDF",
+    "path": "artifacts/agent-real-v1/originals/announcement_guidance.pdf",
+    "sha256": "a4fe695dccdcdcbeb06eac40b1aa9b6fef61f7c35096243066eab4a155d48321",
+    "bytes": 149928,
+    "selected": true,
+    "pages": 3,
+    "characters": 1364
+  },
+  {
+    "id": "announcement_pledge",
+    "kind": "announcement",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-01-15/1222342055.PDF",
+    "final_url": "https://static.cninfo.com.cn/finalpage/2025-01-15/1222342055.PDF",
+    "path": "artifacts/agent-real-v1/originals/announcement_pledge.pdf",
+    "sha256": "de02f43636ef1e09bba3aabac182ef2a82beffa48a423fcd72380820fce040fb",
+    "bytes": 92082,
+    "selected": true,
+    "pages": 2,
+    "characters": 1317
+  },
+  {
+    "id": "research_aircraft",
+    "kind": "research",
+    "url": "https://pdf.dfcfw.com/pdf/H3_AP202503261647759683_1.pdf",
+    "final_url": "https://pdf.dfcfw.com/pdf/H3_AP202503261647759683_1.pdf",
+    "path": "artifacts/agent-real-v1/originals/research_aircraft.pdf",
+    "sha256": "20e785fe0fb87b90983e18d6b8b7eecb7c8ee06ffb2e557d5341b6be5f3a0641",
+    "bytes": 373707,
+    "selected": true,
+    "pages": 4,
+    "characters": 6246
+  },
+  {
+    "id": "research_gaming",
+    "kind": "research",
+    "url": "https://pdf.dfcfw.com/pdf/H3_AP202505151673252097_1.pdf",
+    "final_url": "https://pdf.dfcfw.com/pdf/H3_AP202505151673252097_1.pdf",
+    "path": "artifacts/agent-real-v1/originals/research_gaming.pdf",
+    "sha256": "6e5662b038b94cf34eb918881d84457a473eb1d186f6033cab5649ad957f9dcf",
+    "bytes": 657975,
+    "selected": true,
+    "pages": 4,
+    "characters": 6424
+  },
+  {
+    "id": "news_battery",
+    "kind": "news",
+    "url": "https://www.xinhuanet.com.cn/auto/20250421/e8b6a367d8e0400a870fc32b216230f9/c.html",
+    "selected": false,
+    "error": "URLError"
+  },
+  {
+    "id": "news_recall",
+    "kind": "news",
+    "url": "https://www.news.cn/20250925/5852230ac9bb479685aa8d4f7771bb69/c.html",
+    "final_url": "https://www.news.cn/20250925/5852230ac9bb479685aa8d4f7771bb69/c.html",
+    "path": "artifacts/agent-real-v1/originals/news_recall.html",
+    "sha256": "3681fcb8dea7b28b4cd8270a594e365280de22edc4fe7772894283a786f0c1d0",
+    "bytes": 17871,
+    "selected": true,
+    "pages": 1,
+    "characters": 2118
+  },
+  {
+    "id": "news_battery",
+    "kind": "news",
+    "url": "https://www.news.cn/auto/20250421/e8b6a367d8e0400a870fc32b216230f9/c.html",
+    "path": "artifacts/agent-real-v1/originals/news_battery.html",
+    "sha256": "f7519adc333c694057f7147f8c664641004ef649c8ca47fba64cfde767aa4a0d",
+    "bytes": 22959,
+    "selected": true,
+    "pages": 1,
+    "characters": 2891
+  }
+]

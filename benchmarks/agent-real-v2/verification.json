@@ -1,0 +1,179 @@
+{
+  "schema": "agent_real_verification.v2",
+  "date": "2026-11-30",
+  "completion_scope": "engineering_and_frozen_evaluation_only_not_production_acceptance",
+  "runtime_code_sha256": "cdeea5f2b8b6e56babd08de7b5aeb856db6a1cc7887a923c7015cb885b5dc129",
+  "init": {
+    "exit_code": 0,
+    "passed": 528,
+    "skipped": 46,
+    "mypy_files_at_init": 205,
+    "schemas": 30
+  },
+  "subsequent_mypy_files": 206,
+  "agent_and_scoring_targeted_tests": 54,
+  "new_tests_this_turn": 23,
+  "ruff_check_and_format": "passed",
+  "git_diff_check": "passed",
+  "database_gate": {
+    "required_this_turn": false,
+    "skips_not_passes": true
+  },
+  "clean_install_gate_required_this_turn": false,
+  "replay": {
+    "AG3_trajectories": 96,
+    "AG3_states_identical": 96,
+    "records_versions_checks_journal_usage_summary_identical": true,
+    "old_AG2_trajectories": 24,
+    "old_synthetic_trajectories": 4,
+    "financial_CN_pairs": 48,
+    "financial_SEC_historical": 70,
+    "financial_SEC_current": 100,
+    "live_api_calls": 0,
+    "direct_optimized_shell_entrypoint": "passed; additional 24 trajectories, no API"
+  },
+  "live": {
+    "calls": 460,
+    "input_tokens": 3426943,
+    "output_tokens": 166967,
+    "unknown_usage_calls": 0,
+    "total_tokens": 3593910,
+    "vision_calls": 0,
+    "database_publications": 0,
+    "invoice_usd": null
+  },
+  "independent_human_reviews": 0,
+  "old_scores_preserved": true,
+  "new_code_scorer_labels_frozen_before_inference_and_unchanged": true,
+  "posthoc_audit_separate_no_rescoring": true,
+  "harness_structural_score": 100,
+  "harness_subsystem_scores": {
+    "instructions": 5,
+    "state": 5,
+    "verification": 5,
+    "scope": 5,
+    "lifecycle": 5
+  },
+  "remote_pushed": false,
+  "logs": {
+    "final-init.log": {
+      "path": "artifacts/agent-real-v2/verification/final-init.log",
+      "sha256": "d7c7ed5a1ef1b20af05175d0eb99e3106bc23ef57b45c65e51e4885004b95799"
+    },
+    "financial-cn.log": {
+      "path": "artifacts/agent-real-v2/verification/financial-cn.log",
+      "sha256": "70cbe4c6f57b520ca7406e2010c7d256f35e11c8b4a3e246f99f285bd8fd52a7"
+    },
+    "financial-sec-current.log": {
+      "path": "artifacts/agent-real-v2/verification/financial-sec-current.log",
+      "sha256": "127d38836979023559dca7ba21cc982dccababbb3d780d4f699ad538f5037fd3"
+    },
+    "financial-sec.log": {
+      "path": "artifacts/agent-real-v2/verification/financial-sec.log",
+      "sha256": "c531f20947d1496930b39e1af351a305812ce1e2895dd16696ebf318429baae0"
+    },
+    "harness-final.log": {
+      "path": "artifacts/agent-real-v2/verification/harness-final.log",
+      "sha256": "b5b0b72c8eb412d0f105c4c1a6fe046ab4387c30661d43b65802de7bc61c5f99"
+    },
+    "harness.json": {
+      "path": "artifacts/agent-real-v2/verification/harness.json",
+      "sha256": "b5b0b72c8eb412d0f105c4c1a6fe046ab4387c30661d43b65802de7bc61c5f99"
+    },
+    "holdout-replay.log": {
+      "path": "artifacts/agent-real-v2/verification/holdout-replay.log",
+      "sha256": "80ce2f08d03ee5b238f0ec53275a39d40b4ee4cb205343111240e34c4d17f72b"
+    },
+    "legacy-announcement.log": {
+      "path": "artifacts/agent-real-v2/verification/legacy-announcement.log",
+      "sha256": "0077c85d3b6ca4254fd0a2a8c1fc60619fe1d162af6842148026c36d836bf046"
+    },
+    "legacy-news.log": {
+      "path": "artifacts/agent-real-v2/verification/legacy-news.log",
+      "sha256": "c1b2702fae985c04c2884c171687be4df86ffe5da6be470d209b7b308a1e6502"
+    },
+    "legacy-replay.log": {
+      "path": "artifacts/agent-real-v2/verification/legacy-replay.log",
+      "sha256": "5cda4d8ab37bda32867493f4bf54f821308ea514bea7d332e25e62b3451923aa"
+    },
+    "legacy-research.log": {
+      "path": "artifacts/agent-real-v2/verification/legacy-research.log",
+      "sha256": "09729d6d0526a7f92c560c41eee6d87f5c03c2331470adc49cedb32e65a27ef9"
+    },
+    "legacy-smoke.log": {
+      "path": "artifacts/agent-real-v2/verification/legacy-smoke.log",
+      "sha256": "9ebdb6179d3471854c28cb6a61d13a7238b1ceda6283f1dd54eeabf9309ab89b"
+    },
+    "live-holdout.log": {
+      "path": "artifacts/agent-real-v2/verification/live-holdout.log",
+      "sha256": "c3f9c7dc5087b7d46adadbe132dfae73b881fe4ac0d338dafa09b581d522a65a"
+    },
+    "live-regression.log": {
+      "path": "artifacts/agent-real-v2/verification/live-regression.log",
+      "sha256": "a0fe9322c756ebe9b8f269ba7042f796a3f7aa2174cf5b227b6d975a5aff5aa9"
+    },
+    "live-regression2.log": {
+      "path": "artifacts/agent-real-v2/verification/live-regression2.log",
+      "sha256": "4422ab12579283a9ed5776682717c731ef2d68834facce2aeeb41c3f483dc381"
+    },
+    "live-regression3.log": {
+      "path": "artifacts/agent-real-v2/verification/live-regression3.log",
+      "sha256": "b0e8b6a0d0804f266a83b42e491e0f0920ddb557c9f669d63aa2db867761bec5"
+    },
+    "mypy-final.log": {
+      "path": "artifacts/agent-real-v2/verification/mypy-final.log",
+      "sha256": "e9e3f983435bfbb35239a6fd85a9d3aa9bc07b4982002aa1d064040fbab67d88"
+    },
+    "mypy.log": {
+      "path": "artifacts/agent-real-v2/verification/mypy.log",
+      "sha256": "e9e3f983435bfbb35239a6fd85a9d3aa9bc07b4982002aa1d064040fbab67d88"
+    },
+    "replay1.log": {
+      "path": "artifacts/agent-real-v2/verification/replay1.log",
+      "sha256": "206436124d047643b46cf745680cb9311d328de9c8eb79548078e2731ca90f17"
+    },
+    "replay2.log": {
+      "path": "artifacts/agent-real-v2/verification/replay2.log",
+      "sha256": "95e1bb24a0b4187ba708c6bfaee4b09b4247964897f8bcd88c846705da341289"
+    },
+    "replay3.log": {
+      "path": "artifacts/agent-real-v2/verification/replay3.log",
+      "sha256": "0d074c178abefe9fa42fe408b6b539c7363d7145794eb5eb71cb7a071b128f4c"
+    },
+    "startup.log": {
+      "path": "artifacts/agent-real-v2/verification/startup.log",
+      "sha256": "cfe24c02fe11a439578fd6e03156a4d9929a6eebfbe998c822ec2a241c468ba8"
+    },
+    "targeted.log": {
+      "path": "artifacts/agent-real-v2/verification/targeted.log",
+      "sha256": "1d9806dc283dd681f5c60d6a8b1e263f7aa10396920bf34b9f32236166a156bd"
+    },
+    "public-agent.log": {
+      "path": "artifacts/agent-real-v2/verification/public-agent.log",
+      "sha256": "c1b2702fae985c04c2884c171687be4df86ffe5da6be470d209b7b308a1e6502"
+    },
+    "public-quickstart.log": {
+      "path": "artifacts/agent-real-v2/verification/public-quickstart.log",
+      "sha256": "011573911d7531c6f80b934b5b281b792f1099284aafac030ccb08853cc78bcd"
+    },
+    "wrapper-replay.log": {
+      "path": "artifacts/agent-real-v2/verification/wrapper-replay.log",
+      "sha256": "7783bab506387f4870ebcf04559066289cc7d985072d0ca16de5772e9c7c2402"
+    },
+    "public-export.log": {
+      "path": "artifacts/agent-real-v2/verification/public-export.log",
+      "sha256": "ea6c66c8d2114530bf93c119e9033374c6572ce5f2087a17c9271390062523fe"
+    }
+  },
+  "public_export_review": {
+    "files": 476,
+    "sensitive_pattern_findings": 0,
+    "forbidden_files": 0,
+    "missing_markdown_links": 0,
+    "pushed": false,
+    "source_freezes_and_compatibility": "passed",
+    "quickstart": "passed",
+    "legacy_agent_news_replay": "passed",
+    "installation_test": "not rerun; source import smoke only"
+  }
+}

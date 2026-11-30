@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 from quant_doc2db import __version__
+from quant_doc2db.agent_cli import add_agent_commands, run_agent_command
 from quant_doc2db.application.configuration import load_config
 from quant_doc2db.application.contracts import (
     ContractError,
@@ -64,7 +65,10 @@ def main(argv: list[str] | None = None) -> int:
     add_quickstart_and_eval_commands(commands)
     add_extract_command(commands)
     add_benchmark_commands(commands)
+    add_agent_commands(commands)
     args = parser.parse_args(argv)
+    if args.command == "agent":
+        return run_agent_command(args)
     if args.command == "benchmark":
         return run_benchmark_command(args)
     if args.command == "extract":

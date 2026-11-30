@@ -1,0 +1,19 @@
+{
+  "scope": "AG3 development regression on revealed AG2 inputs; no generalization claim",
+  "arms": [
+    "rules",
+    "fixed",
+    "agent"
+  ],
+  "budget_per_document": {
+    "max_steps": 14,
+    "max_model_calls": 20,
+    "max_total_tokens": 200000
+  },
+  "model": "qwen-plus",
+  "vision_model": "qwen3-vl-plus",
+  "max_experiment_tokens": 2000000,
+  "max_experiment_calls": 240,
+  "frozen_scores_preserved": "benchmarks/agent-real-v1",
+  "no_label_input": true
+}
