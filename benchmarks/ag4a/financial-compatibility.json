@@ -1,0 +1,8 @@
+{
+  "schema_version": "agent_source_transition.v3",
+  "date": "2026-12-01",
+  "predecessor_code_sha256": "cdeea5f2b8b6e56babd08de7b5aeb856db6a1cc7887a923c7015cb885b5dc129",
+  "checkout_code_sha256": "4701b2a86fe8f101a5879748df69bce1808fffec953e06c8845d57dff29de60e",
+  "patch_sha256": "f28483b1888178480ddd4d31a87fe5dc39c65eb0e8c03b9d3c1ced2c8aee1ddd",
+  "purpose": "Reverse AG4a pipeline productization and P0 gates to frozen AG3 runtime; AG3->AG1 and pre-agent financial reconstructions then apply unchanged."
+}

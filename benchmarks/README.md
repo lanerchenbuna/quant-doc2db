@@ -7,6 +7,10 @@
 | Agent合成联通与历史源码恢复 | [agent-v1](agent-v1/README.md) | 开发联通样例，不作为业务准确率 |
 | 首次真实Agent评测 | [agent-real-v1](agent-real-v1/README.md) | 首次冻结分数，此后只作回归 |
 | Agent优化回归与新来源评测 | [agent-real-v2](agent-real-v2/README.md) | 中间试验、首次留出结果及独立审计 |
+| 固定管线与P0门禁离线回归 | [ag4a](ag4a/README.md) | 已揭盲16份真实文档门禁回归审计与逆向恢复补丁 |
+| 非零人审基线与三臂同预算消融 | [ag4b](ag4b/README.md) | 推理前61/61真人复核、121文件封板及首次三臂在线消融冻结成绩 |
+| 跨页表头锚点与PDF单元格几何兼容档案 | [ag5a](ag5a/README.md) | AG5a至AG4b源码逆向恢复补丁与过渡哈希 |
+| 新来源自动放行率、双模型与三轮稳定性验证 | [ag5b](ag5b/README.md) | 推理前72/72真人复核、123文件封板、qwen3.7-plus vs qwen-plus对照与3轮波动冻结成绩 |
 | A股研究与修订 | `cn_research/` | 来源、标签、历史修订、首轮与修正归档 |
 | 财务与双市场历史实验 | `v1/`至`v5/` | 保留各阶段协议和成绩 |
 | SEC归档对照 | [v6](v6/README.md) | SEC来源、三臂结果与历史实现回放 |

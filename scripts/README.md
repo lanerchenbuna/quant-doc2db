@@ -25,8 +25,10 @@
 # A股修正归档校验
 ./scripts/reproduce_cn_research.sh --improved
 
-# 真实Agent轨迹，需已有本地原件/响应档案
+# 真实Agent轨迹回放，需已有本地原件/响应档案
 ./scripts/reproduce_agent_optimized.sh
+./scripts/reproduce_ag4b.sh
+./scripts/reproduce_ag5b.sh
 
 # PostgreSQL临时容器验证 / 源码外安装
 ./scripts/check_database.sh

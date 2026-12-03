@@ -1,0 +1,315 @@
+{
+  "schema": "ag4a_offline_gate_regression.v1",
+  "date": "2026-12-01",
+  "live_model_calls": 0,
+  "scope_note": "Offline deterministic & slot-versioning regression over the 16 unblinded AG2/AG3 documents (32 runs across fixed and agent arms). Frozen benchmark scores in benchmarks/agent-real-v1 and benchmarks/agent-real-v2 remain untouched; this report is regression evidence only, never a new holdout claim.",
+  "suites": [
+    {
+      "suite": "ag3_regression_8docs",
+      "totals": {
+        "runs": 16,
+        "before_active_records": 52,
+        "after_active_records": 39,
+        "deduplicated_or_superseded": 13,
+        "newly_intercepted_supported_errors": 3,
+        "conflicts_flagged": 1
+      },
+      "intercepted_supported_records": [
+        {
+          "suite": "ag3_regression_8docs",
+          "arm": "fixed",
+          "document": "financial_correction",
+          "old_record_id": "d69e00f22bcc50f07bb7e18573a6e75639786f21d69bf2199b4508dd9c2a271a",
+          "record_type": "mda_driver",
+          "old_status": "SUPPORTED",
+          "new_deterministic_issues": [
+            "ENTITY_ROLE_CONFUSION:subject"
+          ],
+          "subject": "长期借款"
+        },
+        {
+          "suite": "ag3_regression_8docs",
+          "arm": "fixed",
+          "document": "financial_correction",
+          "old_record_id": "53ac078efe3b069cc7e9095f08879b1d611233001ad2493ffdba5fc1c22fb988",
+          "record_type": "mda_driver",
+          "old_status": "SUPPORTED",
+          "new_deterministic_issues": [
+            "ENTITY_ROLE_CONFUSION:subject"
+          ],
+          "subject": "长期借款"
+        },
+        {
+          "suite": "ag3_regression_8docs",
+          "arm": "agent",
+          "document": "financial_correction",
+          "old_record_id": "d69e00f22bcc50f07bb7e18573a6e75639786f21d69bf2199b4508dd9c2a271a",
+          "record_type": "mda_driver",
+          "old_status": "SUPPORTED",
+          "new_deterministic_issues": [
+            "ENTITY_ROLE_CONFUSION:subject"
+          ],
+          "subject": "长期借款"
+        }
+      ],
+      "runs": [
+        {
+          "arm": "fixed",
+          "document": "announcement_guidance",
+          "before_active": 2,
+          "after_active": 2
+        },
+        {
+          "arm": "fixed",
+          "document": "announcement_pledge",
+          "before_active": 2,
+          "after_active": 2
+        },
+        {
+          "arm": "fixed",
+          "document": "financial_correction",
+          "before_active": 5,
+          "after_active": 3
+        },
+        {
+          "arm": "fixed",
+          "document": "financial_q1",
+          "before_active": 6,
+          "after_active": 3
+        },
+        {
+          "arm": "fixed",
+          "document": "news_battery",
+          "before_active": 2,
+          "after_active": 2
+        },
+        {
+          "arm": "fixed",
+          "document": "news_recall",
+          "before_active": 2,
+          "after_active": 2
+        },
+        {
+          "arm": "fixed",
+          "document": "research_aircraft",
+          "before_active": 3,
+          "after_active": 3
+        },
+        {
+          "arm": "fixed",
+          "document": "research_gaming",
+          "before_active": 3,
+          "after_active": 3
+        },
+        {
+          "arm": "agent",
+          "document": "announcement_guidance",
+          "before_active": 2,
+          "after_active": 2
+        },
+        {
+          "arm": "agent",
+          "document": "announcement_pledge",
+          "before_active": 4,
+          "after_active": 2
+        },
+        {
+          "arm": "agent",
+          "document": "financial_correction",
+          "before_active": 2,
+          "after_active": 2
+        },
+        {
+          "arm": "agent",
+          "document": "financial_q1",
+          "before_active": 3,
+          "after_active": 3
+        },
+        {
+          "arm": "agent",
+          "document": "news_battery",
+          "before_active": 2,
+          "after_active": 2
+        },
+        {
+          "arm": "agent",
+          "document": "news_recall",
+          "before_active": 2,
+          "after_active": 2
+        },
+        {
+          "arm": "agent",
+          "document": "research_aircraft",
+          "before_active": 6,
+          "after_active": 3
+        },
+        {
+          "arm": "agent",
+          "document": "research_gaming",
+          "before_active": 6,
+          "after_active": 3
+        }
+      ]
+    },
+    {
+      "suite": "ag3_holdout_unblinded_8docs",
+      "totals": {
+        "runs": 16,
+        "before_active_records": 67,
+        "after_active_records": 33,
+        "deduplicated_or_superseded": 34,
+        "newly_intercepted_supported_errors": 4,
+        "conflicts_flagged": 0
+      },
+      "intercepted_supported_records": [
+        {
+          "suite": "ag3_holdout_unblinded_8docs",
+          "arm": "fixed",
+          "document": "financial_gz",
+          "old_record_id": "56bd90b6cfe2c1fc20bd1b879821e9308966a2e779b5390bc600a0b911797944",
+          "record_type": "mda_driver",
+          "old_status": "SUPPORTED",
+          "new_deterministic_issues": [
+            "CAUSAL_BASIS_NOT_IN_QUOTE:driver"
+          ],
+          "subject": "广州酒家集团股份有限公司"
+        },
+        {
+          "suite": "ag3_holdout_unblinded_8docs",
+          "arm": "fixed",
+          "document": "financial_gz",
+          "old_record_id": "3db2547884daa4ac3ac77995a6393ce20aeffb6b91eb1a66bb4ba62a67972d9b",
+          "record_type": "mda_driver",
+          "old_status": "SUPPORTED",
+          "new_deterministic_issues": [
+            "CAUSAL_BASIS_NOT_IN_QUOTE:driver",
+            "UNPRINTED_NUMERIC_CLAIM:driver"
+          ],
+          "subject": "广州酒家集团股份有限公司"
+        },
+        {
+          "suite": "ag3_holdout_unblinded_8docs",
+          "arm": "fixed",
+          "document": "news_huawei",
+          "old_record_id": "a1a024fb34b3cf516b8688afce31d1d5e2bf3ac36e941221897fd19da0fabbcf",
+          "record_type": "concept",
+          "old_status": "SUPPORTED",
+          "new_deterministic_issues": [
+            "ENTITY_ROLE_CONFUSION:subject"
+          ],
+          "subject": "华为擎云 HM940"
+        },
+        {
+          "suite": "ag3_holdout_unblinded_8docs",
+          "arm": "agent",
+          "document": "news_huawei",
+          "old_record_id": "3dede5258114140443929a5273a3312b9bd7429a38be20f8ff83babe04fb954c",
+          "record_type": "concept",
+          "old_status": "SUPPORTED",
+          "new_deterministic_issues": [
+            "ENTITY_ROLE_CONFUSION:subject"
+          ],
+          "subject": "华为擎云 HM940"
+        }
+      ],
+      "runs": [
+        {
+          "arm": "fixed",
+          "document": "announcement_contract",
+          "before_active": 1,
+          "after_active": 1
+        },
+        {
+          "arm": "fixed",
+          "document": "announcement_control",
+          "before_active": 5,
+          "after_active": 1
+        },
+        {
+          "arm": "fixed",
+          "document": "financial_gz",
+          "before_active": 7,
+          "after_active": 3
+        },
+        {
+          "arm": "fixed",
+          "document": "financial_jiayou",
+          "before_active": 2,
+          "after_active": 1
+        },
+        {
+          "arm": "fixed",
+          "document": "news_huawei",
+          "before_active": 2,
+          "after_active": 2
+        },
+        {
+          "arm": "fixed",
+          "document": "news_toyota_jw",
+          "before_active": 2,
+          "after_active": 2
+        },
+        {
+          "arm": "fixed",
+          "document": "research_pousheng",
+          "before_active": 6,
+          "after_active": 3
+        },
+        {
+          "arm": "fixed",
+          "document": "research_tobacco",
+          "before_active": 12,
+          "after_active": 3
+        },
+        {
+          "arm": "agent",
+          "document": "announcement_contract",
+          "before_active": 2,
+          "after_active": 1
+        },
+        {
+          "arm": "agent",
+          "document": "announcement_control",
+          "before_active": 2,
+          "after_active": 1
+        },
+        {
+          "arm": "agent",
+          "document": "financial_gz",
+          "before_active": 3,
+          "after_active": 3
+        },
+        {
+          "arm": "agent",
+          "document": "financial_jiayou",
+          "before_active": 1,
+          "after_active": 1
+        },
+        {
+          "arm": "agent",
+          "document": "news_huawei",
+          "before_active": 6,
+          "after_active": 3
+        },
+        {
+          "arm": "agent",
+          "document": "news_toyota_jw",
+          "before_active": 2,
+          "after_active": 2
+        },
+        {
+          "arm": "agent",
+          "document": "research_pousheng",
+          "before_active": 4,
+          "after_active": 2
+        },
+        {
+          "arm": "agent",
+          "document": "research_tobacco",
+          "before_active": 10,
+          "after_active": 4
+        }
+      ]
+    }
+  ]
+}

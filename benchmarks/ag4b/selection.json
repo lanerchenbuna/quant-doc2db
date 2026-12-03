@@ -1,0 +1,56 @@
+{
+  "schema": "agent_ablation_selection.v3",
+  "selected_ids": [
+    "short_ann_pledge",
+    "short_ann_contract",
+    "short_news",
+    "long_fin_q3",
+    "long_res_1",
+    "long_res_2"
+  ],
+  "criteria": "3 short documents (1-2 pages: share pledge, material contract, financial news HTML) + 3 long documents (16-25 pages: Q3 financial report + 2 in-depth broker research reports with back-of-report forecast tables). Strict programmatic exclusion of all 288 CN research stock codes, all W0.2 issuers, all AG2/AG3 issuers, excluded brokers (东吴/华泰/国信), and excluded news publishers (news.cn/people.com.cn/jwview).",
+  "excluded_candidates_count": 6,
+  "excluded_sample": [
+    {
+      "slot": "long_fin_q3",
+      "code": "301330",
+      "title": "熵基科技股份有限公司2025年第三季度报告（英文版）",
+      "reason": "excluded_title_variant"
+    },
+    {
+      "slot": "long_fin_q3",
+      "code": "000767",
+      "title": "关于举办2025年第三季度报告业绩说明会的公告（1）",
+      "reason": "issuer_already_used_or_empty"
+    },
+    {
+      "slot": "long_fin_q3",
+      "code": "920680",
+      "title": "关于无法在法定期限内披露2025年第三季度报告的风险提示性公告",
+      "pages": 2,
+      "reason": "page_count_or_text_layer_out_of_tier"
+    },
+    {
+      "slot": "long_fin_q3",
+      "code": "920533",
+      "title": "2025年第三季度报告业绩说明会预告公告",
+      "pages": 2,
+      "reason": "page_count_or_text_layer_out_of_tier"
+    },
+    {
+      "slot": "long_fin_q3",
+      "code": "300209",
+      "title": "关于2025年第三季度报告部分数据的公告",
+      "pages": 5,
+      "reason": "page_count_or_text_layer_out_of_tier"
+    },
+    {
+      "slot": "long_fin_q3",
+      "code": "300209",
+      "title": "关于无法在法定期限内披露2025年第三季度报告的风险提示性公告",
+      "pages": 2,
+      "reason": "page_count_or_text_layer_out_of_tier"
+    }
+  ],
+  "inference_run_during_selection": false
+}

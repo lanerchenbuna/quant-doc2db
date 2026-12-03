@@ -1,0 +1,8 @@
+{
+  "schema_version": "agent_source_transition.v4",
+  "date": "2026-12-02",
+  "predecessor_code_sha256": "4701b2a86fe8f101a5879748df69bce1808fffec953e06c8845d57dff29de60e",
+  "checkout_code_sha256": "f88becd8b13817d25bab6398fc5c073ec91ecd5d0ed650721f46016702f922e3",
+  "patch_sha256": "0148d72322769209b401bc9dcb69db255b9183390a1a1192a880b8ff14ba0683",
+  "purpose": "Reverse AG5a Page 1 header anchors and PDF cell-geometry blocks to frozen AG4a/AG4b runtime; earlier AG4a->AG3->AG1->financial reconstructions then apply unchanged."
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "agent_ablation_protocol.v3",
+  "created_at": "2026-12-01T12:10:00+00:00",
+  "arms": [
+    "pipeline_base",
+    "pipeline_repair",
+    "agent"
+  ],
+  "arm_definitions": {
+    "pipeline_base": "run_pipeline(..., max_repair_rounds=0): deterministic <=3-page/24k-char sequential batches + single support review, zero repair.",
+    "pipeline_repair": "run_pipeline(..., max_repair_rounds=1): deterministic sequential batches + support review + 1 round of minimal-page targeted repair on unresolved records.",
+    "agent": "run_agent(..., mode='agent'): autonomous LLM tool selection under identical budget, evidence store, P0 gates, and semantic reviewer."
+  },
+  "models": [
+    "qwen-plus",
+    "qwen3-vl-plus"
+  ],
+  "per_document_budget": {
+    "steps": 16,
+    "calls": 20,
+    "tokens": 240000
+  },
+  "experiment_budget": {
+    "calls": 360,
+    "tokens": 4000000
+  },
+  "stratification": {
+    "short": [
+      "short_ann_pledge",
+      "short_ann_contract",
+      "short_news"
+    ],
+    "long": [
+      "long_fin_q3",
+      "long_res_1",
+      "long_res_2"
+    ]
+  },
+  "scoring": "Scorer v3 (entity_context_supported_priority.v3): preregistered entity/parenthetical-ticker/legal-suffix equivalence (rejecting product SKUs and accounting line items), sibling cross-field context_groups, and lexicographic (supported_and_grounded, grounded, correct, is_supported) 1-to-1 assignment.",
+  "human_review_requirement": "Online inference is blocked until human_review.json records independent human verification of target fields and freeze.json seals code, manifest, protocol, labels.json, and human_review.json hashes.",
+  "decision_gate": "Compare qualified_fields (correct_and_supported), unmatched_supported_rate, and total_tokens across overall and short/long tiers. Retain pipeline_repair as primary default unless agent achieves positive qualified_fields_delta on long documents within budget."
+}

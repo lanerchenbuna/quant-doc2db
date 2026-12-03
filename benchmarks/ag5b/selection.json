@@ -1,0 +1,163 @@
+{
+  "schema": "agent_validation_selection.v4",
+  "selected_ids": [
+    "ann_pledge_1",
+    "ann_pledge_2",
+    "ann_contract",
+    "fin_q3_mda",
+    "res_long_1",
+    "res_long_2",
+    "news_article"
+  ],
+  "criteria": "7 unseen zero-overlap documents heavily weighted toward AG4b's two deterministic bottlenecks: 2 narrow-column multi-line wrapped share pledge/release announcements (ann_pledge_1 2p, ann_pledge_2 2p dual-event), 1 concrete-amount material contract announcement (ann_contract 4p), 1 12-page Q3 financial report with 1 disclosed MD&A driver + 8 pages of statement distractors (fin_q3_mda), 2 long broker research reports (res_long_1 33p 国金证券, res_long_2 17p 国元证券) with back-of-report headless appendix income statements omitting the issuer name, and 1 financial news HTML article (news_article 1p). Strict programmatic exclusion of all W0-W5, CN1-CN4 (288 codes), AG2, AG3, and AG4b issuers, brokers, and URLs.",
+  "excluded_candidates_count": 24,
+  "excluded_sample": [
+    {
+      "slot": "ann_pledge_2",
+      "code": "300691",
+      "title": "关于公司控股股东、实际控制人部分股份解除质押的公告",
+      "reason": "excluded_issuer_or_url"
+    },
+    {
+      "slot": "ann_contract",
+      "code": "603268",
+      "title": "关于下属公司签订日常经营重大合同的公告",
+      "reason": "excluded_issuer_or_url"
+    },
+    {
+      "slot": "ann_contract",
+      "code": "603268",
+      "title": "关于下属公司签订日常经营重大合同的公告",
+      "reason": "excluded_issuer_or_url"
+    },
+    {
+      "slot": "ann_contract",
+      "code": "603268",
+      "title": "关于下属公司签订日常经营重大合同的公告",
+      "reason": "excluded_issuer_or_url"
+    },
+    {
+      "slot": "ann_contract",
+      "code": "300836",
+      "title": "关于签订日常经营重大合同的公告",
+      "reason": "predicate_not_met"
+    },
+    {
+      "slot": "ann_contract",
+      "code": "603268",
+      "title": "关于下属公司签订日常经营重大合同的公告",
+      "reason": "excluded_issuer_or_url"
+    },
+    {
+      "slot": "fin_q3_mda",
+      "code": "301330",
+      "title": "熵基科技股份有限公司2025年第三季度报告（英文版）",
+      "reason": "excluded_issuer_or_url"
+    },
+    {
+      "slot": "fin_q3_mda",
+      "code": "000767",
+      "title": "关于举办2025年第三季度报告业绩说明会的公告（1）",
+      "reason": "excluded_issuer_or_url"
+    },
+    {
+      "slot": "fin_q3_mda",
+      "code": "920680",
+      "title": "关于无法在法定期限内披露2025年第三季度报告的风险提示性公告",
+      "pages": 2,
+      "reason": "page_count_or_text_out_of_tier"
+    },
+    {
+      "slot": "fin_q3_mda",
+      "code": "920533",
+      "title": "2025年第三季度报告业绩说明会预告公告",
+      "reason": "excluded_title_variant"
+    },
+    {
+      "slot": "fin_q3_mda",
+      "code": "300209",
+      "title": "关于2025年第三季度报告部分数据的公告",
+      "reason": "excluded_issuer_or_url"
+    },
+    {
+      "slot": "fin_q3_mda",
+      "code": "300209",
+      "title": "关于无法在法定期限内披露2025年第三季度报告的风险提示性公告",
+      "reason": "excluded_issuer_or_url"
+    },
+    {
+      "slot": "fin_q3_mda",
+      "code": "603500",
+      "title": "浙江天台祥和实业股份有限公司2025年第三季度报告",
+      "reason": "excluded_issuer_or_url"
+    },
+    {
+      "slot": "fin_q3_mda",
+      "code": "601857",
+      "title": "中国石油天然气股份有限公司2025年第三季度报告",
+      "pages": 25,
+      "reason": "page_count_or_text_out_of_tier"
+    },
+    {
+      "slot": "fin_q3_mda",
+      "code": "600939",
+      "title": "重庆建工2025年第三季度报告",
+      "reason": "predicate_not_met"
+    },
+    {
+      "slot": "res_long_1",
+      "code": "001283",
+      "broker": "华金证券",
+      "reason": "p1_header_missing_name"
+    },
+    {
+      "slot": "res_long_1",
+      "code": "688682",
+      "broker": "西南证券",
+      "reason": "no_headless_appendix_income_statement"
+    },
+    {
+      "slot": "res_long_2",
+      "code": "001283",
+      "broker": "华金证券",
+      "reason": "p1_header_missing_name"
+    },
+    {
+      "slot": "res_long_2",
+      "code": "688682",
+      "broker": "西南证券",
+      "reason": "no_headless_appendix_income_statement"
+    },
+    {
+      "slot": "res_long_2",
+      "code": "601226",
+      "broker": "西南证券",
+      "reason": "no_headless_appendix_income_statement"
+    },
+    {
+      "slot": "res_long_2",
+      "code": "600435",
+      "broker": "西南证券",
+      "reason": "no_headless_appendix_income_statement"
+    },
+    {
+      "slot": "res_long_2",
+      "code": "600711",
+      "broker": "民生证券",
+      "reason": "no_headless_appendix_income_statement"
+    },
+    {
+      "slot": "res_long_2",
+      "code": "688100",
+      "broker": "东兴证券",
+      "reason": "no_headless_appendix_income_statement"
+    },
+    {
+      "slot": "res_long_2",
+      "code": "603281",
+      "broker": "华鑫证券",
+      "reason": "p1_header_missing_name"
+    }
+  ],
+  "inference_run_during_selection": false
+}

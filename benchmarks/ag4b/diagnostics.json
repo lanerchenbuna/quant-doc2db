@@ -1,0 +1,572 @@
+{
+  "decision_gate_evaluation": {
+    "long_tier_agent_vs_pipeline_repair": {
+      "agent_qualified_fields": 12,
+      "pipeline_repair_qualified_fields": 15,
+      "qualified_fields_delta": -3,
+      "tokens_ratio": 3.3739
+    },
+    "overall_agent_vs_pipeline_repair": {
+      "calls_ratio": 2.2647,
+      "correct_fields_delta": 1,
+      "qualified_fields_delta": -3,
+      "tokens_ratio": 3.8646
+    },
+    "pipeline_repair_vs_pipeline_base": {
+      "field_precision_base": 0.895522,
+      "field_precision_repair": 0.983607,
+      "note": "Targeted repair consolidated redundant duplicate forecast candidate on long_res_1 (predicted_fields 67 -> 61, precision 89.55% -> 98.36%) with zero loss of supported fields.",
+      "predicted_fields_delta": -6,
+      "qualified_fields_delta": 0,
+      "tokens_ratio": 1.2975
+    },
+    "preregistered_rule": "agent promoted only if qualified_fields_delta > 0 on long tier or overall at <=2.5x token cost; otherwise pipeline_repair confirmed as primary default.",
+    "verdict": "CONFIRM_PIPELINE_REPAIR_DEFAULT_KEEP_AGENT_EXPERIMENTAL"
+  },
+  "development_accounting": {
+    "intermediate_failed_or_retried_runs": 0,
+    "online_ablation_runs": 18,
+    "pricing_note": "DashScope provider invoice rate not assumed; exact input/output token counts reported instead of synthetic USD estimates.",
+    "total_input_tokens": 998590,
+    "total_live_calls": 140,
+    "total_output_tokens": 51834,
+    "total_tokens": 1050424,
+    "unknown_usage_calls": 0,
+    "usd_invoice_cost": null,
+    "vaf_per_usd": null,
+    "vision_calls": 0
+  },
+  "human_review_coverage": {
+    "confirmed_fields": 61,
+    "confirmed_records": 13,
+    "coverage_ratio": 1.0,
+    "reviewer_type": "human",
+    "sealed_before_inference": true,
+    "total_fields": 61
+  },
+  "issue_counts_by_arm": {
+    "agent": {
+      "AMBIGUOUS_NUMERIC_VALUE:proportion": 1,
+      "LITERAL_VALUE_NOT_IN_SOURCE:event_date": 1,
+      "LITERAL_VALUE_NOT_IN_SOURCE:institution": 4,
+      "LITERAL_VALUE_NOT_IN_SOURCE:pledgee": 1,
+      "LITERAL_VALUE_NOT_IN_SOURCE:subject": 6,
+      "LITERAL_VALUE_NOT_IN_SOURCE:unit": 1,
+      "UNIT_SCALE_UNVERIFIED:value": 1
+    },
+    "pipeline_base": {
+      "LITERAL_VALUE_NOT_IN_SOURCE:event_date": 1,
+      "LITERAL_VALUE_NOT_IN_SOURCE:institution": 2,
+      "LITERAL_VALUE_NOT_IN_SOURCE:pledgee": 1,
+      "LITERAL_VALUE_NOT_IN_SOURCE:subject": 4,
+      "NUMERIC_TOKEN_NOT_IN_SOURCE:shares": 1
+    },
+    "pipeline_repair": {
+      "LITERAL_VALUE_NOT_IN_SOURCE:event_date": 1,
+      "LITERAL_VALUE_NOT_IN_SOURCE:event_status": 1,
+      "LITERAL_VALUE_NOT_IN_SOURCE:institution": 2,
+      "LITERAL_VALUE_NOT_IN_SOURCE:pledgee": 1,
+      "LITERAL_VALUE_NOT_IN_SOURCE:subject": 3,
+      "NUMERIC_TOKEN_NOT_IN_SOURCE:shares": 1
+    }
+  },
+  "per_document": [
+    {
+      "arms": {
+        "agent": {
+          "all_versions": 2,
+          "correct_and_supported": 0,
+          "correct_fields": 8,
+          "current_records": 1,
+          "model_calls": 18,
+          "predicted_fields": 8,
+          "status": "NEEDS_REVIEW",
+          "stop_reason": "REPEATED_ACTION_NO_PROGRESS",
+          "supported_fields": 0,
+          "supported_wrong_fields": 0,
+          "targets": 8,
+          "total_tokens": 112987,
+          "unresolved_records": [
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:pledgee",
+                "AMBIGUOUS_NUMERIC_VALUE:proportion",
+                "LITERAL_VALUE_NOT_IN_SOURCE:event_date"
+              ],
+              "record_id": "30484a8681f335010601ca01f05481c786c16864f4d635976961b7d53f3e9b2a",
+              "record_type": "pledge"
+            }
+          ]
+        },
+        "pipeline_base": {
+          "all_versions": 1,
+          "correct_and_supported": 0,
+          "correct_fields": 8,
+          "current_records": 1,
+          "model_calls": 1,
+          "predicted_fields": 8,
+          "status": "NEEDS_REVIEW",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 0,
+          "supported_wrong_fields": 0,
+          "targets": 8,
+          "total_tokens": 3048,
+          "unresolved_records": [
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:pledgee",
+                "NUMERIC_TOKEN_NOT_IN_SOURCE:shares",
+                "LITERAL_VALUE_NOT_IN_SOURCE:event_date"
+              ],
+              "record_id": "62bbcbe4139c0b86fe92270d244439ec4a31c229ea8842658977052d9f8c7f6e",
+              "record_type": "pledge"
+            }
+          ]
+        },
+        "pipeline_repair": {
+          "all_versions": 2,
+          "correct_and_supported": 0,
+          "correct_fields": 8,
+          "current_records": 1,
+          "model_calls": 2,
+          "predicted_fields": 8,
+          "status": "NEEDS_REVIEW",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 0,
+          "supported_wrong_fields": 0,
+          "targets": 8,
+          "total_tokens": 11626,
+          "unresolved_records": [
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:event_status",
+                "LITERAL_VALUE_NOT_IN_SOURCE:pledgee",
+                "NUMERIC_TOKEN_NOT_IN_SOURCE:shares",
+                "LITERAL_VALUE_NOT_IN_SOURCE:event_date"
+              ],
+              "record_id": "27edb3410fc4b9398de7266aee73ed58df6a6dc67ad51a01379a71b9147f7b6f",
+              "record_type": "pledge"
+            }
+          ]
+        }
+      },
+      "document_id": "short_ann_pledge"
+    },
+    {
+      "arms": {
+        "agent": {
+          "all_versions": 1,
+          "correct_and_supported": 5,
+          "correct_fields": 5,
+          "current_records": 1,
+          "model_calls": 6,
+          "predicted_fields": 5,
+          "status": "COMPLETED",
+          "stop_reason": "AGENT_FINISHED",
+          "supported_fields": 5,
+          "supported_wrong_fields": 0,
+          "targets": 5,
+          "total_tokens": 32739,
+          "unresolved_records": []
+        },
+        "pipeline_base": {
+          "all_versions": 1,
+          "correct_and_supported": 5,
+          "correct_fields": 5,
+          "current_records": 1,
+          "model_calls": 2,
+          "predicted_fields": 5,
+          "status": "COMPLETED",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 5,
+          "supported_wrong_fields": 0,
+          "targets": 5,
+          "total_tokens": 8973,
+          "unresolved_records": []
+        },
+        "pipeline_repair": {
+          "all_versions": 1,
+          "correct_and_supported": 5,
+          "correct_fields": 5,
+          "current_records": 1,
+          "model_calls": 2,
+          "predicted_fields": 5,
+          "status": "COMPLETED",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 5,
+          "supported_wrong_fields": 0,
+          "targets": 5,
+          "total_tokens": 8984,
+          "unresolved_records": []
+        }
+      },
+      "document_id": "short_ann_contract"
+    },
+    {
+      "arms": {
+        "agent": {
+          "all_versions": 2,
+          "correct_and_supported": 6,
+          "correct_fields": 6,
+          "current_records": 2,
+          "model_calls": 6,
+          "predicted_fields": 6,
+          "status": "COMPLETED",
+          "stop_reason": "AGENT_FINISHED",
+          "supported_fields": 6,
+          "supported_wrong_fields": 0,
+          "targets": 6,
+          "total_tokens": 52994,
+          "unresolved_records": []
+        },
+        "pipeline_base": {
+          "all_versions": 2,
+          "correct_and_supported": 6,
+          "correct_fields": 6,
+          "current_records": 2,
+          "model_calls": 2,
+          "predicted_fields": 6,
+          "status": "COMPLETED",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 6,
+          "supported_wrong_fields": 0,
+          "targets": 6,
+          "total_tokens": 11182,
+          "unresolved_records": []
+        },
+        "pipeline_repair": {
+          "all_versions": 2,
+          "correct_and_supported": 6,
+          "correct_fields": 6,
+          "current_records": 2,
+          "model_calls": 2,
+          "predicted_fields": 6,
+          "status": "COMPLETED",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 6,
+          "supported_wrong_fields": 0,
+          "targets": 6,
+          "total_tokens": 11179,
+          "unresolved_records": []
+        }
+      },
+      "document_id": "short_news"
+    },
+    {
+      "arms": {
+        "agent": {
+          "all_versions": 6,
+          "correct_and_supported": 12,
+          "correct_fields": 12,
+          "current_records": 3,
+          "model_calls": 13,
+          "predicted_fields": 12,
+          "status": "COMPLETED",
+          "stop_reason": "AGENT_FINISHED",
+          "supported_fields": 12,
+          "supported_wrong_fields": 0,
+          "targets": 12,
+          "total_tokens": 136419,
+          "unresolved_records": []
+        },
+        "pipeline_base": {
+          "all_versions": 3,
+          "correct_and_supported": 12,
+          "correct_fields": 12,
+          "current_records": 3,
+          "model_calls": 7,
+          "predicted_fields": 12,
+          "status": "COMPLETED",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 12,
+          "supported_wrong_fields": 0,
+          "targets": 12,
+          "total_tokens": 45863,
+          "unresolved_records": []
+        },
+        "pipeline_repair": {
+          "all_versions": 3,
+          "correct_and_supported": 12,
+          "correct_fields": 12,
+          "current_records": 3,
+          "model_calls": 7,
+          "predicted_fields": 12,
+          "status": "COMPLETED",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 12,
+          "supported_wrong_fields": 0,
+          "targets": 12,
+          "total_tokens": 45770,
+          "unresolved_records": []
+        }
+      },
+      "document_id": "long_fin_q3"
+    },
+    {
+      "arms": {
+        "agent": {
+          "all_versions": 3,
+          "correct_and_supported": 0,
+          "correct_fields": 15,
+          "current_records": 3,
+          "model_calls": 15,
+          "predicted_fields": 15,
+          "status": "NEEDS_REVIEW",
+          "stop_reason": "REPEATED_ACTION_NO_PROGRESS",
+          "supported_fields": 0,
+          "supported_wrong_fields": 0,
+          "targets": 15,
+          "total_tokens": 173165,
+          "unresolved_records": [
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:institution"
+              ],
+              "record_id": "7be793f00c21718eed94446fec20fdd452180b1f5e04dcf315337c77d2f6c816",
+              "record_type": "rating"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject",
+                "LITERAL_VALUE_NOT_IN_SOURCE:institution"
+              ],
+              "record_id": "3f974c75896de059da413ac644092df63ce415c561ff4b48024524f3c2ae757e",
+              "record_type": "earnings_forecast"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject",
+                "LITERAL_VALUE_NOT_IN_SOURCE:institution"
+              ],
+              "record_id": "8ab161cc2cc09a3a44ac5e69ba8391da4beae85959c6f0f87981497757a454b4",
+              "record_type": "earnings_forecast"
+            }
+          ]
+        },
+        "pipeline_base": {
+          "all_versions": 7,
+          "correct_and_supported": 0,
+          "correct_fields": 15,
+          "current_records": 4,
+          "model_calls": 9,
+          "predicted_fields": 21,
+          "status": "NEEDS_REVIEW",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 0,
+          "supported_wrong_fields": 0,
+          "targets": 15,
+          "total_tokens": 36344,
+          "unresolved_records": [
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:institution"
+              ],
+              "record_id": "5800c472ee766a05c53a0ff7eff05333298ebabe3d49a1eca6d0cba56fb370cb",
+              "record_type": "rating"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:institution"
+              ],
+              "record_id": "324593b016f95e99b80a97fecb3ab9b9db75d205e6a1481f8c6d73146e9436d0",
+              "record_type": "earnings_forecast"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject"
+              ],
+              "record_id": "2a823e3dab7bdb75399084f83d3146b15fb3a473ec3846ec98456545d9a75f74",
+              "record_type": "earnings_forecast"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject"
+              ],
+              "record_id": "61e7a647e673eca13231fa55770986cdfd0259bac02966c8c27fc9ee6864a65f",
+              "record_type": "earnings_forecast"
+            }
+          ]
+        },
+        "pipeline_repair": {
+          "all_versions": 9,
+          "correct_and_supported": 0,
+          "correct_fields": 15,
+          "current_records": 3,
+          "model_calls": 12,
+          "predicted_fields": 15,
+          "status": "NEEDS_REVIEW",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 0,
+          "supported_wrong_fields": 0,
+          "targets": 15,
+          "total_tokens": 59392,
+          "unresolved_records": [
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:institution"
+              ],
+              "record_id": "21a038197bf9f9a8095ad57b2418bd17cb71946a0b3a80912090cf42129a299b",
+              "record_type": "rating"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:institution"
+              ],
+              "record_id": "d5c64a9c7835b9cfeaa81fdeab2b4010c577cfba421d69153ac183a5d21a2cc1",
+              "record_type": "earnings_forecast"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject"
+              ],
+              "record_id": "09c61aef93b7a00250c85ff7c0a9268bfc6d764888b6a860eca6b8346054b4d5",
+              "record_type": "earnings_forecast"
+            }
+          ]
+        }
+      },
+      "document_id": "long_res_1"
+    },
+    {
+      "arms": {
+        "agent": {
+          "all_versions": 6,
+          "correct_and_supported": 0,
+          "correct_fields": 15,
+          "current_records": 4,
+          "model_calls": 19,
+          "predicted_fields": 21,
+          "status": "NEEDS_REVIEW",
+          "stop_reason": "TOKEN_BUDGET_EXHAUSTED",
+          "supported_fields": 0,
+          "supported_wrong_fields": 0,
+          "targets": 15,
+          "total_tokens": 212054,
+          "unresolved_records": [
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject",
+                "LITERAL_VALUE_NOT_IN_SOURCE:institution",
+                "UNIT_SCALE_UNVERIFIED:value",
+                "LITERAL_VALUE_NOT_IN_SOURCE:unit"
+              ],
+              "record_id": "662394604e17f70fc03c6183071504ca6a9fa8dba4f83754b92b66c2fc84e90a",
+              "record_type": "earnings_forecast"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject"
+              ],
+              "record_id": "d77437929a7d5ad6738dcb0627224341ff18a293da59c7a9f91acd7239e8fb64",
+              "record_type": "rating"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject"
+              ],
+              "record_id": "e75cc80a7a74c7d29d31c1995ffe5eef95c50b7df748daace2b93bbf51d1f652",
+              "record_type": "earnings_forecast"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject"
+              ],
+              "record_id": "58b58ce197fb8e101a272059f6972807e1b500a34af090a073ccda15652b670a",
+              "record_type": "earnings_forecast"
+            }
+          ]
+        },
+        "pipeline_base": {
+          "all_versions": 5,
+          "correct_and_supported": 3,
+          "correct_fields": 14,
+          "current_records": 3,
+          "model_calls": 8,
+          "predicted_fields": 15,
+          "status": "NEEDS_REVIEW",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 3,
+          "supported_wrong_fields": 0,
+          "targets": 15,
+          "total_tokens": 38255,
+          "unresolved_records": [
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject"
+              ],
+              "record_id": "6388ee9995f91fb73956490bb05b2ab836dbb418a999fe22eddc2ebf66dddcac",
+              "record_type": "earnings_forecast"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject"
+              ],
+              "record_id": "a697fca77c9ef105a1be6e2d17aa1e617e55d244b06e68e70a4b649e54e812d2",
+              "record_type": "earnings_forecast"
+            }
+          ]
+        },
+        "pipeline_repair": {
+          "all_versions": 7,
+          "correct_and_supported": 3,
+          "correct_fields": 14,
+          "current_records": 3,
+          "model_calls": 9,
+          "predicted_fields": 15,
+          "status": "NEEDS_REVIEW",
+          "stop_reason": "PIPELINE_COMPLETED",
+          "supported_fields": 3,
+          "supported_wrong_fields": 0,
+          "targets": 15,
+          "total_tokens": 49450,
+          "unresolved_records": [
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject"
+              ],
+              "record_id": "3b2645dc02a7d156c078b650e1f892739849aa48bcaace757f778b9ce2ca10e3",
+              "record_type": "earnings_forecast"
+            },
+            {
+              "issues": [
+                "LITERAL_VALUE_NOT_IN_SOURCE:subject"
+              ],
+              "record_id": "b2650c77c8c88d0b7f2678757a8537edc158ef7c60fe67575c832ae8b69f3d99",
+              "record_type": "earnings_forecast"
+            }
+          ]
+        }
+      },
+      "document_id": "long_res_2"
+    }
+  ],
+  "root_causes_of_needs_review": [
+    {
+      "affected_documents": [
+        "long_res_1",
+        "long_res_2"
+      ],
+      "affected_fields_in_pipeline_repair": 27,
+      "category": "CROSS_PAGE_ENTITY_HEADER_ABSENCE",
+      "mechanism": "Appendix income-statement tables on page 23 (long_res_1) and page 20 (long_res_2) omit the issuer name (printed on page 1 header) or clean broker name; single-block field evidence on the table page triggers LITERAL_VALUE_NOT_IN_SOURCE:subject/institution across all three arms."
+    },
+    {
+      "affected_documents": [
+        "short_ann_pledge"
+      ],
+      "affected_fields_in_pipeline_repair": 8,
+      "category": "PDF_MULTILINE_WRAPPED_TABLE_CELL",
+      "mechanism": "pdfplumber text extraction interleaves wrapped columns in the pledge table on page 1, breaking contiguous literal substrings for pledgee and event_date (plus comma/percent formatting on shares/proportion), triggering LITERAL_VALUE_NOT_IN_SOURCE and NUMERIC_TOKEN_NOT_IN_SOURCE across all three arms."
+    },
+    {
+      "affected_documents": [
+        "long_res_2"
+      ],
+      "affected_fields_in_pipeline_repair": 1,
+      "category": "SUMMARY_TABLE_COLUMN_MISREAD_LOCKED_BY_SLOT",
+      "mechanism": "In batch 1 (page 1), pipeline extracted 275.85 (2026E net profit in summary table) into the (盛德鑫泰, 营业利润, 2025E) slot instead of waiting for page 20 appendix (278.00); deterministic gate blocked release (NEEDS_REVIEW, 0 bad release), while agent later read page 20 and matched 278.00 (+1 raw recall) at 3.86x token cost without achieving SUPPORTED."
+    }
+  ],
+  "schema": "agent_ablation_diagnostics.v3",
+  "study_id": "ag4b-three-arm-ablation-2026-12-02"
+}

@@ -7,7 +7,7 @@ import subprocess
 import sys
 import tempfile
 
-from scripts.agent.financial_compat import AG3_TRANSITION, TRANSITION
+from scripts.agent.financial_compat import AGENT_TRANSITIONS, TRANSITION
 from scripts.benchmarks.replay_archive import source_trees
 from scripts.cn.sources import ROOT
 
@@ -20,7 +20,7 @@ def main() -> None:
             ROOT,
             Path(tmp),
             (
-                AG3_TRANSITION,
+                *AGENT_TRANSITIONS,
                 TRANSITION,
                 ("pre_cn4", "cn_research/improvement/reconstruct-pre-cn4.patch"),
             ),

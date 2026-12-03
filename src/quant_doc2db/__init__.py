@@ -5,6 +5,7 @@ from importlib.metadata import version
 from quant_doc2db.adapters.postgres_generalized_ledger import PostgresGeneralizedLedger
 from quant_doc2db.adapters.sqlite_ledger import SqliteLedger
 from quant_doc2db.agent.model import OpenAITransport
+from quant_doc2db.agent.pipeline import run_pipeline
 from quant_doc2db.agent.runtime import run_agent
 from quant_doc2db.anchoring.ixbrl import InlineXBRLAnchorAdapter, StatementAnchorBridge
 from quant_doc2db.anchoring.pdf_income import PdfIncomeAnchorExtractor
@@ -56,6 +57,7 @@ __all__ = [
     "AgentTask",
     "OpenAITransport",
     "run_agent",
+    "run_pipeline",
     "__version__",
     "AnchorFact",
     "BoundedRepairEngine",

@@ -7,9 +7,9 @@
 | 运行Agent、配置模型、保存和回放结果 | [Agent使用指南](guides/agent.md) |
 | 抽取财务表格、配置数据库、查询历史时点 | [财务使用指南](guides/financial.md) |
 | 了解源码、工程工具和目录约定 | [仓库结构](development/layout.md) |
-| 查看阶段进度和已知问题 | [开发与评测记录](development/record.md) |
+| 接手项目：目标、设计、进度、Benchmark、问题与未来计划 | [统一版本记录与续开发手册](development/record.md) |
 | 查看评测口径、成绩与复现方法 | [评测总览](evaluation/README.md) |
-| 查看Agent首次与优化后的真实评测 | [首次评测](evaluation/agent-v1.md) · [优化评测](evaluation/agent-v2.md) |
+| 查看Agent历次真实评测与消融 | [首次评测](evaluation/agent-v1.md) · [优化评测](evaluation/agent-v2.md) · [三臂消融](evaluation/agent-v3-ablation.md) · [放行率与波动验证](evaluation/agent-v4-validation.md) |
 | 查看A股实验及历史修订 | [A股研究实验](evaluation/cn-research.md) |
 
 ## 文档分层

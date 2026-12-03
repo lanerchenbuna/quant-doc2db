@@ -1,0 +1,134 @@
+{
+  "development_accounting": {
+    "final_completed_runs": 22,
+    "final_input_tokens": 1020537,
+    "final_live_calls": 129,
+    "final_output_tokens": 111903,
+    "final_total_tokens": 1132440,
+    "pre_topup_arrearage_interruption": {
+      "details": [
+        {
+          "calls": 11,
+          "document_id": "res_long_1",
+          "input_tokens": 58386,
+          "output_tokens": 11672,
+          "slot": "run_2",
+          "stop_reason": "MODEL_HTTP_400"
+        },
+        {
+          "calls": 3,
+          "document_id": "res_long_1",
+          "input_tokens": 10880,
+          "output_tokens": 2400,
+          "slot": "run_3",
+          "stop_reason": "MODEL_HTTP_400"
+        },
+        {
+          "calls": 1,
+          "document_id": "res_long_2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "slot": "run_3",
+          "stop_reason": "MODEL_HTTP_400"
+        },
+        {
+          "calls": 1,
+          "document_id": "ann_contract",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "slot": "legacy_qwen_plus",
+          "stop_reason": "MODEL_HTTP_400"
+        },
+        {
+          "calls": 1,
+          "document_id": "ann_pledge_1",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "slot": "legacy_qwen_plus",
+          "stop_reason": "MODEL_HTTP_400"
+        },
+        {
+          "calls": 1,
+          "document_id": "ann_pledge_2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "slot": "legacy_qwen_plus",
+          "stop_reason": "MODEL_HTTP_400"
+        },
+        {
+          "calls": 1,
+          "document_id": "fin_q3_mda",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "slot": "legacy_qwen_plus",
+          "stop_reason": "MODEL_HTTP_400"
+        },
+        {
+          "calls": 1,
+          "document_id": "news_article",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "slot": "legacy_qwen_plus",
+          "stop_reason": "MODEL_HTTP_400"
+        },
+        {
+          "calls": 1,
+          "document_id": "res_long_1",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "slot": "legacy_qwen_plus",
+          "stop_reason": "MODEL_HTTP_400"
+        },
+        {
+          "calls": 1,
+          "document_id": "res_long_2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "slot": "legacy_qwen_plus",
+          "stop_reason": "MODEL_HTTP_400"
+        }
+      ],
+      "interrupted_calls_total": 22,
+      "interrupted_input_tokens": 69266,
+      "interrupted_jobs_count": 10,
+      "interrupted_output_tokens": 14072,
+      "ping_test_calls": 1,
+      "ping_test_tokens": 36,
+      "provider_error_code": "Arrearage (HTTP 400)"
+    },
+    "usd_invoice_cost": null,
+    "vaf_per_usd": null,
+    "vision_calls": 0
+  },
+  "human_review_coverage": {
+    "confirmed_fields": 72,
+    "confirmed_records": 13,
+    "coverage_ratio": 1.0,
+    "pre_freeze_human_corrections": 3,
+    "reviewer_type": "human",
+    "sealed_before_inference": true,
+    "total_fields": 72
+  },
+  "key_findings": {
+    "implied_three_run_mean_qualified_recall": 0.805556,
+    "legacy_qwen_plus_qualified_recall": 0.291667,
+    "primary_run_1_qualified_recall": 0.75,
+    "run_2_and_run_3_implied_full_suite_qualified_fields": [
+      54,
+      60,
+      60
+    ],
+    "run_2_and_run_3_implied_full_suite_qualified_recall": [
+      0.75,
+      0.833333,
+      0.833333
+    ],
+    "unmatched_supported_audit": {
+      "explanation": "Both unmatched SUPPORTED records (0a329857 on res_long_1: 珠海冠宇 2025E 归属于母公司的净利润=640百万元; e5adb03f on res_long_2: 湖南黄金 2025E 归属母公司净利润=1812.37百万元) are 100% true verbatim appendix records duplicating the already-matched Page 1 '归母净利润' record because canonical_metric_slot lacked '归属于母公司的净利润' (with '的') and '归属母公司净利润' (without '于') synonyms. Zero factual bad releases occurred.",
+      "factual_errors_count": 0,
+      "primary_unmatched_supported_fields": 12
+    }
+  },
+  "schema": "agent_validation_diagnostics.v4",
+  "study_id": "ag5b-prospective-validation-and-variance-2026-12-03"
+}

@@ -4,11 +4,11 @@
 
 [简体中文](README.md) · English · [Quickstart](#quickstart) · [Architecture](#architecture) · [Documentation](#documentation)
 
-`quant-doc2db` is a Python tool for quantitative research and data engineering. Given a document and an extraction objective, an LLM agent chooses search, page reading, table parsing, visual inspection, extraction and revision tools. It returns structured fields, source locations and verification results through a CLI or Python SDK.
+`quant-doc2db` is a Python tool for quantitative research and data engineering. Given a document and an extraction objective, the default pipeline extracts page batches, verifies candidates and performs targeted repair. An optional autonomous agent can choose search, page reading, table parsing and visual inspection tools. It returns structured fields, source locations and verification results through a CLI or Python SDK.
 
 ## Features
 
-- **Task-driven extraction**: describe an objective in natural language; the model selects its next action using source content and tool feedback.
+- **Task-driven extraction**: describe an objective in natural language; the default pipeline extracts, verifies and performs one targeted repair round. Use `--mode agent` for autonomous tool planning.
 - **Traceable fields**: retain source hashes, page numbers and character offsets, with cell references for financial tables.
 - **Programmatic checks and model review**: check source text, numbers, units and periods, then review entity attribution, relationships and semantic support.
 - **Replayable execution**: record actions, candidate versions, checks and model responses for offline replay without API credentials.
@@ -45,15 +45,16 @@ Set `MODEL_API_KEY` in your shell, then run the bundled synthetic announcement. 
 export MODEL_API_KEY="YOUR_API_KEY"
 
 uv run --locked --no-dev quant-doc2db agent run examples/agent/announcement.txt \
+  --mode pipeline \
   --kind announcement \
   --task 'Extract announcement events, parties and event status with source evidence' \
   --base-url https://dashscope.aliyuncs.com/compatible-mode/v1 \
-  --model qwen-plus \
+  --model qwen3.7-plus \
   --api-key-env MODEL_API_KEY \
   --output-dir artifacts/agent/announcement-001
 ```
 
-Replace the input path to process your own document. For PDF page inspection, add `--vision-model qwen3-vl-plus` or a vision model available through your compatible service.
+Replace the input path to process your own document. `--mode pipeline` is the default, with one targeted repair round; adjust it with `--max-repair-rounds`, or select autonomous planning with `--mode agent`. For PDF page inspection, add `--vision-model qwen3-vl-plus` or a vision model available through your compatible service.
 
 Credentials are read from the named environment variable; `.env` is not loaded automatically. Cloud models receive the selected source text and images. For a model server on your machine, use `--egress-policy local_only`.
 
@@ -86,9 +87,9 @@ uv run --locked --no-dev quant-doc2db quickstart
 from datetime import datetime, timezone
 from pathlib import Path
 
-from quant_doc2db import AgentTask, OpenAITransport, run_agent
+from quant_doc2db import AgentTask, OpenAITransport, run_pipeline
 
-result = run_agent(
+result = run_pipeline(
     Path("examples/agent/announcement.txt"),
     task=AgentTask(
         objective="Extract announcement events, parties and event status",
@@ -96,7 +97,7 @@ result = run_agent(
         source_ref="announcement-example",
         received_at=datetime.now(timezone.utc),
     ),
-    model="qwen-plus",
+    model="qwen3.7-plus",
     transport=OpenAITransport(
         "https://dashscope.aliyuncs.com/compatible-mode/v1",
         "MODEL_API_KEY",
@@ -113,8 +114,8 @@ for record in result["records"]:
 
 ```mermaid
 flowchart TD
-    A[Document and extraction objective] --> B[LLM Agent]
-    B --> C[Search / pages / tables / vision tools]
+    A[Document and extraction objective] --> B[Pipeline / optional autonomous agent]
+    B --> C[Page batches / table evidence / optional tools]
     C -->|Source content and tool feedback| B
     B --> D[Candidate extraction and revision]
     D --> E[Source evidence binding]
@@ -124,7 +125,7 @@ flowchart TD
     F -->|Eligible and authorized for publication| H[SQLite research ledger]
 ```
 
-**The agent chooses actions; the host enforces constraints.** The controller retains budgets, read evidence and pending goals. The model references evidence blocks returned by tools, which the host maps to exact source offsets. Revisions create new versions and undergo verification again. Amounts use `Decimal`, with original values, normalized values and units stored separately.
+**The default pipeline follows fixed steps; the autonomous mode lets the agent choose actions. The host enforces evidence, version, budget and publication constraints in both modes.** Later page batches can cite page-one entity and institution anchors; narrow PDF tables use cell geometry evidence blocks. The controller retains budgets, read evidence and pending goals. The model references evidence blocks returned by tools, which the host maps to exact source offsets. Revisions create new versions and undergo verification again. Amounts use `Decimal`, with original values, normalized values and units stored separately.
 
 | Module | Responsibility |
 |---|---|

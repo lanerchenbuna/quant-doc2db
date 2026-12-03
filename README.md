@@ -4,11 +4,11 @@
 
 简体中文 · [English](README.en.md) · [快速开始](#快速开始) · [架构](#架构) · [文档](#文档)
 
-`quant-doc2db` 是面向量化研究和数据工程的 Python 工具。给定一份文档和抽取目标，Agent 自主选择检索、读页、表格解析、视觉查证、抽取与修订工具，输出字段、原文定位和核验结果。你可以通过 CLI 处理文件，也可以通过 Python SDK 将它接入自己的数据管线。
+`quant-doc2db` 是面向量化研究和数据工程的 Python 工具。给定一份文档和抽取目标，默认固定管线按页分批抽取、核验并定点修订，输出字段、原文定位和核验结果；也可选择由 Agent 自主调用检索、读页、表格与视觉工具。你可以通过 CLI 处理文件，也可以通过 Python SDK 将它接入自己的数据管线。
 
 ## 主要能力
 
-- **任务驱动的抽取**：用自然语言描述目标，由模型根据原文和工具反馈决定下一步行动。
+- **任务驱动的抽取**：用自然语言描述目标，默认执行分批抽取、核验与一轮定点修订；`--mode agent` 提供自主工具编排。
 - **可追溯的字段**：保留源文件哈希、页码和字符区间；财务表格支持单元格证据。
 - **程序核验与模型复核**：程序检查原文、数值、单位与期间，模型复核主体、关系和语义支持。
 - **可回放的执行**：记录行动、候选版本、核验意见与模型响应，支持无密钥离线回放。
@@ -45,15 +45,16 @@ uv sync --locked --no-dev
 export MODEL_API_KEY="YOUR_API_KEY"
 
 uv run --locked --no-dev quant-doc2db agent run examples/agent/announcement.txt \
+  --mode pipeline \
   --kind announcement \
   --task '抽取公告中的事件、当事人和事件状态，保留原文证据' \
   --base-url https://dashscope.aliyuncs.com/compatible-mode/v1 \
-  --model qwen-plus \
+  --model qwen3.7-plus \
   --api-key-env MODEL_API_KEY \
   --output-dir artifacts/agent/announcement-001
 ```
 
-将输入路径替换为自己的文件即可。处理需要原页查证的 PDF 时，可增加 `--vision-model qwen3-vl-plus`，或指定兼容服务提供的视觉模型。
+将输入路径替换为自己的文件即可。`--mode pipeline` 是默认模式，默认定点修订一轮；用 `--max-repair-rounds` 调整修订次数，或用 `--mode agent` 选择自主编排。处理需要原页查证的 PDF 时，可增加 `--vision-model qwen3-vl-plus`，或指定兼容服务提供的视觉模型。
 
 程序从指定的环境变量读取凭据，不自动加载 `.env`。云端模型会接收所选原文和图像；使用本机模型服务时，可加 `--egress-policy local_only`。
 
@@ -86,9 +87,9 @@ uv run --locked --no-dev quant-doc2db quickstart
 from datetime import datetime, timezone
 from pathlib import Path
 
-from quant_doc2db import AgentTask, OpenAITransport, run_agent
+from quant_doc2db import AgentTask, OpenAITransport, run_pipeline
 
-result = run_agent(
+result = run_pipeline(
     Path("examples/agent/announcement.txt"),
     task=AgentTask(
         objective="抽取公告中的事件、当事人和事件状态",
@@ -96,7 +97,7 @@ result = run_agent(
         source_ref="announcement-example",
         received_at=datetime.now(timezone.utc),
     ),
-    model="qwen-plus",
+    model="qwen3.7-plus",
     transport=OpenAITransport(
         "https://dashscope.aliyuncs.com/compatible-mode/v1",
         "MODEL_API_KEY",
@@ -113,8 +114,8 @@ for record in result["records"]:
 
 ```mermaid
 flowchart TD
-    A[文档与抽取目标] --> B[LLM Agent]
-    B --> C[检索 / 读页 / 表格 / 视觉工具]
+    A[文档与抽取目标] --> B[固定管线 / 可选自主 Agent]
+    B --> C[分批读页 / 表格证据 / 可选工具]
     C -->|原文与工具反馈| B
     B --> D[候选抽取与版本修订]
     D --> E[原文证据绑定]
@@ -124,7 +125,7 @@ flowchart TD
     F -->|符合发布条件且已授权| H[SQLite 研究账本]
 ```
 
-**Agent 决定行动，程序执行约束。** 控制器持续保存预算、已读证据和待处理目标。模型引用程序返回的证据块，程序将引用映射到原始字符区间；修订创建新版本并重新核验。金额使用 `Decimal`，原值、归一化值和单位分别保留。
+**默认管线按固定步骤执行，自主模式由 Agent 决定行动；程序统一约束证据、版本、预算与发布。** 非首页批次可引用首页主体和机构锚点，窄列 PDF 表格使用单元格几何证据块。控制器持续保存预算、已读证据和待处理目标。模型引用程序返回的证据块，程序将引用映射到原始字符区间；修订创建新版本并重新核验。金额使用 `Decimal`，原值、归一化值和单位分别保留。
 
 | 模块 | 职责 |
 |---|---|
@@ -162,8 +163,6 @@ uv run --locked --no-dev quant-doc2db extract /path/to/report.pdf \
 Agent 研究记录使用 SQLite。财务模块支持 SQLite / PostgreSQL 17，并区分市场公开时点与系统可见时点，适合保留更正前后的历史版本。详细配置与 SDK 示例见 [财务使用指南](docs/guides/financial.md)。
 
 ## 文档
-
-[文档导航](docs/README.md) · [仓库结构与维护约定](docs/development/layout.md)
 
 | 文档 | 内容 |
 |---|---|

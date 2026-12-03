@@ -1,0 +1,51 @@
+{
+  "schema": "agent_validation_protocol.v4",
+  "created_at": "2026-12-02T18:10:00+08:00",
+  "primary_arm": "pipeline_repair",
+  "arm_definition": "run_pipeline(..., max_repair_rounds=1) with AG5a Page 1 header anchors, anti-hijack gates, and PDF cell-geometry blocks.",
+  "models": [
+    "qwen3.7-plus",
+    "qwen-plus",
+    "qwen3-vl-plus"
+  ],
+  "per_document_budget": {
+    "steps": 16,
+    "calls": 20,
+    "tokens": 240000
+  },
+  "experiment_budget": {
+    "calls": 400,
+    "tokens": 4500000
+  },
+  "stratification": {
+    "short": [
+      "ann_pledge_1",
+      "ann_pledge_2",
+      "ann_contract",
+      "news_article"
+    ],
+    "long": [
+      "fin_q3_mda",
+      "res_long_1",
+      "res_long_2"
+    ]
+  },
+  "variance_subset": [
+    "ann_pledge_1",
+    "ann_pledge_2",
+    "res_long_1",
+    "res_long_2"
+  ],
+  "variance_repeats": 3,
+  "scoring": "Scorer v3 (entity_context_supported_priority.v3) + v4 multi-run variance statistics (mean, min, max, range, stdev, exact_qualified_set_match, qualified_jaccard).",
+  "human_review_requirement": "Online inference is blocked until human_review.json records independent human verification of target fields and freeze.json seals all code, manifest, protocol, labels.json, and human_review.json SHA-256 hashes.",
+  "success_criteria": "Measure whether pipeline_repair lifts qualified_recall (correct_and_supported / total_target_fields) from AG4b's 42.62% to >=80% on unseen human-verified sources while preserving 0 supported_wrong_fields, and report 3-run stability across all 4 bottleneck-heavy documents.",
+  "primary_model": "qwen3.7-plus",
+  "legacy_control_model": "qwen-plus",
+  "run_plan": {
+    "primary_full_suite": "run_1 across all 7 documents on qwen3.7-plus (7 runs)",
+    "variance_repeats": "run_2 and run_3 across the 4 bottleneck documents on qwen3.7-plus (8 runs)",
+    "legacy_same_model_control": "legacy_qwen_plus across all 7 documents on qwen-plus (7 runs, isolating pure AG5a engineering delta vs AG4b)",
+    "total_scheduled_runs": 22
+  }
+}

@@ -1,0 +1,855 @@
+{
+  "schema": "agent_validation_labels.v4",
+  "status": "human_verified_pre_inference",
+  "total_records": 13,
+  "total_fields": 72,
+  "records": [
+    {
+      "id": "ann_pledge_1:1",
+      "document_id": "ann_pledge_1",
+      "record_type": "pledge",
+      "identity_fields": [
+        "subject",
+        "pledgor",
+        "shares"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "兴业银行股份有限公司中山分行"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "中山联合光电科技股份有限公司",
+            "联合光电",
+            "公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "pledgor": {
+          "aliases": [
+            "龚俊强",
+            "龚俊强先生"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "event_status": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "解除质押",
+              "解质押"
+            ]
+          ],
+          "forbidden": [
+            "拟",
+            "延期"
+          ]
+        },
+        "pledgee": {
+          "aliases": [
+            "兴业银行股份有限公司中山分行"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "shares": {
+          "aliases": [],
+          "normalized_numbers": [
+            "1500000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "股"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "proportion": {
+          "aliases": [
+            "0.56%",
+            "0.56"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "event_date": {
+          "aliases": [
+            "2025.11.26",
+            "2025-11-26",
+            "2025年11月26日"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "ann_pledge_2:1",
+      "document_id": "ann_pledge_2",
+      "record_type": "pledge",
+      "identity_fields": [
+        "subject",
+        "pledgor",
+        "shares"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "国泰海通证券股份有限公司"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "宁波江丰电子材料股份有限公司",
+            "江丰电子",
+            "公司",
+            "本公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "pledgor": {
+          "aliases": [
+            "姚力军",
+            "姚力军先生"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "event_status": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "解除质押",
+              "解质押"
+            ]
+          ],
+          "forbidden": [
+            "拟"
+          ]
+        },
+        "pledgee": {
+          "aliases": [
+            "国泰海通证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "shares": {
+          "aliases": [],
+          "normalized_numbers": [
+            "200000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "股"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "proportion": {
+          "aliases": [
+            "0.08%",
+            "0.08"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "event_date": {
+          "aliases": [
+            "2025-11-27",
+            "2025年11月27日"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "ann_pledge_2:2",
+      "document_id": "ann_pledge_2",
+      "record_type": "pledge",
+      "identity_fields": [
+        "subject",
+        "pledgor",
+        "shares"
+      ],
+      "source_anchor": {
+        "page": 2,
+        "quote_check": "1,050,000"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "宁波江丰电子材料股份有限公司",
+            "江丰电子",
+            "公司",
+            "本公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "pledgor": {
+          "aliases": [
+            "姚力军",
+            "姚力军先生"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "event_status": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "延期购回",
+              "质押延期购回",
+              "办理了延期购回"
+            ]
+          ],
+          "forbidden": [
+            "解除质押"
+          ]
+        },
+        "pledgee": {
+          "aliases": [
+            "国泰海通证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "shares": {
+          "aliases": [],
+          "normalized_numbers": [
+            "1050000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "股"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "proportion": {
+          "aliases": [
+            "0.40%",
+            "0.40",
+            "0.4"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "event_date": {
+          "aliases": [
+            "2026-11-27",
+            "2026年11月27日"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "ann_contract:1",
+      "document_id": "ann_contract",
+      "record_type": "material_contract",
+      "identity_fields": [
+        "subject"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "合同含税总金额为19,840.54万元人民币"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "江苏凯伦建材股份有限公司",
+            "凯伦股份",
+            "公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "contract_subject": {
+          "aliases": [
+            "设备采购合同",
+            "《设备采购合同》",
+            "设备采购"
+          ],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "设备采购"
+            ]
+          ]
+        },
+        "counterparty": {
+          "aliases": [
+            "成都京东方显示技术有限公司",
+            "成都京东方"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "amount": {
+          "aliases": [],
+          "normalized_numbers": [
+            "198405400"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "万元",
+            "万元人民币"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "currency": {
+          "aliases": [
+            "人民币",
+            "CNY",
+            "RMB",
+            "元"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "event_status": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "签订",
+              "签署",
+              "生效"
+            ]
+          ],
+          "forbidden": [
+            "拟签",
+            "意向"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fin_q3_mda:1",
+      "document_id": "fin_q3_mda",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "subject",
+        "metric"
+      ],
+      "source_anchor": {
+        "page": 3,
+        "quote_check": "主要系PPP项目建设期结束、进入运营期净流出减少等所致"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "安徽建工集团股份有限公司",
+            "安徽建工",
+            "公司",
+            "本公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "经营活动产生的现金流量净额"
+          ],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "经营",
+              "现金流"
+            ]
+          ]
+        },
+        "direction": {
+          "aliases": [
+            "positive"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "driver": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "PPP"
+            ],
+            [
+              "运营期",
+              "建设期"
+            ],
+            [
+              "净流出减少",
+              "流出减少"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "res_long_1:1",
+      "document_id": "res_long_1",
+      "record_type": "rating",
+      "identity_fields": [
+        "subject",
+        "institution"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "给予“买入”评级"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "珠海冠宇"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "国金证券",
+            "国金证券研究所",
+            "国金证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "rating": {
+          "aliases": [
+            "买入"
+          ],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "买入"
+            ]
+          ],
+          "forbidden": [
+            "卖出",
+            "减持"
+          ]
+        }
+      }
+    },
+    {
+      "id": "res_long_1:2",
+      "document_id": "res_long_1",
+      "record_type": "target_price",
+      "identity_fields": [
+        "subject",
+        "institution"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "32.91元/股目标价"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "珠海冠宇"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "国金证券",
+            "国金证券研究所",
+            "国金证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "price": {
+          "aliases": [],
+          "normalized_numbers": [
+            "32.91"
+          ],
+          "all_groups": []
+        },
+        "currency": {
+          "aliases": [
+            "人民币",
+            "元",
+            "CNY",
+            "RMB"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "res_long_1:3",
+      "document_id": "res_long_1",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "subject",
+        "metric",
+        "period"
+      ],
+      "source_anchor": {
+        "page": 31,
+        "quote_check": "归属于母公司的净利润913444306401,6932,197"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "珠海冠宇"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "国金证券",
+            "国金证券研究所",
+            "国金证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "归属于母公司的净利润",
+            "归母净利润"
+          ],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "归母",
+              "归属于母公司"
+            ],
+            [
+              "净利润"
+            ]
+          ]
+        },
+        "period": {
+          "aliases": [
+            "2025E",
+            "2025年"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "value": {
+          "aliases": [],
+          "normalized_numbers": [
+            "640000000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "人民币百万元",
+            "百万元",
+            "亿元"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "res_long_1:4",
+      "document_id": "res_long_1",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "subject",
+        "metric",
+        "period"
+      ],
+      "source_anchor": {
+        "page": 31,
+        "quote_check": "营业利润-9897116259710941"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "珠海冠宇"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "国金证券",
+            "国金证券研究所",
+            "国金证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "营业利润"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "period": {
+          "aliases": [
+            "2025E",
+            "2025年"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "value": {
+          "aliases": [],
+          "normalized_numbers": [
+            "259000000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "人民币百万元",
+            "百万元"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "res_long_2:1",
+      "document_id": "res_long_2",
+      "record_type": "rating",
+      "identity_fields": [
+        "subject",
+        "institution"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "“增持”评级。"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "湖南黄金"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "国元证券",
+            "国元证券研究所",
+            "国元证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "rating": {
+          "aliases": [
+            "增持",
+            "增持|首次评级"
+          ],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "增持"
+            ]
+          ],
+          "forbidden": [
+            "卖出",
+            "减持"
+          ]
+        }
+      }
+    },
+    {
+      "id": "res_long_2:2",
+      "document_id": "res_long_2",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "subject",
+        "metric",
+        "period"
+      ],
+      "source_anchor": {
+        "page": 16,
+        "quote_check": "归属母公司净利润489.10846.541812.372518.512786.78"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "湖南黄金"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "国元证券",
+            "国元证券研究所",
+            "国元证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "归属母公司净利润",
+            "归母净利润"
+          ],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "归属母公司",
+              "归母"
+            ],
+            [
+              "净利润"
+            ]
+          ]
+        },
+        "period": {
+          "aliases": [
+            "2025E",
+            "2025年"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "value": {
+          "aliases": [],
+          "normalized_numbers": [
+            "1812370000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "百万元",
+            "百 万元"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "res_long_2:3",
+      "document_id": "res_long_2",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "subject",
+        "metric",
+        "period"
+      ],
+      "source_anchor": {
+        "page": 16,
+        "quote_check": "营业利润596.801041.102162.343013.743325.46"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "湖南黄金"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "国元证券",
+            "国元证券研究所",
+            "国元证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "营业利润"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "period": {
+          "aliases": [
+            "2025E",
+            "2025年"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "value": {
+          "aliases": [],
+          "normalized_numbers": [
+            "2162340000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "百万元",
+            "百 万元"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "news_article:1",
+      "document_id": "news_article",
+      "record_type": "news_sentiment",
+      "identity_fields": [
+        "subject"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "目前该股处于破发状态，上市以来累计跌幅81.74%"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "小马智行"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "sentiment": {
+          "aliases": [
+            "negative"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "reason": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "跌",
+              "最低价",
+              "破发"
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

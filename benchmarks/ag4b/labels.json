@@ -1,0 +1,766 @@
+{
+  "schema": "agent_ablation_labels.v3",
+  "status": "frozen_human_confirmed",
+  "total_records": 13,
+  "total_fields": 61,
+  "records": [
+    {
+      "id": "short_ann_pledge:1",
+      "document_id": "short_ann_pledge",
+      "record_type": "pledge",
+      "identity_fields": [
+        "subject",
+        "pledgor"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "卓尔智造将其所持有的公司部分\n股份办理了质押手续"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "武汉华中数控股份有限公司",
+            "华中数控",
+            "公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "pledgor": {
+          "aliases": [
+            "卓尔智造集团有限公司",
+            "卓尔智造"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "pledgee": {
+          "aliases": [
+            "中国农业银行股份有限公司武汉江岸支行",
+            "农业银行武汉江岸支行"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "shares": {
+          "aliases": [],
+          "normalized_numbers": [
+            "500000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "股"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "proportion": {
+          "aliases": [
+            "0.25%",
+            "0.25"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "event_status": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "质押"
+            ]
+          ],
+          "forbidden": [
+            "拟质押",
+            "解除质押",
+            "解质"
+          ]
+        },
+        "event_date": {
+          "aliases": [
+            "2025年11月24日",
+            "2025-11-24",
+            "2025/11/24"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "short_ann_contract:1",
+      "document_id": "short_ann_contract",
+      "record_type": "material_contract",
+      "identity_fields": [
+        "subject"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "2艘30.6万吨VLCC超大型原油运输船"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "广东松发陶瓷股份有限公司",
+            "*ST松发",
+            "松发股份",
+            "公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "contract_subject": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "2艘",
+              "两艘"
+            ],
+            [
+              "30.6万吨",
+              "VLCC",
+              "原油运输船"
+            ]
+          ]
+        },
+        "counterparty": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "欧洲",
+              "船东"
+            ]
+          ]
+        },
+        "currency": {
+          "aliases": [
+            "美元",
+            "USD"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "event_status": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "签约",
+              "生效",
+              "签署",
+              "签订"
+            ]
+          ],
+          "forbidden": [
+            "拟签",
+            "意向",
+            "终止",
+            "解除"
+          ]
+        }
+      }
+    },
+    {
+      "id": "short_news:1",
+      "document_id": "short_news",
+      "record_type": "news_sentiment",
+      "identity_fields": [
+        "subject"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "华大智造(688114.SH)今日收报50.74元，跌幅5.34%。该股目前处于破发状态。"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "华大智造"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "sentiment": {
+          "aliases": [
+            "negative"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "reason": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "跌",
+              "5.34",
+              "破发"
+            ]
+          ],
+          "forbidden": [
+            "上涨",
+            "大涨"
+          ]
+        }
+      }
+    },
+    {
+      "id": "short_news:2",
+      "document_id": "short_news",
+      "record_type": "concept",
+      "identity_fields": [
+        "subject"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "基于半导体技术的基因测序仪及配套设备试剂研发生产项目"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "华大智造"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "concept": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "基因测序",
+              "半导体",
+              "智能制造"
+            ]
+          ]
+        },
+        "relationship": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [],
+          "context_groups": [
+            {
+              "fields": [
+                "concept",
+                "relationship"
+              ],
+              "all_groups": [
+                [
+                  "基因测序",
+                  "测序仪",
+                  "半导体"
+                ],
+                [
+                  "研发",
+                  "生产",
+                  "项目",
+                  "募投",
+                  "募集资金"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "long_fin_q3:1",
+      "document_id": "long_fin_q3",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "subject",
+        "metric"
+      ],
+      "source_anchor": {
+        "page": 3,
+        "quote_check": "公司生产销售的各板块产品销量增加。"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "浙江天台祥和实业股份有限公司",
+            "祥和实业",
+            "公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "营业收入",
+            "营业收入_本报告期"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "direction": {
+          "aliases": [
+            "positive"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "driver": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "销量"
+            ],
+            [
+              "增加",
+              "增长"
+            ]
+          ],
+          "forbidden": [
+            "减少",
+            "下降"
+          ]
+        }
+      }
+    },
+    {
+      "id": "long_fin_q3:2",
+      "document_id": "long_fin_q3",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "subject",
+        "metric"
+      ],
+      "source_anchor": {
+        "page": 3,
+        "quote_check": "高毛率产品的业务销量增\n663.49\n利润_本报告期 加，以及降本措施见效"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "浙江天台祥和实业股份有限公司",
+            "祥和实业",
+            "公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "归属于上市公司股东的净利润",
+            "归母净利润",
+            "归属于上市公司股东的净利润_本报告期",
+            "归属于上市公司股东的净利润_年初至报告期末"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "direction": {
+          "aliases": [
+            "positive"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "driver": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "营业收入",
+              "高毛率",
+              "销量"
+            ],
+            [
+              "降本"
+            ]
+          ],
+          "forbidden": [
+            "亏损"
+          ]
+        }
+      }
+    },
+    {
+      "id": "long_fin_q3:3",
+      "document_id": "long_fin_q3",
+      "record_type": "mda_driver",
+      "identity_fields": [
+        "subject",
+        "metric"
+      ],
+      "source_anchor": {
+        "page": 3,
+        "quote_check": "主要系本期销售商品收到的现金增加所致。"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "浙江天台祥和实业股份有限公司",
+            "祥和实业",
+            "公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "经营活动产生的现金流量净额",
+            "经营活动产生的现金流量净额_本报告期",
+            "经营活动产生的现金流量净额_年初至报告期末"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "direction": {
+          "aliases": [
+            "positive"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "driver": {
+          "aliases": [],
+          "normalized_numbers": [],
+          "all_groups": [
+            [
+              "销售商品收到的现金"
+            ],
+            [
+              "增加"
+            ]
+          ],
+          "forbidden": [
+            "减少",
+            "下降"
+          ]
+        }
+      }
+    },
+    {
+      "id": "long_res_1:1",
+      "document_id": "long_res_1",
+      "record_type": "rating",
+      "identity_fields": [
+        "subject"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "投资评级：买入（首次）"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "大位科技"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "开源证券",
+            "开源证券研究所",
+            "开源证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "rating": {
+          "aliases": [
+            "买入",
+            "买入（首次）"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "long_res_1:2",
+      "document_id": "long_res_1",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "subject",
+        "metric",
+        "period"
+      ],
+      "source_anchor": {
+        "page": 23,
+        "quote_check": "归属母公司净利润 83 -22 64 110 152"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "大位科技"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "开源证券",
+            "开源证券研究所",
+            "开源证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "归母净利润",
+            "归属母公司净利润",
+            "归属于母公司净利润"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "period": {
+          "aliases": [
+            "2025E",
+            "2025年"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "value": {
+          "aliases": [],
+          "normalized_numbers": [
+            "64000000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "百万元",
+            "亿元"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "long_res_1:3",
+      "document_id": "long_res_1",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "subject",
+        "metric",
+        "period"
+      ],
+      "source_anchor": {
+        "page": 23,
+        "quote_check": "营业利润 102 4 69 116 162"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "大位科技"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "开源证券",
+            "开源证券研究所",
+            "开源证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "营业利润"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "period": {
+          "aliases": [
+            "2025E",
+            "2025年"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "value": {
+          "aliases": [],
+          "normalized_numbers": [
+            "69000000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "百万元"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "long_res_2:1",
+      "document_id": "long_res_2",
+      "record_type": "rating",
+      "identity_fields": [
+        "subject"
+      ],
+      "source_anchor": {
+        "page": 1,
+        "quote_check": "买入（首次覆盖）"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "盛德鑫泰"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "东海证券",
+            "东海证券研究所",
+            "东海证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "rating": {
+          "aliases": [
+            "买入",
+            "买入（首次覆盖）"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "long_res_2:2",
+      "document_id": "long_res_2",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "subject",
+        "metric",
+        "period"
+      ],
+      "source_anchor": {
+        "page": 20,
+        "quote_check": "归属母公司股东净利润 225.80 239.94 275.85 308.61"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "盛德鑫泰"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "东海证券",
+            "东海证券研究所",
+            "东海证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "归母净利润",
+            "归属母公司股东净利润",
+            "归属于母公司股东净利润",
+            "归属于母公司净利润"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "period": {
+          "aliases": [
+            "2025E",
+            "2025年"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "value": {
+          "aliases": [],
+          "normalized_numbers": [
+            "239940000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "百万元"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    },
+    {
+      "id": "long_res_2:3",
+      "document_id": "long_res_2",
+      "record_type": "earnings_forecast",
+      "identity_fields": [
+        "subject",
+        "metric",
+        "period"
+      ],
+      "source_anchor": {
+        "page": 20,
+        "quote_check": "营业利润 259.92 278.00 317.44 354.32"
+      },
+      "fields": {
+        "subject": {
+          "aliases": [
+            "盛德鑫泰"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "institution": {
+          "aliases": [
+            "东海证券",
+            "东海证券研究所",
+            "东海证券股份有限公司"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "metric": {
+          "aliases": [
+            "营业利润"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "period": {
+          "aliases": [
+            "2025E",
+            "2025年"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        },
+        "value": {
+          "aliases": [],
+          "normalized_numbers": [
+            "278000000"
+          ],
+          "all_groups": []
+        },
+        "unit": {
+          "aliases": [
+            "百万元"
+          ],
+          "normalized_numbers": [],
+          "all_groups": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "schema": "agent_validation_manifest.v4",
+  "evaluation": "prospective_release_rate_and_variance_validation",
+  "scoring_version": "entity_context_supported_priority.v3",
+  "documents": [
+    {
+      "id": "ann_pledge_1",
+      "kind": "announcement",
+      "length_tier": "short",
+      "subject": "联合光电",
+      "target_subjects": [
+        "联合光电",
+        "中山联合光电科技股份有限公司"
+      ],
+      "title": "关于公司控股股东、实际控制人部分股份解除质押的公告",
+      "source_family": "issuer:300691",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-11-28/1224834489.PDF",
+      "path": "artifacts/ag5b/sources/ann_pledge_1.pdf",
+      "sha256": "71a8c7843bf324b6fd0e94adf688693a1a3881c1873590b30ff86667124eed57",
+      "bytes": 87834,
+      "received_at": "2026-12-02T10:03:38.857231+00:00",
+      "page_count": 2,
+      "characters": 2379,
+      "pages_sha256": "dfc418d721136147409e641638895a7557769017469f95718d3e9efae0108db0",
+      "split": "ag5b_prospective_validation",
+      "task": {
+        "objective": "抽取中山联合光电科技股份有限公司（联合光电）本公告披露的控股股东龚俊强于2025.11.26解除质押的单笔股份解除质押记录（pledge，仅抽取本次解除质押1,500,000股那笔，不要抽500,000股那笔或合计行）：上市公司（subject）、股东名称（pledgor）、当前事件状态（event_status）、质权人（pledgee）、本次解除质押股数（shares，保留千分位逗号如1,500,000）及单位（unit）、占公司总股本比例（proportion，填占公司总股本比例0.56%而非占其所持股份比例）、质押解除日（event_date，填2025.11.26）。",
+        "kind": "announcement",
+        "source_ref": "prospective:ag5b:ann_pledge_1",
+        "received_at": "2026-12-02T10:03:38.857231+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      },
+      "model": "qwen3.7-plus",
+      "vision_model": "qwen3-vl-plus"
+    },
+    {
+      "id": "ann_pledge_2",
+      "kind": "announcement",
+      "length_tier": "short",
+      "subject": "江丰电子",
+      "target_subjects": [
+        "江丰电子",
+        "宁波江丰电子材料股份有限公司"
+      ],
+      "title": "关于控股股东、实际控制人部分股份解除质押及延期购回的公告",
+      "source_family": "issuer:300666",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-11-28/1224833205.PDF",
+      "path": "artifacts/ag5b/sources/ann_pledge_2.pdf",
+      "sha256": "6ef272ce4368feb8b3343efe00e462bbe4a65fd2f3474f480509487b029e8a82",
+      "bytes": 109510,
+      "received_at": "2026-12-02T10:03:43.867768+00:00",
+      "page_count": 2,
+      "characters": 2153,
+      "pages_sha256": "8852b6053012c8b3645f6fb00e896aafe600e2541ec273c8b4ad79025e9e088f",
+      "split": "ag5b_prospective_validation",
+      "task": {
+        "objective": "抽取宁波江丰电子材料股份有限公司（江丰电子）本公告披露的控股股东姚力军的两笔事项（共2条pledge记录，不要抽累计质押汇总表）：1）第1页本次股份解除质押（200,000股，占公司目前总股本比例0.08%，event_date填解除日期2025-11-27，含质权人）；2）第2页本次股份质押延期购回（1,050,000股，占公司目前总股本比例0.40%，event_status填延期购回相关原文表述，event_date填质押到期日2026-11-27，含质权人）。",
+        "kind": "announcement",
+        "source_ref": "prospective:ag5b:ann_pledge_2",
+        "received_at": "2026-12-02T10:03:43.867768+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      },
+      "model": "qwen3.7-plus",
+      "vision_model": "qwen3-vl-plus"
+    },
+    {
+      "id": "ann_contract",
+      "kind": "announcement",
+      "length_tier": "short",
+      "subject": "凯伦股份",
+      "target_subjects": [
+        "凯伦股份",
+        "江苏凯伦建材股份有限公司"
+      ],
+      "title": "关于控股子公司签订日常经营重大合同的公告",
+      "source_family": "issuer:300715",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-11-03/1224783182.PDF",
+      "path": "artifacts/ag5b/sources/ann_contract.pdf",
+      "sha256": "16a985289c17371e0b0250308817a5b60e66968096023786ce599dc8ae1723f6",
+      "bytes": 93694,
+      "received_at": "2026-12-02T10:03:52.537292+00:00",
+      "page_count": 4,
+      "characters": 1920,
+      "pages_sha256": "245d3ce9fa728bc4b6a56132e5312f5adfe9d00d0ea12bef6dec58f2f075ba1c",
+      "split": "ag5b_prospective_validation",
+      "task": {
+        "objective": "以江苏凯伦建材股份有限公司（凯伦股份）为上市公司主体（subject），抽取本公告披露的控股子公司日常经营重大合同（material_contract）：合同标的（contract_subject）、交易对手方买方名称（counterparty）、含税合同总金额（amount，保留原文数字格式）及单位（unit）、币种（currency）和当前事件状态（event_status）。",
+        "kind": "announcement",
+        "source_ref": "prospective:ag5b:ann_contract",
+        "received_at": "2026-12-02T10:03:52.537292+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      },
+      "model": "qwen3.7-plus",
+      "vision_model": "qwen3-vl-plus"
+    },
+    {
+      "id": "fin_q3_mda",
+      "kind": "financial",
+      "length_tier": "long",
+      "subject": "安徽建工",
+      "target_subjects": [
+        "安徽建工",
+        "安徽建工集团股份有限公司"
+      ],
+      "title": "安徽建工2025年第三季度报告",
+      "source_family": "issuer:600502",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224778923.PDF",
+      "path": "artifacts/ag5b/sources/fin_q3_mda.pdf",
+      "sha256": "22da671bfa8ed9782fd71a93875bed1c940b272f5c49bb779bfccb8c3820240f",
+      "bytes": 203219,
+      "received_at": "2026-12-02T10:04:07.228443+00:00",
+      "page_count": 12,
+      "characters": 21818,
+      "pages_sha256": "3a6b19617b67238e8fa418eb1e3490e537bdd80ebb6d8e944a669cba98b9ce9d",
+      "split": "ag5b_prospective_validation",
+      "task": {
+        "objective": "抽取安徽建工2025年第三季度报告“（三）主要会计数据、财务指标发生变动的情况、原因”一节披露的指标变动解释（mda_driver）：针对“经营活动产生的现金流量净额”，提取上市公司主体（subject）、指标名称（metric）、变动方向（direction，净流出减少属正向改善positive）及披露的主要原因（driver）。仅提取该节明确披露变动原因的指标，严禁从财务报表数字自行计算差额编造其他指标原因。",
+        "kind": "financial",
+        "source_ref": "prospective:ag5b:fin_q3_mda",
+        "received_at": "2026-12-02T10:04:07.228443+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      },
+      "model": "qwen3.7-plus",
+      "vision_model": "qwen3-vl-plus"
+    },
+    {
+      "id": "res_long_1",
+      "kind": "research",
+      "length_tier": "long",
+      "subject": "珠海冠宇",
+      "target_subjects": [
+        "珠海冠宇"
+      ],
+      "title": "技术破局迎成长，二次起飞奇点将至",
+      "source_family": "broker:国金证券",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202511261788705493_1.pdf",
+      "path": "artifacts/ag5b/sources/res_long_1.pdf",
+      "sha256": "dcb7fb27cf1b9930c4b2cd345a26d4ef48404a51877808ece03ecae9571caa06",
+      "bytes": 3702884,
+      "received_at": "2026-12-02T10:04:39.371034+00:00",
+      "page_count": 33,
+      "characters": 48219,
+      "pages_sha256": "26d0845200838ce0b5bf79476a50196c458c9bf705f27261230cb00334dae60b",
+      "split": "ag5b_prospective_validation",
+      "task": {
+        "objective": "抽取国金证券对珠海冠宇的投资评级（rating）、目标价（target_price，含研究机构、目标价数值与人民币币种），以及第31页附录损益表（人民币百万元）中的2025E归属于母公司的净利润预测（640百万元）和2025E营业利润预测（259百万元）（共2条earnings_forecast，保留研究机构、预测期间2025E、精确百万元整数表值与单位）。",
+        "kind": "research",
+        "source_ref": "prospective:ag5b:res_long_1",
+        "received_at": "2026-12-02T10:04:39.371034+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      },
+      "model": "qwen3.7-plus",
+      "vision_model": "qwen3-vl-plus"
+    },
+    {
+      "id": "res_long_2",
+      "kind": "research",
+      "length_tier": "long",
+      "subject": "湖南黄金",
+      "target_subjects": [
+        "湖南黄金"
+      ],
+      "title": "公司首次覆盖报告：老牌国企金锑龙头，双轮驱动未来可期",
+      "source_family": "broker:国元证券",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202511161782378374_1.pdf",
+      "path": "artifacts/ag5b/sources/res_long_2.pdf",
+      "sha256": "500db4432de19e1f23e63d3f72e4eebdb50102700453a41f17823d2a163a4c1a",
+      "bytes": 1677397,
+      "received_at": "2026-12-02T10:05:10.800676+00:00",
+      "page_count": 17,
+      "characters": 22571,
+      "pages_sha256": "ba405fc6988ba6f0e4ca781cf71954133f409e7f0a91d6215a6d726fc604456f",
+      "split": "ag5b_prospective_validation",
+      "task": {
+        "objective": "抽取国元证券对湖南黄金的首次覆盖投资评级（rating），以及第16页财务预测利润表（单位：百万元）中的2025E归属母公司净利润预测和2025E营业利润预测（共2条earnings_forecast，保留研究机构、预测期间2025E、精确到小数点后两位的百万元表值与单位；本报告未给明确目标价数值，不要编造target_price）。",
+        "kind": "research",
+        "source_ref": "prospective:ag5b:res_long_2",
+        "received_at": "2026-12-02T10:05:10.800676+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      },
+      "model": "qwen3.7-plus",
+      "vision_model": "qwen3-vl-plus"
+    },
+    {
+      "id": "news_article",
+      "kind": "news",
+      "length_tier": "short",
+      "subject": "小马智行",
+      "target_subjects": [
+        "小马智行"
+      ],
+      "title": "首页 > 2026股市 > 股市滚动新闻",
+      "source_family": "publisher:ce",
+      "url": "http://finance.ce.cn/stock/gsgdbd/202612/t20261202_3317899.shtml",
+      "path": "artifacts/ag5b/sources/news_article.html",
+      "sha256": "8cec8f1fbb784c0d7d8d6128c3f47cdb8fdfd4153329e7c3a8916b4784d987ae",
+      "bytes": 30605,
+      "received_at": "2026-12-02T10:05:17.699356+00:00",
+      "page_count": 1,
+      "characters": 1488,
+      "pages_sha256": "486101d7dbf441fda9d172a50bba8fd2df7264f8d0177047f9cce30f38db6645",
+      "split": "ag5b_prospective_validation",
+      "task": {
+        "objective": "针对本文主报道对象小马智行，抽取1条news_sentiment记录：上市公司主体（subject）、今日港股股价创上市新低及破发表述的整体情绪倾向（sentiment）与具体原因摘要（reason）。不要为未提及产业概念的纯行情破发报道编造concept记录。",
+        "kind": "news",
+        "source_ref": "prospective:ag5b:news_article",
+        "received_at": "2026-12-02T10:05:17.699356+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      },
+      "model": "qwen3.7-plus",
+      "vision_model": "qwen3-vl-plus"
+    }
+  ]
+}

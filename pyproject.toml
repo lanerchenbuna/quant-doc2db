@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "quant-doc2db"
 version = "0.2.5"
-description = "Structured-anchored auditable unstructured financial extraction and Point-in-Time (PIT) verification engine"
+description = "Turn financial reports, announcements, analyst research and news into structured data with source evidence"
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.12,<3.13"

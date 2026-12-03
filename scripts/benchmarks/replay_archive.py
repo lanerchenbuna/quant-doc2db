@@ -13,6 +13,8 @@ from pathlib import Path
 from typing import Any
 
 ARCHIVE_PATCHES = (
+    ("agent_v3", "ag5a/reconstruct-ag4b.patch"),
+    ("agent_v2", "ag4a/reconstruct-agent-v2.patch"),
     ("agent_v1", "agent-real-v2/reconstruct-agent-v1.patch"),
     ("pre_agent", "agent-v1/reconstruct-financial-0.2.5.patch"),
     ("pre_cn4", "cn_research/improvement/reconstruct-pre-cn4.patch"),

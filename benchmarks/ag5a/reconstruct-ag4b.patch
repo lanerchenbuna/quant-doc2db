@@ -1,0 +1,553 @@
+diff --git a/quant_doc2db/agent/candidates.py b/quant_doc2db/agent/candidates.py
+index f385125..a7fbe36 100644
+--- a/quant_doc2db/agent/candidates.py
++++ b/quant_doc2db/agent/candidates.py
+@@ -164,42 +164,6 @@ CAUSAL_BASIS_REQUIRED_BY_TYPE: dict[str, tuple[str, ...]] = {
+     "restatement": ("reason",),
+ }
+ 
+-CORE_BODY_FIELDS = frozenset(
+-    {
+-        "value",
+-        "amount",
+-        "shares",
+-        "proportion",
+-        "price",
+-        "lower",
+-        "upper",
+-        "driver",
+-        "reason",
+-        "change",
+-        "impact",
+-        "rating",
+-        "relationship",
+-        "new_controller",
+-        "contract_subject",
+-    }
+-)
+-PEER_TICKER_ENTITY_RE = re.compile(
+-    r"([\u4e00-\u9fffA-Za-z*]{2,24})\s*[（(]\s*"
+-    r"(?:\d{6}(?:\.[A-Za-z]{2})?|\d{4,5}\.HK|[A-Z]{2,5}\.[A-Z]{1,3})\s*[)）]"
+-)
+-FULL_CORP_ENTITY_RE = re.compile(
+-    r"(?:参股公司|控股子公司|全资子公司|子公司|孙公司)?"
+-    r"([\u4e00-\u9fff]{2,18}?(?:股份有限公司|有限责任公司|集团有限公司|有限公司))"
+-)
+-DISTINCT_METRIC_ANCHORS: tuple[tuple[str, tuple[str, ...]], ...] = (
+-    ("营业利润", ("营业利润",)),
+-    ("利润总额", ("利润总额", "税前利润", "除税前溢利")),
+-    ("毛利率", ("毛利率",)),
+-    ("净利率", ("净利率",)),
+-    ("扣非", ("扣非", "非经常性损益")),
+-    ("现金流", ("现金",)),
+-)
+-
+ 
+ def strip_parenthetical_ticker(value: str) -> str:
+     return TICKER_PAREN_RE.sub("", value.strip()).strip()
+@@ -335,99 +299,6 @@ def validate_explanation_grounding(record_type: str, fields: dict[str, DraftFiel
+     return issues
+ 
+ 
+-def validate_metric_grounding(record_type: str, fields: dict[str, DraftField]) -> list[str]:
+-    """Reject substituting another statement row (e.g. 归母净利润) for a distinct metric."""
+-    if record_type not in {"financial_metric", "earnings_forecast", "earnings_guidance"}:
+-        return []
+-    metric_field = fields.get("metric")
+-    if not metric_field or metric_field.value_status != "observed" or metric_field.value is None:
+-        return []
+-    compact_metric = compact_literal(metric_field.value)
+-    compact_quote = compact_literal(metric_field.quote)
+-    for trigger, required_any in DISTINCT_METRIC_ANCHORS:
+-        if trigger in compact_metric and not any(req in compact_quote for req in required_any):
+-            return ["METRIC_NOT_IN_SOURCE:metric"]
+-    return []
+-
+-
+-def validate_cross_page_header_anchor(record_type: str, fields: dict[str, DraftField]) -> list[str]:
+-    """Allow Page 1 header anchoring while blocking middle-page stitching and peer hijacking."""
+-    body_fields = [
+-        f for k, f in fields.items() if k in CORE_BODY_FIELDS and f.value_status == "observed"
+-    ]
+-    if not body_fields:
+-        return []
+-    body_pages = {f.page for f in body_fields}
+-    issues: list[str] = []
+-
+-    for anchor_name in ("subject", "institution"):
+-        af = fields.get(anchor_name)
+-        if af is None or af.value_status != "observed" or af.value is None or af.page in body_pages:
+-            continue
+-        if af.page != 1:
+-            issues.append(f"CROSS_PAGE_ANCHOR_NOT_PAGE_1:{anchor_name}")
+-            continue
+-
+-        if anchor_name == "subject":
+-            subj_raw = af.value.strip()
+-            subj_key = canonical_entity_key(subj_raw)
+-            inst_f = fields.get("institution")
+-            inst_key = (
+-                canonical_entity_key(inst_f.value) if inst_f and inst_f.value is not None else ""
+-            )
+-            allowed_other = {
+-                canonical_entity_key(fields[k].value)  # type: ignore[arg-type]
+-                for k in (
+-                    "pledgor",
+-                    "pledgee",
+-                    "counterparty",
+-                    "previous_controller",
+-                    "new_controller",
+-                )
+-                if fields.get(k) and fields[k].value is not None
+-            }
+-            conflict = False
+-            for bf in body_fields:
+-                if bf.page == 1:
+-                    continue
+-                for m in PEER_TICKER_ENTITY_RE.finditer(bf.quote):
+-                    peer_raw = m.group(1).strip()
+-                    peer_key = canonical_entity_key(peer_raw)
+-                    if (
+-                        peer_key
+-                        and peer_key not in ({subj_key, inst_key} | allowed_other)
+-                        and not subject_matches_targets(peer_raw, (subj_raw,), "research")
+-                    ):
+-                        conflict = True
+-                        break
+-                if conflict:
+-                    break
+-                if record_type in {
+-                    "financial_metric",
+-                    "mda_driver",
+-                    "policy_change",
+-                    "restatement",
+-                    "earnings_forecast",
+-                    "rating",
+-                    "target_price",
+-                }:
+-                    for cm in FULL_CORP_ENTITY_RE.finditer(bf.quote):
+-                        corp_raw = cm.group(1).strip()
+-                        corp_key = canonical_entity_key(corp_raw)
+-                        if (
+-                            corp_key
+-                            and corp_key not in {subj_key, inst_key}
+-                            and not subject_matches_targets(corp_raw, (subj_raw,), "research")
+-                        ):
+-                            conflict = True
+-                            break
+-                if conflict:
+-                    break
+-            if conflict:
+-                issues.append("CROSS_PAGE_SUBJECT_CONFLICT:subject")
+-    return issues
+-
+-
+ def canonical_period_slot(value: str | None) -> str:
+     if not value:
+         return ""
+diff --git a/quant_doc2db/agent/evidence.py b/quant_doc2db/agent/evidence.py
+index 188d8c4..65815c2 100644
+--- a/quant_doc2db/agent/evidence.py
++++ b/quant_doc2db/agent/evidence.py
+@@ -12,15 +12,9 @@ class EvidenceBlock:
+     page: int
+     start: int
+     text: str
+-    bbox: tuple[float, float, float, float] | None = None
+-    section_id: str | None = None
+ 
+     def view(self) -> dict[str, Any]:
+-        payload: dict[str, Any] = {"evidence_id": self.id, "page": self.page, "text": self.text}
+-        if self.bbox is not None:
+-            payload["bbox"] = list(self.bbox)
+-            payload["kind"] = "table_cell_geometry"
+-        return payload
++        return {"evidence_id": self.id, "page": self.page, "text": self.text}
+ 
+ 
+ class EvidenceStore:
+@@ -28,11 +22,10 @@ class EvidenceStore:
+         self.document = document
+         self.blocks: dict[str, EvidenceBlock] = {}
+         for page, text in enumerate(document.pages, 1):
+-            prose_end = document.raw_page_lengths[page - 1]
+             start = 0
+-            while start < prose_end:
+-                end = min(start + 800, prose_end)
+-                if end < prose_end:
++            while start < len(text):
++                end = min(start + 800, len(text))
++                if end < len(text):
+                     boundary = max(
+                         text.rfind("\n", start + 350, end), text.rfind("。", start + 350, end)
+                     )
+@@ -42,16 +35,6 @@ class EvidenceStore:
+                 token = f"p{page}:{start}:{end}:{digest(value.encode())[:12]}"
+                 self.blocks[token] = EvidenceBlock(token, page, start, value)
+                 start = end
+-            for span in document.cell_spans.get(page, ()):
+-                token = f"p{page}:cell:{span.start}:{span.end}:{digest(span.text.encode())[:12]}"
+-                self.blocks[token] = EvidenceBlock(
+-                    token,
+-                    page,
+-                    span.start,
+-                    span.text,
+-                    bbox=span.bbox,
+-                    section_id=span.section_id,
+-                )
+         self.exposed: set[str] = set()
+ 
+     def expose(self, page: int, start: int = 0, end: int | None = None) -> list[dict[str, Any]]:
+@@ -65,19 +48,6 @@ class EvidenceStore:
+         self.exposed.update(b.id for b in selected)
+         return [b.view() for b in selected]
+ 
+-    def expose_header_anchors(self, max_chars: int = 3200) -> list[dict[str, Any]]:
+-        """Expose Page 1 document-level header blocks for cross-page entity anchoring."""
+-        if not self.document.pages:
+-            return []
+-        stop = min(self.document.raw_page_lengths[0], max_chars)
+-        if stop <= 0:
+-            return []
+-        selected = [
+-            b for b in self.blocks.values() if b.page == 1 and b.bbox is None and b.start < stop
+-        ]
+-        self.exposed.update(b.id for b in selected)
+-        return [{**b.view(), "anchor_role": "page_1_document_header"} for b in selected]
+-
+     def resolve(self, ids: tuple[str, ...]) -> dict[str, Any]:
+         if not ids or any(i not in self.exposed for i in ids):
+             raise ValueError("UNKNOWN_OR_UNSEEN_EVIDENCE_ID")
+diff --git a/quant_doc2db/agent/prompts.py b/quant_doc2db/agent/prompts.py
+index afb3b46..a60d75d 100644
+--- a/quant_doc2db/agent/prompts.py
++++ b/quant_doc2db/agent/prompts.py
+@@ -107,21 +107,9 @@ Use task and profile_catalog for required/optional fields. Each field cites the
+ block IDs supporting its value. The host copies exact original text and offsets; NEVER write
+ quotes, offsets, or invented IDs. Each field chooses ONE evidence_id;
+ different fields may cite different pages.
+-When document_header_anchors (Page 1 header blocks) are supplied alongside later source_pages
+-(e.g. appendix forecast tables or continuation schedules that omit the company or broker name),
+-cite a document_header_anchors evidence_id ONLY for subject and/or institution, while citing
+-source_pages evidence_ids for metric, period, value, unit and other body fields. NEVER extract
+-Page 1 summary numbers from document_header_anchors when page 1 is not in source_pages, and NEVER
+-attach the Page 1 subject to a row about a different peer or competitor company.
+-When a page includes table_cell_geometry blocks ([表N行M] with bbox), prefer citing those
+-cell-geometry evidence_ids for multi-line wrapped narrow table cells (such as pledgee, pledgor,
+-dates, shares or proportions) so wrapped text stays intact per cell.
+-Numeric value contains only the printed number (preserving printed thousands commas such as
+-'500,000'); use separate printed unit field. Never calculate numbers or fill missing values with
+-zero. Copy literal subject, institution, event_status, period,
+-currency and units. Only extract a metric (e.g. '营业利润') from a page when that specific metric
+-label is actually printed on that page; never substitute '归母净利润' or another row for it.
+-Omit undisclosed optional fields. Null must use value_status=not_reported or
++Numeric value contains only the printed number; use separate printed unit field. Never calculate
++numbers or fill missing values with zero. Copy literal subject, institution, event_status, period,
++currency and units. Omit undisclosed optional fields. Null must use value_status=not_reported or
+ uncertain. Required unavailable fields remain reviewable, not invented.
+ subject MUST be the company, issuer or named entity — NEVER a financial statement line item (such
+ as '长期借款' or '营业收入'), NEVER a product/device model SKU when the task targets the company,
+@@ -154,9 +142,5 @@ Review EVERY field, including absent claims. Check:
+ 4. Schema convention: numeric field.value is ONLY the printed numeric token; unit is a separate
+    sibling field ('20' with unit='万元' faithfully represents '20万元'). normalized_value is
+    host-computed in base units. Literal event_status preserves the source verb.
+-   Cross-page Page 1 header anchoring for subject/institution paired with an appendix schedule of
+-   the SAME covered issuer on a later page is valid and supported when the appendix belongs to the
+-   subject (never when the row is for a peer/competitor company). Cell-geometry blocks ([表N行M])
+-   are authoritative PDF cell extractions.
+ Missing source or ambiguous support means insufficient. Ensure the final verdict agrees with your
+ reason; if your reason concludes support, return supported, not insufficient."""
+diff --git a/quant_doc2db/agent/runtime.py b/quant_doc2db/agent/runtime.py
+index 162467a..1c32692 100644
+--- a/quant_doc2db/agent/runtime.py
++++ b/quant_doc2db/agent/runtime.py
+@@ -287,10 +287,6 @@ class ResearchAgent:
+                 "repair_candidates": [r.model_dump(mode="json") for r in selected],
+                 "repair_feedback": feedback,
+             }
+-            if len(doc.pages) > 1 and 1 not in action.pages:
+-                header_anchors = self.evidence.expose_header_anchors()
+-                if header_anchors:
+-                    payload["document_header_anchors"] = header_anchors
+             if self.target_subjects:
+                 payload["target_subjects"] = list(self.target_subjects)
+             response = self.model.ask("extract", EXTRACT_SYSTEM, payload)
+diff --git a/quant_doc2db/agent/source.py b/quant_doc2db/agent/source.py
+index f61c3cc..3c3d706 100644
+--- a/quant_doc2db/agent/source.py
++++ b/quant_doc2db/agent/source.py
+@@ -1,14 +1,10 @@
+ """Immutable document views. Quotes refer to frozen parser text, never model OCR."""
+ 
+-from __future__ import annotations
+-
+ import hashlib
+ import io
+ import re
+-from dataclasses import dataclass
+ from html.parser import HTMLParser
+ from pathlib import Path
+-from typing import Any
+ from uuid import NAMESPACE_URL, uuid5
+ 
+ import pdfplumber
+@@ -18,153 +14,6 @@ def digest(raw: bytes) -> str:
+     return hashlib.sha256(raw).hexdigest()
+ 
+ 
+-def _compact(text: str) -> str:
+-    return re.sub(r"\s+", "", text).casefold()
+-
+-
+-def _normalize_box(
+-    box: tuple[float, float, float, float],
+-    page_bbox: tuple[float, float, float, float],
+-) -> tuple[float, float, float, float] | None:
+-    bx, by, ex, ey = page_bbox
+-    pw, ph = ex - bx, ey - by
+-    if pw <= 0 or ph <= 0:
+-        return None
+-    x0 = round(min(1.0, max(0.0, (box[0] - bx) / pw)), 6)
+-    y0 = round(min(1.0, max(0.0, (box[1] - by) / ph)), 6)
+-    x1 = round(min(1.0, max(0.0, (box[2] - bx) / pw)), 6)
+-    y1 = round(min(1.0, max(0.0, (box[3] - by) / ph)), 6)
+-    if x0 >= x1 or y0 >= y1:
+-        return None
+-    return (x0, y0, x1, y1)
+-
+-
+-def _union_boxes(
+-    boxes: list[tuple[float, float, float, float]],
+-) -> tuple[float, float, float, float]:
+-    return (
+-        min(b[0] for b in boxes),
+-        min(b[1] for b in boxes),
+-        max(b[2] for b in boxes),
+-        max(b[3] for b in boxes),
+-    )
+-
+-
+-@dataclass(frozen=True)
+-class CellGeometrySpan:
+-    """Deterministic PDF table row/cell text slice bound to normalized page coordinates."""
+-
+-    page: int
+-    section_id: str
+-    start: int
+-    end: int
+-    text: str
+-    bbox: tuple[float, float, float, float]
+-
+-
+-def _extract_pdf_page_with_cells(
+-    page_obj: Any,
+-    page_num: int,
+-) -> tuple[str, int, tuple[CellGeometrySpan, ...]]:
+-    raw_text = page_obj.extract_text() or ""
+-    raw_len = len(raw_text)
+-    if not (page_obj.lines or page_obj.rects):
+-        return raw_text, raw_len, ()
+-
+-    raw_compact = _compact(raw_text)
+-    chunks: list[tuple[str, str, tuple[float, float, float, float]]] = []
+-
+-    for t_idx, table in enumerate(page_obj.find_tables()[:8], 1):
+-        rows = table.extract()
+-        if not rows:
+-            continue
+-        has_wrapped_interleaved = any(
+-            cell and "\n" in cell and _compact(cell) not in raw_compact
+-            for row in rows
+-            for cell in row
+-        )
+-        if not has_wrapped_interleaved:
+-            continue
+-
+-        hdr_cells = [re.sub(r"\s+", "", c) if c else "" for c in rows[0]]
+-        use_header = (
+-            len(rows) >= 2
+-            and any(hdr_cells)
+-            and not any(re.search(r"\d{3,}", h) for h in hdr_cells)
+-        )
+-
+-        row_entries: list[tuple[str, tuple[float, float, float, float]]] = []
+-        table_norm_box = _normalize_box(table.bbox, page_obj.bbox) or (0.0, 0.0, 1.0, 1.0)
+-
+-        for r_idx, row in enumerate(rows[:60]):
+-            if not any(c and c.strip() for c in row):
+-                continue
+-            if r_idx == 0 and use_header:
+-                parts = [c.strip() for c in row if c and c.strip()]
+-                line = f"[表{t_idx}表头] " + " | ".join(parts)
+-            else:
+-                parts = []
+-                for c_idx, cell in enumerate(row):
+-                    if not cell or not cell.strip():
+-                        continue
+-                    val = cell.strip()
+-                    hdr = hdr_cells[c_idx] if (use_header and c_idx < len(hdr_cells)) else ""
+-                    parts.append(f"{hdr}: {val}" if hdr else val)
+-                line = f"[表{t_idx}行{r_idx + 1}] " + " | ".join(parts)
+-
+-            raw_boxes: list[tuple[float, float, float, float]] = []
+-            if r_idx < len(table.rows):
+-                raw_boxes = [b for b in table.rows[r_idx].cells if b is not None]
+-            row_norm = (
+-                _normalize_box(_union_boxes(raw_boxes), page_obj.bbox)
+-                if raw_boxes
+-                else table_norm_box
+-            ) or table_norm_box
+-            row_entries.append((line, row_norm))
+-
+-        buf_lines: list[str] = []
+-        buf_boxes: list[tuple[float, float, float, float]] = []
+-        buf_len = 0
+-        chunk_idx = 1
+-        for line, rbox in row_entries:
+-            if buf_lines and buf_len + len(line) + 1 > 750:
+-                sec_id = f"agent_page_{page_num}_table_{t_idx}_part_{chunk_idx}"
+-                chunks.append((sec_id, "\n".join(buf_lines), _union_boxes(buf_boxes)))
+-                buf_lines, buf_boxes, buf_len = [], [], 0
+-                chunk_idx += 1
+-            buf_lines.append(line)
+-            buf_boxes.append(rbox)
+-            buf_len += len(line) + 1
+-        if buf_lines:
+-            sec_id = f"agent_page_{page_num}_table_{t_idx}_part_{chunk_idx}"
+-            chunks.append((sec_id, "\n".join(buf_lines), _union_boxes(buf_boxes)))
+-
+-    if not chunks:
+-        return raw_text, raw_len, ()
+-
+-    parts_out = [raw_text]
+-    cursor = raw_len
+-    spans: list[CellGeometrySpan] = []
+-    for sec_id, chunk_text, bbox in chunks:
+-        sep = "\n\n" if cursor > 0 else ""
+-        parts_out.append(sep)
+-        cursor += len(sep)
+-        start = cursor
+-        parts_out.append(chunk_text)
+-        cursor += len(chunk_text)
+-        spans.append(
+-            CellGeometrySpan(
+-                page=page_num,
+-                section_id=sec_id,
+-                start=start,
+-                end=cursor,
+-                text=chunk_text,
+-                bbox=bbox,
+-            )
+-        )
+-    return "".join(parts_out), raw_len, tuple(spans)
+-
+-
+ class VisibleHTML(HTMLParser):
+     def __init__(self) -> None:
+         super().__init__(convert_charrefs=True)
+@@ -197,21 +46,11 @@ class Document:
+         self.sha256 = digest(self.raw)
+         self.document_id = uuid5(NAMESPACE_URL, "quant-doc2db:agent:" + self.sha256)
+         self.suffix = path.suffix.lower()
+-        self.cell_spans: dict[int, tuple[CellGeometrySpan, ...]] = {}
+         if self.suffix == ".pdf":
+             with pdfplumber.open(io.BytesIO(self.raw)) as pdf:
+                 if len(pdf.pages) > 1500:
+                     raise ValueError("TOO_MANY_PAGES")
+-                pages_list: list[str] = []
+-                raw_lengths: list[int] = []
+-                for p_num, p_obj in enumerate(pdf.pages, 1):
+-                    full_text, raw_len, spans = _extract_pdf_page_with_cells(p_obj, p_num)
+-                    pages_list.append(full_text)
+-                    raw_lengths.append(raw_len)
+-                    if spans:
+-                        self.cell_spans[p_num] = spans
+-                self.pages = tuple(pages_list)
+-                self.raw_page_lengths = tuple(raw_lengths)
++                self.pages = tuple(p.extract_text() or "" for p in pdf.pages)
+         elif self.suffix in {".htm", ".html", ".xhtml", ".xml"}:
+             parser = VisibleHTML()
+             declaration = re.search(rb"charset\s*=\s*[\"']?([a-zA-Z0-9_-]+)", self.raw[:8192])
+@@ -230,10 +69,8 @@ class Document:
+                 raise ValueError("UNSUPPORTED_DECLARED_HTML_ENCODING")
+             parser.feed(self.raw.decode(allowed[encoding]))
+             self.pages = ("".join(parser.parts),)
+-            self.raw_page_lengths = tuple(len(t) for t in self.pages)
+         elif self.suffix in {".txt", ".md"}:
+             self.pages = tuple(self.raw.decode("utf-8-sig").split("\f"))
+-            self.raw_page_lengths = tuple(len(t) for t in self.pages)
+         else:
+             raise ValueError("UNSUPPORTED_DOCUMENT_FORMAT")
+ 
+@@ -242,16 +79,6 @@ class Document:
+             raise ValueError("PAGE_OUT_OF_RANGE")
+         return self.pages[page - 1]
+ 
+-    def locate_span_geometry(
+-        self, page: int, start: int, end: int
+-    ) -> tuple[str, tuple[float, float, float, float] | None]:
+-        overlapping = [s for s in self.cell_spans.get(page, ()) if s.start < end and s.end > start]
+-        if not overlapping:
+-            return f"agent_page_{page}", None
+-        if len(overlapping) == 1 and overlapping[0].start <= start and end <= overlapping[0].end:
+-            return overlapping[0].section_id, overlapping[0].bbox
+-        return overlapping[0].section_id, _union_boxes([s.bbox for s in overlapping])
+-
+     def unchanged(self) -> None:
+         if digest(self.path.read_bytes()) != self.sha256:
+             raise ValueError("SOURCE_BYTES_CHANGED")
+diff --git a/quant_doc2db/agent/verification.py b/quant_doc2db/agent/verification.py
+index 7a30435..b2c5f3d 100644
+--- a/quant_doc2db/agent/verification.py
++++ b/quant_doc2db/agent/verification.py
+@@ -4,12 +4,7 @@ import re
+ from decimal import Decimal, InvalidOperation, localcontext
+ from typing import Any, Literal, cast
+ 
+-from quant_doc2db.agent.candidates import (
+-    validate_cross_page_header_anchor,
+-    validate_entity_roles,
+-    validate_explanation_grounding,
+-    validate_metric_grounding,
+-)
++from quant_doc2db.agent.candidates import validate_entity_roles, validate_explanation_grounding
+ from quant_doc2db.agent.model import ModelSession, object_hash
+ from quant_doc2db.agent.normalization import compact_literal, period_supported, unit_scale
+ from quant_doc2db.agent.profiles import INTERPRETED_FIELDS, NUMERIC_FIELDS, PROFILES
+@@ -54,16 +49,13 @@ def ground_record(
+                     issues.append("AMBIGUOUS_QUOTE_OFFSET:" + name)
+                     start = -1
+             if start >= 0 and text[start : start + len(field.quote)] == field.quote:
+-                end = start + len(field.quote)
+-                sec_id, bbox = document.locate_span_geometry(field.page, start, end)
+                 evidence = TextSpanRef(
+                     document_version_id=document.document_id,
+                     physical_page=field.page,
+-                    section_id=sec_id,
++                    section_id=f"agent_page_{field.page}",
+                     char_start=start,
+-                    char_end=end,
++                    char_end=start + len(field.quote),
+                     verbatim_quote=field.quote,
+-                    bbox=bbox,
+                 )
+             else:
+                 issues.append("SOURCE_QUOTE_MISMATCH:" + name)
+@@ -80,8 +72,6 @@ def ground_record(
+                     token = field.value.replace(",", "").replace("，", "").strip()
+                     if token.startswith("(") and token.endswith(")"):
+                         token = "-" + token[1:-1]
+-                    if name == "proportion" and token.endswith("%") and "%" in field.quote:
+-                        token = token[:-1].strip()
+                     if not re.fullmatch(r"-?\d+(?:\.\d+)?", token):
+                         issues.append("AMBIGUOUS_NUMERIC_VALUE:" + name)
+                     else:
+@@ -138,8 +128,6 @@ def ground_record(
+ 
+     issues.extend(validate_entity_roles(draft.record_type, draft.fields, kind, target_subjects))
+     issues.extend(validate_explanation_grounding(draft.record_type, draft.fields))
+-    issues.extend(validate_metric_grounding(draft.record_type, draft.fields))
+-    issues.extend(validate_cross_page_header_anchor(draft.record_type, draft.fields))
+ 
+     identity = {"source": document.sha256, "draft": draft.model_dump(mode="json")}
+     return ExtractionRecord(

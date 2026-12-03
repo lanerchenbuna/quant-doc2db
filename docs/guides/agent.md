@@ -13,23 +13,32 @@
 
 `auto` 允许模型在以上任务中选择。所有记录逐字段保留 `TextSpanRef`、原始数值和源文件哈希。缺失保持 null，不能用零代替。数值归一化用 Decimal；未知单位转复核。财报表格仍可调用现有 `financial_extract` 确定性分部解析器，需要调用者提供发行人标识及 PDF 报告期。
 
-## 自动执行
+## 执行模式：默认固定管线与可选自主编排
 
 先将自己的凭据放入环境变量 `MODEL_API_KEY`。项目不会自动读取 `.env`。
 
+`AG4a` 起正式提供两种共享证据链、门禁与账本的执行模式：
+
+- `--mode pipeline`（**默认推荐**，对应 SDK `run_pipeline`）：按页数与字符上限确定性分批抽取（非首页批次自动附带第 1 页文档级表头锚点，窄列折行 PDF 表格按单元格矩形框绑定归一化 `BBox`） → 核验 → 仅对未解决记录在最小关联页上执行受控定点修订（默认 `--max-repair-rounds 1`），调用更少、成本更低且行为可预期。
+- `--mode agent`（可选探索模式，对应 SDK `run_agent(..., mode="agent")`）：由模型自主选择检索、分页阅读、原生表格、PDF 图像、确定性财报抽取、修订与核验，适合复杂探索与局部视觉查证。
+
+可通过可重复参数 `--target-subject`（SDK `target_subjects=("...",)`）显式锁定目标公司/主体，程序会确定性拒绝非目标主体（同时兼容合法简称、全称与括号内股票代码）。
+
 ```sh
 uv run --locked --no-dev quant-doc2db agent run /path/to/announcement.pdf \
+  --mode pipeline \
   --kind announcement \
+  --target-subject '透景生命' \
   --task '抽取股权质押、重大合同、业绩预告和控制权变更，保留事件状态及原文证据' \
   --base-url https://dashscope.aliyuncs.com/compatible-mode/v1 \
-  --model qwen-plus --vision-model qwen3-vl-plus \
+  --model qwen3.7-plus --vision-model qwen3-vl-plus \
   --api-key-env MODEL_API_KEY \
   --output-dir artifacts/agent/my-first-run
 ```
 
 输出目录必须是新目录。目录中包含原件副本、解析文本、模型请求与响应、图像、逐步工具日志及最终结果，请按输入材料的保密要求保存，默认放在被 Git 忽略的 `artifacts/` 下。
 
-模型可选择文档检查、原文搜索、分页阅读、原生表格、PDF 图像、确定性财报抽取、语义抽取、修订、核验、发布与结束。控制器不会强制一条固定顺序。工具错误作为反馈返回模型；无法解决时保留复核原因。
+在 `--mode agent` 下，模型可选择文档检查、原文搜索、分页阅读、原生表格、PDF 图像、确定性财报抽取、语义抽取、修订、核验、发布与结束。自主控制器不会强制一条固定顺序。工具错误作为反馈返回模型；无法解决时保留复核原因。
 
 `--max-steps`、`--max-model-calls`、`--max-total-tokens` 分别限制行动步数、模型调用数和 token 预算。每次调用预留输入及输出预算；供应商未返回用量时按保守预留计数。控制器在步骤边界检查 15 分钟运行预算，单次网络超时 90 秒。Token 记录不是账单，失败请求的供应商计费可能未知。
 
@@ -47,7 +56,7 @@ AG3 控制器把已读证据块、读页记录、抽取尝试、模型声明的�
 
 ## 核验与发布
 
-每条记录先做字段范围、原句回读、数值原样与单位检查，再单独调用模型核对主体、期间、归属、否定及含义。真实引文支持不了相反解释时应被拒绝。**模型复核仍可能出错，`SUPPORTED` 仅表示通过这些机器检查，不表示独立人审或事实真伪担保。**
+每条记录先做字段范围、原句回读、数值原样、单位、**主体角色（拒绝财务科目/产品型号/非实体指代充当公司主体）**及**披露因果依据（拒绝从纯数据表差额心算未印刷数字冒充披露原因）**确定性检查，并在入库时对同逻辑槽位候选执行幂等去重、残缺稿自动 `replaces` 替代或真实数值冲突显式标记（`CONFLICTING_DUPLICATE_CANDIDATE`）；随后将 `task_objective` 与候选原文一并交由模型复核主体、期间、归属、否定及含义。真实引文支持不了相反解释或越界主体时应被拒绝。**模型复核仍可能出错，`SUPPORTED` 仅表示通过这些机器检查，不表示独立人审或事实真伪担保。**
 
 | 状态 | 含义 |
 |---|---|
@@ -81,7 +90,7 @@ uv run --locked --no-dev quant-doc2db agent query \
 ```python
 from datetime import datetime, timezone
 from pathlib import Path
-from quant_doc2db import AgentTask, OpenAITransport, run_agent
+from quant_doc2db import AgentTask, OpenAITransport, run_agent, run_pipeline
 
 task = AgentTask(
     objective="抽取机构对公司的评级、目标价和盈利预测",
@@ -89,14 +98,16 @@ task = AgentTask(
     source_ref="research-note-001",
     received_at=datetime.now(timezone.utc),
 )
-result = run_agent(
+result = run_pipeline(
     Path("research.pdf"), task=task,
     output_dir=Path("artifacts/agent/research-001"),
-    model="qwen-plus", vision_model="qwen3-vl-plus",
+    model="qwen3.7-plus", vision_model="qwen3-vl-plus",
+    target_subjects=("中烟香港",),
     transport=OpenAITransport(
         "https://dashscope.aliyuncs.com/compatible-mode/v1", "MODEL_API_KEY"
     ),
 )
+# 需要自主多步工具规划时可改用 run_agent(..., mode="agent")
 ```
 
 ```sh

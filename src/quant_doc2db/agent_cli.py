@@ -1,4 +1,4 @@
-"""Public autonomous research extraction, deterministic offline replay and as-of query."""
+"""Public research extraction (pipeline & autonomous agent), offline replay and as-of query."""
 
 import argparse
 import json
@@ -13,20 +13,42 @@ from pydantic import ValidationError
 
 from quant_doc2db.agent.ledger import ResearchLedger
 from quant_doc2db.agent.model import OpenAITransport
-from quant_doc2db.agent.runtime import run_agent
+from quant_doc2db.agent.prompts import PIPELINE_DEFAULT_REPAIR_ROUNDS
+from quant_doc2db.agent.runtime import ExecutionMode, run_agent
 from quant_doc2db.contracts.agent import AgentTask
 
 
 def add_agent_commands(commands: Any) -> None:
     parser = commands.add_parser(
-        "agent", help="LLM-planned research extraction with auditable tools"
+        "agent", help="Auditable unstructured research extraction (pipeline and autonomous modes)"
     )
     actions = parser.add_subparsers(dest="agent_action", required=True)
-    run = actions.add_parser("run", help="Let the model plan and execute document extraction")
+    run = actions.add_parser(
+        "run", help="Run sequential pipeline (default) or autonomous tool-planning extraction"
+    )
     run.add_argument("source", type=Path)
     run.add_argument("--task", required=True)
     run.add_argument(
         "--kind", choices=("auto", "financial", "announcement", "research", "news"), default="auto"
+    )
+    run.add_argument(
+        "--mode",
+        choices=("pipeline", "agent"),
+        default="pipeline",
+        help="Execution mode: sequential pipeline + repair (default) or autonomous agent loop",
+    )
+    run.add_argument(
+        "--max-repair-rounds",
+        type=int,
+        default=PIPELINE_DEFAULT_REPAIR_ROUNDS,
+        help="Maximum targeted repair rounds in pipeline mode (0-3)",
+    )
+    run.add_argument(
+        "--target-subject",
+        dest="target_subjects",
+        action="append",
+        default=[],
+        help="Optional target company/entity name (repeatable) enforced by subject gate",
     )
     run.add_argument("--base-url", required=True)
     run.add_argument("--model", required=True)
@@ -86,6 +108,7 @@ def run_agent_command(args: argparse.Namespace) -> int:
                 "source" + Path(manifest["original_name"]).suffix.lower()
             )
             ledger = ResearchLedger() if task.allow_publish else None
+            mode: ExecutionMode = "pipeline" if manifest.get("mode") == "pipeline" else "agent"
             result = run_agent(
                 source,
                 task=task,
@@ -94,6 +117,11 @@ def run_agent_command(args: argparse.Namespace) -> int:
                 vision_model=manifest["vision_model"],
                 replay_from=args.archive,
                 ledger=ledger,
+                mode=mode,
+                max_repair_rounds=int(
+                    manifest.get("max_repair_rounds", PIPELINE_DEFAULT_REPAIR_ROUNDS)
+                ),
+                target_subjects=tuple(manifest.get("target_subjects", ())),
             )
             expected = json.loads((args.archive / "result.json").read_bytes())
             for name in (
@@ -133,6 +161,7 @@ def run_agent_command(args: argparse.Namespace) -> int:
             transport = OpenAITransport(
                 args.base_url, args.api_key_env, egress_policy=args.egress_policy
             )
+            mode_arg: ExecutionMode = "pipeline" if args.mode == "pipeline" else "agent"
             result = run_agent(
                 args.source,
                 task=task,
@@ -141,6 +170,9 @@ def run_agent_command(args: argparse.Namespace) -> int:
                 vision_model=args.vision_model,
                 transport=transport,
                 ledger=ledger,
+                mode=mode_arg,
+                max_repair_rounds=args.max_repair_rounds,
+                target_subjects=tuple(args.target_subjects),
             )
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0 if result["status"] == "COMPLETED" else 4

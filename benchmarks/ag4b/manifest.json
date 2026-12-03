@@ -1,0 +1,190 @@
+{
+  "schema": "agent_ablation_manifest.v3",
+  "evaluation": "prospective_short_vs_long_three_arm_ablation",
+  "scoring_version": "entity_context_supported_priority.v3",
+  "documents": [
+    {
+      "id": "short_ann_pledge",
+      "kind": "announcement",
+      "length_tier": "short",
+      "subject": "华中数控",
+      "target_subjects": [
+        "华中数控",
+        "武汉华中数控股份有限公司"
+      ],
+      "title": "关于控股股东部分股份质押的公告",
+      "source_family": "issuer:300161",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-11-25/1224825493.PDF",
+      "path": "artifacts/ag4b/sources/short_ann_pledge.pdf",
+      "sha256": "2e5a687e66939437d407bcd9db869b657471a08c1138fe49d609b73e4fcf8de8",
+      "bytes": 113692,
+      "received_at": "2026-12-01T12:05:19.887235+00:00",
+      "page_count": 2,
+      "characters": 1152,
+      "pages_sha256": "8626d6cd722e9e82d21a468106a16c05c6ea9a82d5bdcac12ceba0d1b95c1d2c",
+      "split": "ag4b_prospective_ablation",
+      "task": {
+        "objective": "抽取华中数控本公告披露的本次控股股东股份质押事件（pledge）：上市公司（subject）、出质股东（pledgor）、当前事件状态（event_status）、质权人（pledgee）、本次质押股数（shares）及单位（unit）、占公司总股本比例（proportion，填占总股本比例而非占其所持股份比例）、质押起始日（event_date）。不要把累计质押股数混作本次质押数量。",
+        "kind": "announcement",
+        "source_ref": "prospective:ag4b:short_ann_pledge",
+        "received_at": "2026-12-01T12:05:19.887235+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      }
+    },
+    {
+      "id": "short_ann_contract",
+      "kind": "announcement",
+      "length_tier": "short",
+      "subject": "*ST松发",
+      "target_subjects": [
+        "*ST松发",
+        "广东松发陶瓷股份有限公司"
+      ],
+      "title": "关于下属公司签订日常经营重大合同的公告",
+      "source_family": "issuer:603268",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-11-19/1224812593.PDF",
+      "path": "artifacts/ag4b/sources/short_ann_contract.pdf",
+      "sha256": "d919c0aab1aadffff89acc0a081b7eb1ded21a4ab73df52f4fe4e2df5c9eafe6",
+      "bytes": 108043,
+      "received_at": "2026-12-01T12:05:23.605547+00:00",
+      "page_count": 2,
+      "characters": 1423,
+      "pages_sha256": "aa011931e187210d76242429822e2c815a260f62aa5100771f0cd27b286f3262",
+      "split": "ag4b_prospective_ablation",
+      "task": {
+        "objective": "以广东松发陶瓷股份有限公司（或简称*ST松发）为上市公司主体（subject），抽取本公告披露的日常经营重大合同（material_contract）：合同标的（contract_subject）、交易对方（counterparty）、支付币种（currency）及当前事件状态（event_status）。因具体合同金额豁免披露（原文仅披露约2-3亿美元区间），请省略amount和unit字段，不要猜测单一金额。",
+        "kind": "announcement",
+        "source_ref": "prospective:ag4b:short_ann_contract",
+        "received_at": "2026-12-01T12:05:23.605547+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      }
+    },
+    {
+      "id": "short_news",
+      "kind": "news",
+      "length_tier": "short",
+      "subject": "华大智造",
+      "target_subjects": [
+        "华大智造"
+      ],
+      "title": "首页 > 2026股市 > 股市滚动新闻",
+      "source_family": "publisher:ce",
+      "url": "http://finance.ce.cn/stock/gsgdbd/202612/t20261201_3316464.shtml",
+      "path": "artifacts/ag4b/sources/short_news.html",
+      "sha256": "5c76895a27e1276a735b7b87bcc4a30d745ddf7e1d4d9f777e0fb420931d3f3f",
+      "bytes": 22541,
+      "received_at": "2026-12-01T12:08:26.812576+00:00",
+      "page_count": 1,
+      "characters": 1386,
+      "pages_sha256": "213280f8d2c3e6e315193d66771c6398bc373c77ad5a70508cfa5baf1296e509",
+      "split": "ag4b_prospective_ablation",
+      "task": {
+        "objective": "仅针对本文主报道对象华大智造，抽取1条news_sentiment（主体今日股价与破发表现的叙述倾向sentiment及原因reason）和1条concept（募投项目涉及的基因测序/半导体概念及主体关系relationship）。不要将保荐机构中信证券当作主报道标的。",
+        "kind": "news",
+        "source_ref": "prospective:ag4b:short_news",
+        "received_at": "2026-12-01T12:08:26.812576+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      }
+    },
+    {
+      "id": "long_fin_q3",
+      "kind": "financial",
+      "length_tier": "long",
+      "subject": "祥和实业",
+      "target_subjects": [
+        "祥和实业",
+        "浙江天台祥和实业股份有限公司"
+      ],
+      "title": "浙江天台祥和实业股份有限公司2025年第三季度报告",
+      "source_family": "issuer:603500",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224779074.PDF",
+      "path": "artifacts/ag4b/sources/long_fin_q3.pdf",
+      "sha256": "5fb72cd362b24e6321723db93d1ce6ead7f074bc69ffaa96aadd0e8a7ea33d21",
+      "bytes": 208611,
+      "received_at": "2026-12-01T12:05:36.681259+00:00",
+      "page_count": 16,
+      "characters": 14788,
+      "pages_sha256": "d1c4550e221abb4c200e361779773de8144decb9565d6086a8650ea655a3e797",
+      "split": "ag4b_prospective_ablation",
+      "task": {
+        "objective": "抽取祥和实业2025年第三季度报告中披露的以下三项指标变动方向及主要原因（各用1条mda_driver记录）：1）营业收入（本报告期）；2）归属于上市公司股东的净利润；3）经营活动产生的现金流量净额。仅依据报告披露的变动原因作答，不要从财务报表数字自行计算差额，不要抽取每股收益或其他指标。",
+        "kind": "financial",
+        "source_ref": "prospective:ag4b:long_fin_q3",
+        "received_at": "2026-12-01T12:05:36.681259+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      }
+    },
+    {
+      "id": "long_res_1",
+      "kind": "research",
+      "length_tier": "long",
+      "subject": "大位科技",
+      "target_subjects": [
+        "大位科技"
+      ],
+      "title": "公司首次覆盖报告：老牌IDC企业华丽蜕变，聚焦AI智算中心",
+      "source_family": "broker:开源证券",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202511241787295852_1.pdf",
+      "path": "artifacts/ag4b/sources/long_res_1.pdf",
+      "sha256": "66245410e182bbe492d014f2094688634139ff6dee44d76e89bf0766257ae255",
+      "bytes": 1731138,
+      "received_at": "2026-12-01T12:05:53.037970+00:00",
+      "page_count": 25,
+      "characters": 31562,
+      "pages_sha256": "1e1a49737aaa0bd26b17752f392e8f839af315cfb32a9deb1c49b491bceb2767",
+      "split": "ag4b_prospective_ablation",
+      "task": {
+        "objective": "抽取开源证券对大位科技的首次覆盖评级（rating），以及财务预测摘要利润表中的2025E归母净利润预测和2025E营业利润预测（共2条earnings_forecast，保留研究机构、预测期间2025E、精确表值与单位；营业利润须取自后附财务预测摘要利润表）。本报告未设目标价，不要编造target_price。",
+        "kind": "research",
+        "source_ref": "prospective:ag4b:long_res_1",
+        "received_at": "2026-12-01T12:05:53.037970+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      }
+    },
+    {
+      "id": "long_res_2",
+      "kind": "research",
+      "length_tier": "long",
+      "subject": "盛德鑫泰",
+      "target_subjects": [
+        "盛德鑫泰"
+      ],
+      "title": "公司深度报告：高端管材与汽车零部件双轮驱动，前景可期",
+      "source_family": "broker:东海证券",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202511241787407142_1.pdf",
+      "path": "artifacts/ag4b/sources/long_res_2.pdf",
+      "sha256": "4079d73334930ed599e295cc446e1f80990af45385e0af2c86e67c962fa636c4",
+      "bytes": 853576,
+      "received_at": "2026-12-01T12:05:55.993055+00:00",
+      "page_count": 21,
+      "characters": 29285,
+      "pages_sha256": "8a29bb1d71dee6cb0707e8fa65d1de7a82ec01832432081a2ad98c42430b93d4",
+      "split": "ag4b_prospective_ablation",
+      "task": {
+        "objective": "抽取东海证券对盛德鑫泰的首次覆盖评级（rating），以及附录三大报表预测值利润表中的2025E归母净利润预测和2025E营业利润预测（共2条earnings_forecast，数值以附录利润表精确百万元数值为准，不用首页四舍五入亿元近似数）。本报告未设目标价，不要编造target_price。",
+        "kind": "research",
+        "source_ref": "prospective:ag4b:long_res_2",
+        "received_at": "2026-12-01T12:05:55.993055+00:00",
+        "max_steps": 16,
+        "max_model_calls": 20,
+        "max_total_tokens": 240000,
+        "allow_publish": false
+      }
+    }
+  ]
+}

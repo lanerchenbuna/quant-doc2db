@@ -10,6 +10,6 @@ if [[ ! -f "$archive/summary.json" ]]; then
 fi
 mkdir -p artifacts/agent-real-v2/replays
 replay_root="$(mktemp -d artifacts/agent-real-v2/replays/run.XXXXXX)"
-uv run --locked python scripts/agent_optimized_benchmark.py replay \
+uv run --locked python -m scripts.agent.replay_legacy --ag3 \
   --suite "$suite" --archive "$archive" --output "$replay_root/trajectories"
 echo "Replayed frozen AG3 trajectories without API calls: $replay_root/trajectories"
